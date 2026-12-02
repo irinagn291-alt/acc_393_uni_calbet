@@ -1,0 +1,120 @@
+en-US
+   threatPrompt — Which attack created more danger across the match?
+   threatRule — Add up expected goals (xG) for each team. A single goal or the number of shots does not determine the total.
+   territoryRule — Count shots at x ≥ 84 with y from 20 to 80 inclusive. Include all outcomes.
+   possessionRule — Multiply total xG by 600, then divide by the team’s possession time in seconds.
+   onboardOpen — Open shot B3
+   labInputsRate — %@ xG in %@ s of possession
+   course per 90 — 3 shots in 180 minutes equals how many per 90? → 1.5
+en-GB
+   threatPrompt — Which attack created more danger across the match?
+   threatRule — Add up expected goals (xG) for each team. A single goal or the number of shots does not determine the total.
+   territoryRule — Count shots at x ≥ 84 with y from 20 to 80 inclusive. Include all outcomes.
+   possessionRule — Multiply total xG by 600, then divide by the team’s possession time in seconds.
+   onboardOpen — Open shot B3
+   labInputsRate — %@ xG in %@ s of possession
+   course per 90 — 3 shots in 180 minutes equals how many per 90? → 1.5
+en-CA
+   threatPrompt — Which attack created more danger across the match?
+   threatRule — Add up expected goals (xG) for each team. A single goal or the number of shots does not determine the total.
+   territoryRule — Count shots at x ≥ 84 with y from 20 to 80 inclusive. Include all outcomes.
+   possessionRule — Multiply total xG by 600, then divide by the team’s possession time in seconds.
+   onboardOpen — Open shot B3
+   labInputsRate — %@ xG in %@ s of possession
+   course per 90 — 3 shots in 180 minutes equals how many per 90? → 1.5
+fr-CA
+   threatPrompt — Quelle attaque a été la plus dangereuse sur l’ensemble du match ?
+   threatRule — Additionnez les buts attendus (xG) par équipe. Ni un seul but ni le nombre de tirs ne détermine ce total.
+   territoryRule — Comptez tous les tirs à x ≥ 84 et à y entre 20 et 80, bornes incluses.
+   possessionRule — Multipliez le total xG par 600, puis divisez par les secondes de possession de l’équipe.
+   onboardOpen — Ouvrir le tir B3
+   labInputsRate — %@ xG en %@ s de possession
+   course per 90 — 3 tirs en 180 minutes donnent combien par 90 ? → 1,5
+en-AU
+   threatPrompt — Which attack created more danger across the match?
+   threatRule — Add up expected goals (xG) for each team. A single goal or the number of shots does not determine the total.
+   territoryRule — Count shots at x ≥ 84 with y from 20 to 80 inclusive. Include all outcomes.
+   possessionRule — Multiply total xG by 600, then divide by the team’s possession time in seconds.
+   onboardOpen — Open shot B3
+   labInputsRate — %@ xG in %@ s of possession
+   course per 90 — 3 shots in 180 minutes equals how many per 90? → 1.5
+de-DE
+   threatPrompt — Welcher Angriff war über das gesamte Spiel gefährlicher?
+   threatRule — Addiere die erwarteten Tore (xG) pro Team. Ein Tor oder die Schusszahl bestimmt die Summe nicht.
+   territoryRule — Zähle alle Schüsse mit x ≥ 84 und y zwischen 20 und 80 einschließlich der Grenzen.
+   possessionRule — Multipliziere die xG-Summe mit 600 und teile durch die Ballbesitzsekunden des Teams.
+   onboardOpen — Schuss B3 öffnen
+   labInputsRate — %@ xG in %@ s Ballbesitz
+   course per 90 — 3 Schüsse in 180 Minuten sind wie viele pro 90? → 1,5
+fr-FR
+   threatPrompt — Quelle attaque a été la plus dangereuse sur l’ensemble du match ?
+   threatRule — Additionnez les buts attendus (xG) par équipe. Ni un seul but ni le nombre de tirs ne détermine ce total.
+   territoryRule — Comptez tous les tirs à x ≥ 84 et à y entre 20 et 80, bornes incluses.
+   possessionRule — Multipliez le total xG par 600, puis divisez par les secondes de possession de l’équipe.
+   onboardOpen — Ouvrir le tir B3
+   labInputsRate — %@ xG en %@ s de possession
+   course per 90 — 3 tirs en 180 minutes donnent combien par 90 ? → 1,5
+it-IT
+   threatPrompt — Quale attacco ha creato più pericolo durante la partita?
+   threatRule — Somma i gol attesi (xG) di ogni squadra. Un gol o il numero di tiri non determina il totale.
+   territoryRule — Conta tutti i tiri con x ≥ 84 e y tra 20 e 80, estremi inclusi.
+   possessionRule — Moltiplica gli xG totali per 600 e dividi per i secondi di possesso della squadra.
+   onboardOpen — Apri il tiro B3
+   labInputsRate — %@ xG in %@ s di possesso
+   course per 90 — Quanti tiri per 90 sono 3 in 180 minuti? → 1,5
+nl-NL
+   threatPrompt — Welke aanval was over de hele wedstrijd gevaarlijker?
+   threatRule — Tel per ploeg de verwachte doelpunten (xG) op. Eén doelpunt of het aantal schoten bepaalt het totaal niet.
+   territoryRule — Tel alle schoten met x ≥ 84 en y van 20 tot en met 80.
+   possessionRule — Vermenigvuldig het totale xG met 600 en deel door de balbezitstijd in seconden.
+   onboardOpen — Open schot B3
+   labInputsRate — %@ xG in %@ s balbezit
+   course per 90 — Hoeveel schoten per 90 zijn 3 schoten in 180 minuten? → 1,5
+ja-JP
+   threatPrompt — 試合を通して、どちらの攻撃がより危険でしたか？
+   threatRule — チームごとにゴール期待値（xG）を足します。1ゴールやシュート数だけでは合計は決まりません。
+   territoryRule — x ≥ 84、yが20〜80（境界を含む）のシュートをすべて数えます。
+   possessionRule — 合計xGに600を掛け、そのチームの保持秒数で割ります。
+   onboardOpen — シュートB3を開く
+   labInputsRate — %@ xG・保持 %@秒
+   course per 90 — 180分で3本。90分当たりでは？ → 1.5本
+ko-KR
+   threatPrompt — 경기 전체에서 어느 팀의 공격이 더 위협적이었나요?
+   threatRule — 팀별 기대 득점(xG)을 더하세요. 한 골이나 슈팅 수만으로 합계는 결정되지 않습니다.
+   territoryRule — x ≥ 84이고 y가 20 이상 80 이하인 슈팅은 결과와 관계없이 모두 세세요.
+   possessionRule — 총 xG에 600을 곱한 뒤 해당 팀의 점유 시간(초)으로 나누세요.
+   onboardOpen — B3 슈팅 열기
+   labInputsRate — %@ xG · 점유 %@초
+   course per 90 — 180분에 3회라면 90분당 몇 회인가요? → 1.5회
+sv-SE
+   threatPrompt — Vilket anfall skapade mest fara under matchen?
+   threatRule — Summera förväntade mål (xG) för varje lag. Ett mål eller antalet skott avgör inte summan.
+   territoryRule — Räkna alla skott med x ≥ 84 och y från 20 till 80 inklusive gränserna.
+   possessionRule — Multiplicera totala xG med 600 och dela med lagets bollinnehav i sekunder.
+   onboardOpen — Öppna skott B3
+   labInputsRate — %@ xG på %@ s bollinnehav
+   course per 90 — Hur många per 90 är 3 skott på 180 minuter? → 1,5
+da-DK
+   threatPrompt — Hvilket angreb skabte mest fare i hele kampen?
+   threatRule — Læg forventede mål (xG) sammen pr. hold. Hverken et mål eller antallet af skud afgør summen.
+   territoryRule — Tæl alle skud med x ≥ 84 og y fra 20 til 80 inklusive grænserne.
+   possessionRule — Gang samlede xG med 600 og del med holdets boldbesiddelse i sekunder.
+   onboardOpen — Åbn skud B3
+   labInputsRate — %@ xG på %@ s boldbesiddelse
+   course per 90 — Hvor mange pr. 90 er 3 skud på 180 minutter? → 1,5
+nb-NO
+   threatPrompt — Hvilket angrep skapte mest fare gjennom kampen?
+   threatRule — Summer forventede mål (xG) per lag. Ett mål eller skuddantallet avgjør ikke summen.
+   territoryRule — Tell alle skudd med x ≥ 84 og y fra 20 til 80, inkludert grensene.
+   possessionRule — Gang total xG med 600 og del på lagets ballbesittelse i sekunder.
+   onboardOpen — Åpne skudd B3
+   labInputsRate — %@ xG på %@ s ballbesittelse
+   course per 90 — Hvor mange per 90 er 3 skudd på 180 minutter? → 1,5
+fi-FI
+   threatPrompt — Kumman joukkueen hyökkäys loi enemmän vaaraa ottelussa?
+   threatRule — Laske kunkin joukkueen maaliodottamat (xG) yhteen. Yksi maali tai laukausmäärä ei ratkaise summaa.
+   territoryRule — Laske kaikki laukaukset, joiden x ≥ 84 ja y on 20–80 rajat mukaan lukien.
+   possessionRule — Kerro xG-summa 600:lla ja jaa joukkueen pallonhallintasekunneilla.
+   onboardOpen — Avaa laukaus B3
+   labInputsRate — %@ xG · pallonhallinta %@ s
+   course per 90 — Paljonko 3 laukausta 180 minuutissa on 90 minuuttia kohti? → 1,5

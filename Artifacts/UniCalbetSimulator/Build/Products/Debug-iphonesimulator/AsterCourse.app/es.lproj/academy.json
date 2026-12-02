@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Curso",
+    "cases": "Laboratorio",
+    "glossary": "Glosario",
+    "final": "Prueba final",
+    "settings": "Tu aprendizaje",
+    "headline": "Lee el partido.",
+    "intro": "Lecciones cortas. Ideas claras.",
+    "today": "LECCIÓN DEL DÍA",
+    "continue": "Abrir lección",
+    "progress": "Progreso del curso",
+    "chapters": "Capítulos",
+    "completed": "Completado",
+    "streak": "Días seguidos",
+    "minutes": "min de lectura",
+    "key": "Recuerda",
+    "quiz": "Repaso del capítulo",
+    "startQuiz": "Comprueba lo aprendido",
+    "answer": "Comprobar respuesta",
+    "next": "Siguiente pregunta",
+    "finish": "Ver resultado",
+    "correct": "Correcto",
+    "incorrect": "Revísalo de nuevo",
+    "pass": "Bien comprendido",
+    "retryTitle": "Un poco más de práctica",
+    "retry": "Intentar de nuevo",
+    "done": "Listo",
+    "chapterRule": "Responde bien las dos preguntas para completar el capítulo. Puedes repetir libremente.",
+    "labIntro": "Tres partidos ficticios. Explica lo que los números no cuentan.",
+    "fiction": "EJEMPLO DIDÁCTICO FICTICIO",
+    "observation": "Qué ocurrió",
+    "interpret": "Cómo interpretarlo",
+    "caution": "Qué no podemos concluir",
+    "markRead": "Guardar como estudiado",
+    "studied": "Estudiado",
+    "search": "Buscar términos",
+    "noTerms": "No hay coincidencias",
+    "finalIntro": "Une las ideas",
+    "finalRule": "12 preguntas · 80 % para aprobar · intentos ilimitados. Completa los seis capítulos y el laboratorio para obtener el certificado.",
+    "beginFinal": "Iniciar prueba final",
+    "best": "Mejor resultado",
+    "attempts": "Intentos",
+    "certificate": "Certificado",
+    "certificateRule": "Consigue el certificado completando seis capítulos, tres análisis y la prueba final.",
+    "name": "Nombre en el certificado",
+    "export": "Crear certificado PDF",
+    "share": "Compartir PDF",
+    "certBody": "ha completado el curso básico de Uni Calbet sobre lectura de estadísticas de fútbol.",
+    "certNote": "Registro personal de aprendizaje · sin acreditación oficial",
+    "language": "Idioma",
+    "device": "Idioma del dispositivo",
+    "reminders": "Recordatorios de estudio",
+    "reminderInfo": "Elige una hora diaria. Solo se programa un aviso nocturno si aún debes estudiar hoy para mantener una racha. Todo se programa en este dispositivo.",
+    "enable": "Activar recordatorios",
+    "disable": "Desactivar recordatorios",
+    "time": "Hora de estudio diario",
+    "denied": "Las notificaciones están desactivadas en los ajustes. El curso completo sigue disponible aquí.",
+    "openSettings": "Abrir ajustes del sistema",
+    "lessonNotice": "Tu lección diaria está lista",
+    "streakNotice": "Mantén tu racha de estudio",
+    "streakBody": "Un breve repaso hoy mantiene tu racha.",
+    "cloud": "Progreso en iCloud",
+    "sync": "Sincronizar ahora",
+    "syncing": "Sincronizando…",
+    "synced": "Progreso guardado en iCloud",
+    "local": "Guardado en este dispositivo",
+    "noCloud": "iCloud no está disponible. Tu progreso está guardado en este dispositivo. Inicia sesión en iCloud en los ajustes del sistema y vuelve a intentarlo.",
+    "syncError": "No se completó la sincronización. Tu progreso está guardado localmente. Reintenta con conexión.",
+    "privacy": "Privacidad y datos",
+    "privacyBody": "Sin anuncios, seguimiento ni SDK de analítica. El curso funciona sin conexión. El progreso queda en tu dispositivo y, si está disponible, en tu base privada de iCloud. Los avisos son opcionales. El nombre del certificado solo se usa para crear el PDF en este dispositivo.",
+    "metricDay": "Métrica del día",
+    "widgetTitle": "Aprende de un vistazo",
+    "widgetBody": "Un término diario, tu progreso y tu próxima lección.",
+    "ready": "Lección lista",
+    "readChapter": "Leer capítulo",
+    "backCourse": "Volver al curso",
+    "errorPDF": "No se pudo crear el PDF. Inténtalo de nuevo.",
+    "offline": "Curso completo sin conexión",
+    "review": "Revisa tus respuestas",
+    "tagLab": "Registro de remates",
+    "tagGuide": "Elige el resultado y toca la zona de origen del remate. Registra un tramo real del partido y compara los totales.",
+    "tagLeft": "Izquierda",
+    "tagCentre": "Centro",
+    "tagRight": "Derecha",
+    "tagGoal": "Gol",
+    "tagMiss": "Sin gol",
+    "tagUndo": "Deshacer último remate",
+    "tagLimit": "Se guardan los últimos 240 remates. Los totales por zona miden volumen sin tener en cuenta presión o calidad.",
+    "tagCount": "Goles / remates"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Posesión ≠ control",
+      "kicker": "Empieza por el balón",
+      "summary": "Comprende qué indica el porcentaje de posesión.",
+      "body": [
+        "La posesión describe cuánto tiempo de juego medido tiene el balón un equipo. Los proveedores pueden medirla de distinta forma; compara datos de la misma fuente.",
+        "En el ejemplo, el equipo A tiene un 65 % de posesión y solo dos toques en el área. El B tiene un 35 % y ocho toques. A quizá circula con seguridad y B ataca de forma directa.",
+        "Observa el territorio, las entradas en zonas peligrosas y el marcador. Un equipo que protege una ventaja puede permitir posesiones poco peligrosas."
+      ],
+      "takeaway": "La posesión necesita ubicación y contexto."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Calidad de ocasiones",
+      "kicker": "Más allá del marcador",
+      "summary": "Usa los goles esperados para describir la calidad del tiro.",
+      "body": [
+        "Los goles esperados, xG, asignan un valor a un tiro según patrones de tiros históricos. La posición, el ángulo y el tipo de asistencia suelen influir. Cada modelo usa variables distintas.",
+        "Cinco tiros de 0,10 suman 0,50 xG. Es un resumen de las ocasiones, no medio gol concedido al equipo. Un partido puede terminar de forma muy distinta.",
+        "El total no promete nada sobre un partido futuro. Antes de comparar fuentes, revisa si el modelo incluye penaltis, rechaces o presión defensiva."
+      ],
+      "takeaway": "El xG describe ocasiones con un modelo, sin certeza."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Volumen y precisión",
+      "kicker": "Cuenta y contextualiza",
+      "summary": "Distingue el total de tiros de dónde y cómo ocurren.",
+      "body": [
+        "El volumen cuenta intentos. Los tiros a puerta suelen incluir goles y paradas del portero; las definiciones varían. Ningún total por sí solo mide el peligro de cada ocasión.",
+        "A dispara 12 veces desde lejos y B cuatro desde cerca. Más intentos no implican automáticamente más peligro. Examina la posición y la calidad juntas.",
+        "Un mapa de tiros muestra la diferencia. Separa los tiros bloqueados de los tiros a puerta cuando la fuente los registre por separado."
+      ],
+      "takeaway": "Cuenta intentos y luego examina su calidad."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Presión y territorio",
+      "kicker": "Busca el contexto",
+      "summary": "Interpreta PPDA y dominio territorial con prudencia.",
+      "body": [
+        "PPDA son pases del rival por acción defensiva en una zona definida. Un valor menor puede indicar intervenciones más frecuentes, pero las zonas y acciones varían según la fuente.",
+        "El dominio territorial suele ser la cuota de pases completados por ambos equipos en el último tercio. Un 70 % indica territorio, no necesariamente ocasiones claras ni presión eficaz.",
+        "Un equipo que pierde puede presionar más porque queda poco tiempo. Compara estados similares y observa si la presión recupera el balón en zonas útiles."
+      ],
+      "takeaway": "Las métricas de presión muestran patrones; el vídeo explica la ejecución."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Las tendencias necesitan tiempo",
+      "kicker": "Respeta la muestra",
+      "summary": "No conviertas una racha corta en una conclusión permanente.",
+      "body": [
+        "La muestra es el conjunto de eventos observados. Tres partidos aportan menos información que treinta comparables. Rivales, lesiones y expulsiones pueden cambiar el panorama.",
+        "Una media móvil suaviza la variación. Para 4, 8 y 6 tiros, la media de tres partidos es 6. Oculta extremos, así que conserva los datos originales.",
+        "Más observaciones ayudan si siguen siendo relevantes y comparables. Un cambio de entrenador o función puede volver poco útil una media antigua."
+      ],
+      "takeaway": "Indica el tamaño de muestra y las condiciones."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Compara con criterio",
+      "kicker": "Construye una explicación",
+      "summary": "Une tasas, funciones e incertidumbre en una lectura clara.",
+      "body": [
+        "Las tasas por 90 ajustan por minutos: total ÷ minutos × 90. Tres tiros en 180 minutos son 1,5 por 90. Es una tasa, no una garantía de rendimiento.",
+        "Compara funciones similares y suficientes minutos. Un suplente ante defensores cansados y un titular ante un bloque compacto tienen contextos distintos incluso por 90.",
+        "Un informe útil separa observación, interpretación y limitación. Expón la medición, una explicación posible y las pruebas que aún faltan."
+      ],
+      "takeaway": "Describe primero. Explica con cuidado. Reconoce la incertidumbre."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Un equipo tiene 65 % de posesión. ¿Qué podemos concluir?",
+      "choices": [
+        "Creó las mejores ocasiones",
+        "Tuvo más tiempo medido con el balón",
+        "Controló todas las zonas"
+      ],
+      "answer": 1,
+      "reason": "La posesión necesita ubicación y contexto."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "¿Qué aporta más contexto a la posesión?",
+      "choices": [
+        "Color de camiseta",
+        "Solo el nombre del estadio",
+        "Territorio, entradas y estado del partido"
+      ],
+      "answer": 2,
+      "reason": "Observa el territorio, las entradas en zonas peligrosas y el marcador. Un equipo que protege una ventaja puede permitir posesiones poco peligrosas."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Cinco tiros de 0,10 xG suman…",
+      "choices": [
+        "0,50 xG",
+        "5 goles",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Cinco tiros de 0,10 suman 0,50 xG. Es un resumen de las ocasiones, no medio gol concedido al equipo. Un partido puede terminar de forma muy distinta."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "¿Por qué difieren dos fuentes de xG?",
+      "choices": [
+        "Cada tiro tiene un valor universal",
+        "Sus variables pueden ser distintas",
+        "El xG siempre es el marcador final"
+      ],
+      "answer": 1,
+      "reason": "Los goles esperados, xG, asignan un valor a un tiro según patrones de tiros históricos. La posición, el ángulo y el tipo de asistencia suelen influir. Cada modelo usa variables distintas."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 tiros lejanos frente a 4 cercanos: ¿qué haces?",
+      "choices": [
+        "Dar por superior el total mayor",
+        "Ignorar la ubicación",
+        "Examinar ubicación y calidad juntas"
+      ],
+      "answer": 2,
+      "reason": "A dispara 12 veces desde lejos y B cuatro desde cerca. Más intentos no implican automáticamente más peligro. Examina la posición y la calidad juntas."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "¿Qué es más prudente al comparar tiros?",
+      "choices": [
+        "Usar definiciones coherentes de la fuente",
+        "Contar bloqueos como paradas",
+        "Suponer igual peligro en cada tiro"
+      ],
+      "answer": 0,
+      "reason": "El volumen cuenta intentos. Los tiros a puerta suelen incluir goles y paradas del portero; las definiciones varían. Ningún total por sí solo mide el peligro de cada ocasión."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Un PPDA menor puede indicar…",
+      "choices": [
+        "Más goles con certeza",
+        "Intervención defensiva más frecuente",
+        "Menor posesión en cada partido"
+      ],
+      "answer": 1,
+      "reason": "PPDA son pases del rival por acción defensiva en una zona definida. Un valor menor puede indicar intervenciones más frecuentes, pero las zonas y acciones varían según la fuente."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "Un dominio territorial del 70 % describe…",
+      "choices": [
+        "Un resultado seguro",
+        "La forma física de cada jugador",
+        "Una cuota de actividad en territorio ofensivo"
+      ],
+      "answer": 2,
+      "reason": "El dominio territorial suele ser la cuota de pases completados por ambos equipos en el último tercio. Un 70 % indica territorio, no necesariamente ocasiones claras ni presión eficaz."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "¿Cuál es la media de 4, 8 y 6 tiros?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Una media móvil suaviza la variación. Para 4, 8 y 6 tiros, la media de tres partidos es 6. Oculta extremos, así que conserva los datos originales."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "¿Qué puede restar relevancia a una tendencia antigua?",
+      "choices": [
+        "Usar la misma definición",
+        "Cambio de entrenador y función",
+        "Mostrar el tamaño de muestra"
+      ],
+      "answer": 1,
+      "reason": "Más observaciones ayudan si siguen siendo relevantes y comparables. Un cambio de entrenador o función puede volver poco útil una media antigua."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "¿Cuántos tiros por 90 son 3 en 180 minutos?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Las tasas por 90 ajustan por minutos: total ÷ minutos × 90. Tres tiros en 180 minutos son 1,5 por 90. Es una tasa, no una garantía de rendimiento."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "¿Qué incluye un análisis cuidadoso?",
+      "choices": [
+        "Observación, interpretación y límites",
+        "Solo un total",
+        "Una afirmación de certeza"
+      ],
+      "answer": 0,
+      "reason": "Un informe útil separa observación, interpretación y limitación. Expón la medición, una explicación posible y las pruebas que aún faltan."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Circulación paciente",
+      "numbers": "65% / 35%",
+      "observation": "A pierde 0–1 en el minuto 60. Tiene un 65 % de posesión y dos toques en el área; B tiene ocho.",
+      "interpretation": "En el ejemplo, el equipo A tiene un 65 % de posesión y solo dos toques en el área. El B tiene un 35 % y ocho toques. A quizá circula con seguridad y B ataca de forma directa.",
+      "limitation": "Observa el territorio, las entradas en zonas peligrosas y el marcador. Un equipo que protege una ventaja puede permitir posesiones poco peligrosas.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Muchos tiros, poco espacio",
+      "numbers": "12 / 4",
+      "observation": "A hace 12 tiros desde fuera del área con 0,60 xG. B hace cuatro desde cerca con 1,20 xG. El resultado ficticio es 1–1.",
+      "interpretation": "A dispara 12 veces desde lejos y B cuatro desde cerca. Más intentos no implican automáticamente más peligro. Examina la posición y la calidad juntas.",
+      "limitation": "Un mapa de tiros muestra la diferencia. Separa los tiros bloqueados de los tiros a puerta cuando la fuente los registre por separado.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "Una tendencia en tres partidos",
+      "numbers": "4 → 8 → 6",
+      "observation": "Un equipo suma 4, 8 y 6 tiros en tres partidos. Dos rivales sufrieron una expulsión. Un nuevo entrenador cambió el sistema antes del primer partido.",
+      "interpretation": "Una media móvil suaviza la variación. Para 4, 8 y 6 tiros, la media de tres partidos es 6. Oculta extremos, así que conserva los datos originales.",
+      "limitation": "Más observaciones ayudan si siguen siendo relevantes y comparables. Un cambio de entrenador o función puede volver poco útil una media antigua.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Posesión",
+      "definition": "La posesión describe cuánto tiempo de juego medido tiene el balón un equipo. Los proveedores pueden medirla de distinta forma; compara datos de la misma fuente."
+    },
+    {
+      "id": "xg",
+      "term": "Goles esperados (xG)",
+      "definition": "Los goles esperados, xG, asignan un valor a un tiro según patrones de tiros históricos. La posición, el ángulo y el tipo de asistencia suelen influir. Cada modelo usa variables distintas."
+    },
+    {
+      "id": "volume",
+      "term": "Volumen de tiros",
+      "definition": "El volumen cuenta intentos. Los tiros a puerta suelen incluir goles y paradas del portero; las definiciones varían. Ningún total por sí solo mide el peligro de cada ocasión."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA son pases del rival por acción defensiva en una zona definida. Un valor menor puede indicar intervenciones más frecuentes, pero las zonas y acciones varían según la fuente."
+    },
+    {
+      "id": "tilt",
+      "term": "Dominio territorial",
+      "definition": "El dominio territorial suele ser la cuota de pases completados por ambos equipos en el último tercio. Un 70 % indica territorio, no necesariamente ocasiones claras ni presión eficaz."
+    },
+    {
+      "id": "sample",
+      "term": "Tamaño de muestra",
+      "definition": "La muestra es el conjunto de eventos observados. Tres partidos aportan menos información que treinta comparables. Rivales, lesiones y expulsiones pueden cambiar el panorama."
+    },
+    {
+      "id": "rolling",
+      "term": "Media móvil",
+      "definition": "Una media móvil suaviza la variación. Para 4, 8 y 6 tiros, la media de tres partidos es 6. Oculta extremos, así que conserva los datos originales."
+    },
+    {
+      "id": "per90",
+      "term": "Por 90 minutos",
+      "definition": "Las tasas por 90 ajustan por minutos: total ÷ minutos × 90. Tres tiros en 180 minutos son 1,5 por 90. Es una tasa, no una garantía de rendimiento."
+    },
+    {
+      "id": "context",
+      "term": "Estado del partido",
+      "definition": "Observa el territorio, las entradas en zonas peligrosas y el marcador. Un equipo que protege una ventaja puede permitir posesiones poco peligrosas."
+    },
+    {
+      "id": "comparability",
+      "term": "Comparabilidad",
+      "definition": "Compara funciones similares y suficientes minutos. Un suplente ante defensores cansados y un titular ante un bloque compacto tienen contextos distintos incluso por 90."
+    },
+    {
+      "id": "model",
+      "term": "Variables del modelo",
+      "definition": "El total no promete nada sobre un partido futuro. Antes de comparar fuentes, revisa si el modelo incluye penaltis, rechaces o presión defensiva."
+    },
+    {
+      "id": "interpretation",
+      "term": "Interpretación",
+      "definition": "Un informe útil separa observación, interpretación y limitación. Expón la medición, una explicación posible y las pruebas que aún faltan."
+    }
+  ]
+}

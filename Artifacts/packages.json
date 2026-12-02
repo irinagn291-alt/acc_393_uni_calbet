@@ -1,0 +1,10 @@
+{
+  "AnalyticsSchool-source.zip": {
+    "bytes": 195152,
+    "sha256": "45e01d67212d2bb9b0c1c2684f921ce3570b7f85490012c99cd3adec6b257b04"
+  },
+  "AnalyticsSchool-device-unsigned.zip": {
+    "bytes": 609873,
+    "sha256": "112f1b01ca6b528d81705468bd9f00c3dbc7c26c9d06bb8510f3577f8ffb1235"
+  }
+}

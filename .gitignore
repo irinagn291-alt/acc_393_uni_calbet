@@ -1,0 +1,7 @@
+Artifacts/DerivedData/
+Artifacts/DeviceDerivedData/
+Artifacts/module-cache/
+Artifacts/model-validation.swift
+**/xcuserdata/
+.DS_Store
+Artifacts/PreparedSimulator/

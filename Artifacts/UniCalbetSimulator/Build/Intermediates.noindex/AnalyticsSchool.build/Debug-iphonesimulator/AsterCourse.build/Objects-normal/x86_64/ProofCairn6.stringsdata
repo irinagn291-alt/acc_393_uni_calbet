@@ -1,0 +1,152 @@
+{
+  "source": "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Aster/ProofCairn6.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%lld / %lld",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / %lld",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 12",
+        "location": {
+          "startingColumn": 118,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 281,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 6 · %@",
+        "location": {
+          "startingColumn": 10,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 3 · %@",
+        "location": {
+          "startingColumn": 10,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 12 · %@",
+        "location": {
+          "startingColumn": 10,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "English",
+        "location": {
+          "startingColumn": 156,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "English (UK)",
+        "location": {
+          "startingColumn": 182,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "English (US)",
+        "location": {
+          "startingColumn": 216,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "繁體中文",
+        "location": {
+          "startingColumn": 250,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "العربية",
+        "location": {
+          "startingColumn": 286,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deutsch",
+        "location": {
+          "startingColumn": 322,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Español",
+        "location": {
+          "startingColumn": 348,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Italiano",
+        "location": {
+          "startingColumn": 375,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Português (Brasil)",
+        "location": {
+          "startingColumn": 402,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ελληνικά",
+        "location": {
+          "startingColumn": 443,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uni Calbet · 1.3.0",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 76
+        }
+      }
+    ]
+  },
+  "version": 1
+}

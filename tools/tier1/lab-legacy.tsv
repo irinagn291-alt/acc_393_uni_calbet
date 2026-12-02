@@ -1,0 +1,116 @@
+labTitle	Laboratorio de análisis de tiros	Laboratório de análise de finalizações	Εργαστήριο ανάλυσης σουτ
+labWelcome	Lee el partido a través de sus tiros	Leia a partida pelas finalizações	Διάβασε τον αγώνα μέσα από τα σουτ
+labIntroNew	100 ejercicios en 10 módulos. Compara dos ataques con datos ficticios.	100 exercícios em 10 módulos. Compare dois ataques com dados fictícios.	100 ασκήσεις σε 10 ενότητες. Σύγκρινε δύο επιθέσεις με πλασματικά δεδομένα.
+labStart	Empieza con el mismo número de tiros	Comece com o mesmo número de finalizações	Ξεκίνα με ίδιο αριθμό σουτ
+labWeekly	Análisis semanal a ciegas	Análise semanal às cegas	Εβδομαδιαία ανάλυση στα τυφλά
+labWeeklyIntro	Nuevo mapa cada lunes (UTC). Analiza el ataque antes de ver la explicación.	Novo mapa às segundas (UTC). Analise o ataque antes da revisão.	Νέος χάρτης κάθε Δευτέρα (UTC). Ερμήνευσε την επίθεση πριν δεις την ανάλυση.
+labWeeklyDone	Tu respuesta está guardada. Abre el partido para revisarla.	Sua resposta foi salva. Abra a partida para revisá-la.	Η απάντηση αποθηκεύτηκε. Άνοιξε τον αγώνα για να τη δεις.
+labWeeklyRule	Puedes responder una vez por semana. La explicación aparece al responder.	Você pode responder uma vez por semana. A revisão aparece depois.	Μία απάντηση την εβδομάδα. Η ανάλυση εμφανίζεται μετά την υποβολή.
+labModules	Módulos de práctica	Módulos de prática	Ενότητες εξάσκησης
+labMatch	Partido	Partida	Αγώνας
+labAttempted	Intentado	Tentativa registrada	Έγινε προσπάθεια
+labMastery	Dominio por tema	Domínio por tema	Εξοικείωση ανά θέμα
+labMasteryRow	Aciertos: %@ · Intentos: %@ · Total: %@	Acertos: %@ · Tentativas: %@ · Total: %@	Σωστά: %@ · Απόπειρες: %@ · Σύνολο: %@
+labFirstOnly	Primeros intentos por tema	Primeiras tentativas por tema	Πρώτες προσπάθειες ανά θέμα
+labAchievement	Tres mapas nuevos seguidos	Três mapas novos seguidos	Τρεις νέοι χάρτες στη σειρά
+labEarned	Logro conseguido	Conquista desbloqueada	Επίτευγμα ξεκλειδώθηκε
+labLocked	Acierta al primer intento en tres mapas distintos seguidos.	Acerte três primeiras tentativas seguidas em mapas diferentes.	Απάντησε σωστά με την πρώτη σε τρεις διαφορετικούς χάρτες στη σειρά.
+labStreak	Racha en mapas nuevos: %@	Sequência em mapas novos: %@	Σερί σε νέους χάρτες: %@
+labFiction	Datos de un partido ficticio	Dados de partida fictícia	Δεδομένα πλασματικού αγώνα
+labPeriod	Tramo de juego	Período de jogo	Χρονικό διάστημα
+allWindow	Todo el partido	Partida inteira	Όλος ο αγώνας
+openingWindow	Minutos 1–30	Minutos 1–30	Λεπτά 1–30
+middleWindow	Minutos 31–60	Minutos 31–60	Λεπτά 31–60
+closingWindow	Minutos 61–90	Minutos 61–90	Λεπτά 61–90
+labTarget	La pregunta sigue referida a: %@.	A pergunta continua valendo para: %@.	Η ερώτηση εξακολουθεί να αφορά: %@.
+labTable	Mostrar tabla de tiros	Mostrar tabela de finalizações	Εμφάνιση πίνακα σουτ
+labNormalise	Comparar por 10 min de posesión	Comparar por 10 min de posse	Σύγκριση ανά 10 λεπτά κατοχής
+labTeamA	Equipo A	Equipe A	Ομάδα Α
+labTeamB	Equipo B	Equipe B	Ομάδα Β
+labEqual	Igual	Empate	Ίσα
+labSideSummary	Tiros: %@ · Posesión: %@ min (%@ s)	Finalizações: %@ · Posse: %@ min (%@ s)	Σουτ: %@ · Κατοχή: %@ λεπτά (%@ δευτ.)
+labEqualTimeValue	%@ xG por 10 min de posesión	%@ xG por 10 min de posse	%@ xG ανά 10 λεπτά κατοχής
+labNoShots	No hay tiros en este tramo.	Não houve finalizações no período.	Δεν υπάρχουν σουτ σε αυτό το διάστημα.
+labTapShot	Toca una marca para ver los detalles del tiro.	Toque em uma marca para ver os detalhes.	Πάτησε έναν δείκτη για λεπτομέρειες του σουτ.
+labCoordinates	Coordenadas de 0 a 100. La portería está a la derecha.	Coordenadas de 0 a 100. O gol-alvo fica à direita.	Συντεταγμένες από 0 έως 100. Η εστία βρίσκεται δεξιά.
+labShot	%1$@ · Minuto %2$@ · x %3$@ / y %4$@ · %5$@ xG · %6$@	%1$@ · Minuto %2$@ · x %3$@ / y %4$@ · %5$@ xG · %6$@	%1$@ · Λεπτό %2$@ · x %3$@ / y %4$@ · %5$@ xG · %6$@
+labShotMarker	Tiro %@, minuto %@	Finalização %@, minuto %@	Σουτ %@, λεπτό %@
+missOutcome	Fuera	Fora	Εκτός εστίας
+savedOutcome	Parado	Defendida	Απόκρουση
+goalOutcome	Gol	Gol	Γκολ
+labAnswer	Tu interpretación	Sua interpretação	Η ερμηνεία σου
+labSubmit	Comprobar la interpretación	Conferir a interpretação	Έλεγχος ερμηνείας
+labCorrect	Correcto	Correto	Σωστό
+labIncorrect	Revisa tu respuesta	Veja novamente	Δες το ξανά
+labErrorEqual	Los valores son distintos. Compara los resultados de abajo.	Os valores são diferentes. Compare os resultados abaixo.	Οι τιμές διαφέρουν. Σύγκρινε τα αποτελέσματα παρακάτω.
+labErrorTie	Elegiste %@. Para la medida pedida, ambos equipos tienen el mismo valor.	Você escolheu %@. Os dois times têm o mesmo valor nessa medida.	Επέλεξες %@. Στο συγκεκριμένο μέτρο οι δύο ομάδες έχουν ίδια τιμή.
+labErrorTeam	Elegiste %@. Su valor es menor en la medida que pide la pregunta.	Você escolheu %@. A equipe tem o menor valor na medida solicitada.	Επέλεξες %@. Η ομάδα αυτή έχει χαμηλότερη τιμή στο ζητούμενο μέτρο.
+labResult	Respuesta: %@. Equipo A: %@ · Equipo B: %@.	Resposta: %@. Equipe A: %@ · Equipe B: %@.	Απάντηση: %@. Ομάδα Α: %@ · Ομάδα Β: %@.
+labNoEvidence	No hay tiros que cumplan el criterio.	Nenhuma finalização corresponde ao critério.	Δεν υπάρχουν σουτ που πληρούν το κριτήριο.
+labRetry	Reintentar	Tentar novamente	Προσπάθησε ξανά
+labHistory	Historial de intentos	Histórico de tentativas	Ιστορικό προσπαθειών
+labFirst	Primer intento	Primeira tentativa	Πρώτη προσπάθεια
+labReplay	Nuevo intento	Nova tentativa	Νέα προσπάθεια
+labAttempt	%@ · %@ · %@	%@ · %@ · %@	%@ · %@ · %@
+threatTitle	Calidad total de las ocasiones	Qualidade total das chances	Συνολική ποιότητα ευκαιριών
+threatPrompt	¿Qué ataque generó más peligro en el partido?	Qual ataque criou mais perigo durante a partida?	Ποια επίθεση δημιούργησε περισσότερο κίνδυνο στον αγώνα;
+threatRule	Suma los goles esperados (xG) de cada equipo. Un gol o el número de tiros por sí solos no determinan el total.	Some os gols esperados (xG) de cada time. Um gol ou o número de finalizações não determina o total.	Άθροισε τα αναμενόμενα γκολ (xG) κάθε ομάδας. Ένα γκολ ή το πλήθος σουτ δεν καθορίζει το σύνολο.
+qualityTitle	Calidad por tiro	Qualidade por finalização	Ποιότητα ανά σουτ
+qualityPrompt	¿Qué equipo tuvo mayor calidad media por tiro?	Qual time teve a melhor qualidade média por finalização?	Ποια ομάδα είχε μεγαλύτερη μέση ποιότητα ανά σουτ;
+qualityRule	Divide los xG de cada equipo entre su propio número de tiros.	Divida o xG de cada time pelo seu número de finalizações.	Διαίρεσε τα συνολικά xG κάθε ομάδας με τον δικό της αριθμό σουτ.
+territoryTitle	Tiros dentro del área	Finalizações na área	Σουτ εντός περιοχής
+territoryPrompt	¿Qué equipo remató más veces dentro del área?	Qual time finalizou mais vezes dentro da área?	Ποια ομάδα σούταρε περισσότερες φορές μέσα στην περιοχή;
+territoryRule	Cuenta todos los tiros con x ≥ 84 e y entre 20 y 80, incluidos ambos extremos.	Conte todas as finalizações com x ≥ 84 e y entre 20 e 80, inclusive.	Μέτρησε όλα τα σουτ με x ≥ 84 και y από 20 έως 80, μαζί με τα όρια.
+openingTitle	Los primeros 30 minutos	Os primeiros 30 minutos	Τα πρώτα 30 λεπτά
+openingPrompt	¿Qué equipo sumó más xG entre los minutos 1 y 30?	Qual time somou mais xG entre os minutos 1 e 30?	Ποια ομάδα συγκέντρωσε περισσότερα xG στα λεπτά 1–30;
+openingRule	Suma solo los tiros entre el minuto 1 y el 30, ambos incluidos.	Some apenas as finalizações do minuto 1 ao 30, inclusive.	Άθροισε μόνο τα σουτ από το 1ο έως και το 30ό λεπτό.
+middleTitle	Los 30 minutos centrales	Os 30 minutos intermediários	Τα μεσαία 30 λεπτά
+middlePrompt	¿Qué equipo sumó más xG entre los minutos 31 y 60?	Qual time somou mais xG entre os minutos 31 e 60?	Ποια ομάδα συγκέντρωσε περισσότερα xG στα λεπτά 31–60;
+middleRule	Suma solo los tiros entre el minuto 31 y el 60, ambos incluidos.	Some apenas as finalizações do minuto 31 ao 60, inclusive.	Άθροισε μόνο τα σουτ από το 31ο έως και το 60ό λεπτό.
+closingTitle	Los últimos 30 minutos	Os últimos 30 minutos	Τα τελευταία 30 λεπτά
+closingPrompt	¿Qué equipo sumó más xG entre los minutos 61 y 90?	Qual time somou mais xG entre os minutos 61 e 90?	Ποια ομάδα συγκέντρωσε περισσότερα xG στα λεπτά 61–90;
+closingRule	Suma solo los tiros entre el minuto 61 y el 90, ambos incluidos.	Some apenas as finalizações do minuto 61 ao 90, inclusive.	Άθροισε μόνο τα σουτ από το 61ο έως και το 90ό λεπτό.
+possessionTitle	Mismo tiempo de posesión	Mesmo tempo de posse	Ίδιος χρόνος κατοχής
+possessionPrompt	¿Qué equipo generó más xG por 10 minutos de posesión?	Qual time gerou mais xG por 10 minutos de posse?	Ποια ομάδα δημιούργησε περισσότερα xG ανά 10 λεπτά κατοχής;
+possessionRule	Multiplica los xG por 600 y divide por los segundos de posesión del equipo.	Multiplique o xG total por 600 e divida pelos segundos de posse da equipe.	Πολλαπλασίασε τα συνολικά xG επί 600 και διαίρεσε με τα δευτερόλεπτα κατοχής της ομάδας.
+accuracyTitle	Precisión de tiro	Precisão das finalizações	Ακρίβεια σουτ
+accuracyPrompt	¿Qué equipo tuvo mayor proporción de tiros a puerta?	Qual equipe acertou o gol com uma proporção maior de finalizações?	Ποια ομάδα είχε μεγαλύτερο ποσοστό σουτ στην εστία;
+accuracyRule	Suma goles y paradas y divide por todos los tiros del equipo.	Some gols e defesas e divida por todas as finalizações do time.	Πρόσθεσε γκολ και αποκρούσεις και διαίρεσε με όλα τα σουτ της ομάδας.
+finishingTitle	Goles marcados	Gols marcados	Γκολ που σημειώθηκαν
+finishingPrompt	¿Qué equipo marcó más goles?	Qual time marcou mais gols?	Ποια ομάδα πέτυχε περισσότερα γκολ;
+finishingRule	Cuenta únicamente los tiros marcados como Gol. Los xG miden la calidad de las ocasiones.	Conte apenas finalizações marcadas como Gol. O xG descreve a qualidade das chances.	Μέτρησε μόνο σουτ με ένδειξη «Γκολ». Τα xG δείχνουν ποιότητα ευκαιρίας.
+concentrationTitle	Peso de la mejor ocasión	Peso da melhor chance	Μερίδιο της καλύτερης ευκαιρίας
+concentrationPrompt	¿Para qué equipo supuso una mayor parte de los xG el tiro de más valor?	Para qual time a melhor chance representou uma fatia maior do xG?	Σε ποια ομάδα το κορυφαίο σουτ κάλυψε μεγαλύτερο μερίδιο των xG;
+concentrationRule	Divide el mayor xG de un tiro entre los xG totales de su equipo.	Divida o maior xG individual pelo xG total de cada equipe.	Διαίρεσε τη μέγιστη τιμή xG ενός σουτ με τα συνολικά xG της ομάδας.
+labEvidence	Tiros para revisar	Finalizações para revisar	Σουτ προς εξέταση
+labInputsTotal	Total: %@ xG · Tiros: %@	Total: %@ xG · Finalizações: %@	Σύνολο: %@ xG · Σουτ: %@
+labInputsCount	Tiros que cumplen: %@ / %@	Finalizações válidas: %@ / %@	Σουτ που πληρούν το κριτήριο: %@ / %@
+labInputsRate	%@ xG en %@ s de posesión	%@ xG em %@ s de posse	%@ xG σε %@ δευτ. κατοχής
+labInputsShare	Mejor tiro: %@ xG · Total: %@ xG	Melhor finalização: %@ xG · Total: %@ xG	Καλύτερο σουτ: %@ xG · Σύνολο: %@ xG
+labPrivacy	Los intentos se guardan en este dispositivo.	As tentativas ficam neste dispositivo.	Οι προσπάθειες αποθηκεύονται σε αυτή τη συσκευή.
+labMapEnds	Los círculos son del equipo A y los rombos del B. Ambos atacan a la derecha. Una marca mayor significa más xG.	Círculos indicam A, losangos indicam B. Os times atacam à direita. Marcas maiores indicam xG mais alto.	Οι κύκλοι δείχνουν την ομάδα Α και οι ρόμβοι τη Β. Επιτίθενται προς τα δεξιά. Μεγαλύτερο σημάδι σημαίνει μεγαλύτερο xG.
+labSelectShot	Seleccionar un tiro	Selecionar finalização	Επιλογή σουτ
+labNone	Ninguno	Nenhum	Κανένα
+labColumnShot	Tiro	Finalização	Σουτ
+labColumnMinute	Min	Min	Λεπτό
+labNotes	Notas al margen	Notas de margem	Σημειώσεις περιθωρίου
+labInsideNote	Dentro del área. Esta ocasión suma %@ xG al total del equipo.	Dentro da área. Essa chance soma %@ xG ao total do time.	Μέσα στην περιοχή. Η ευκαιρία προσθέτει %@ xG στο σύνολο.
+labOutsideNote	Fuera del área. Este tiro aporta %@ xG al total del ataque.	Fora da área. Essa finalização soma %@ xG ao total do ataque.	Εκτός περιοχής. Το σουτ συνεισφέρει %@ xG στο σύνολο της επίθεσης.
+onboardSkip	Omitir	Pular	Παράλειψη
+onboardNext	Siguiente	Avançar	Επόμενο
+onboardOpen	Abrir el tiro B3	Abrir a finalização B3	Άνοιξε το σουτ B3
+onboardPage	Escena %@	Cena %@	Σκηνή %@
+onboardTitle0	Un tiro empieza con un punto.	Uma finalização começa com um ponto.	Ένα σουτ ξεκινά από ένα σημείο.
+onboardBody0	Marca dónde golpeó la pelota el jugador. Ese punto es la primera pista.	Marque onde o jogador chutou a bola. Esse ponto é a primeira pista.	Σημείωσε πού χτύπησε ο παίκτης την μπάλα. Είναι το πρώτο στοιχείο.
+onboardTitle1	Dale peso a la ocasión.	Dê peso à chance.	Δώσε βάρος στην ευκαιρία.
+onboardBody1	Los goles esperados o xG describen la calidad de cada ocasión. Cuanto mayor sea el valor, mayor será la marca.	Os gols esperados, ou xG, descrevem a qualidade da chance. Valores mais altos geram marcas maiores.	Τα αναμενόμενα γκολ, xG, περιγράφουν την ποιότητα μιας ευκαιρίας. Οι μεγαλύτερες τιμές έχουν μεγαλύτερα σημάδια.
+onboardTitle2	Lee todo el campo.	Leia o campo todo.	Διάβασε ολόκληρο το γήπεδο.
+onboardBody2	Los tiros forman un mapa. Abre B3 para ver el minuto, la ubicación y su xG.	As finalizações formam um mapa. Abra B3 para ver o minuto, a posição e o xG.	Τα σουτ σχηματίζουν χάρτη. Άνοιξε το B3 για να δεις λεπτό, θέση και xG.
+labPersonalNote	Tu nota	Sua nota	Η σημείωσή σου
+labPersonalNotePrompt	¿Qué destaca en este tiro?	O que chama a atenção nessa finalização?	Τι ξεχωρίζει σε αυτό το σουτ;
+exportFile	Exportar archivo	Exportar arquivo	Εξαγωγή αρχείου
+importFile	Importar archivo	Importar arquivo	Εισαγωγή αρχείου
+fileImported	Archivo importado	Arquivo importado	Το αρχείο εισήχθη
+certificateFilename	Certificado	Certificado	Πιστοποιητικό
+progressFilename	Progreso del curso	Progresso do curso	Πρόοδος μαθήματος
+fileFailed	No se pudo completar la operación con el archivo.	Não foi possível concluir a operação com o arquivo.	Δεν ήταν δυνατή η ολοκλήρωση της ενέργειας αρχείου.

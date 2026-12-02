@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/AsterChecks-primary.dia",
+    "emit-module-dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/AsterChecks-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/AsterChecks-primary-emit-module.dia",
+    "pch" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/AsterChecks-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/AsterChecks-primary.swiftdeps"
+  },
+  "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Checks/TraverseQuill4.swift" : {
+    "const-values" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4.swiftconstvalues",
+    "dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4.d",
+    "diagnostics" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4.dia",
+    "index-unit-output-path" : "/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4.o",
+    "llvm-bc" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4.bc",
+    "object" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4.o",
+    "swift-dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4.swiftdeps",
+    "swiftmodule" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/UniCalbetSimulator/Build/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterChecks.build/Objects-normal/arm64/TraverseQuill4~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,6 @@
+Target dependency graph (3 targets)
+Target 'AsterChecks' in project 'AnalyticsSchool'
+➜ Explicit dependency on target 'AsterCourse' in project 'AnalyticsSchool'
+Target 'AsterCourse' in project 'AnalyticsSchool'
+➜ Explicit dependency on target 'AsterCards' in project 'AnalyticsSchool'
+Target 'AsterCards' in project 'AnalyticsSchool' (no dependencies)

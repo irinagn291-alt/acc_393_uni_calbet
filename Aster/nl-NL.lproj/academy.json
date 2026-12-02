@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Cursus",
+    "cases": "Wedstrijdlab",
+    "glossary": "Woordenlijst",
+    "final": "Eindtoets",
+    "settings": "Jouw leeromgeving",
+    "headline": "Lees het spel.",
+    "intro": "Korte lessen om het spel beter te lezen.",
+    "today": "Les van de dag",
+    "continue": "Les openen",
+    "progress": "Voortgang",
+    "chapters": "Hoofdstukken",
+    "completed": "Voltooid",
+    "streak": "Dagen op rij",
+    "minutes": "min lezen",
+    "key": "Onthoud",
+    "quiz": "Hoofdstuktoets",
+    "startQuiz": "Test je kennis",
+    "answer": "Antwoord controleren",
+    "next": "Volgende vraag",
+    "finish": "Bekijk het resultaat",
+    "correct": "Dat klopt",
+    "incorrect": "Kijk nog eens",
+    "pass": "Goed begrepen",
+    "retryTitle": "Nog even oefenen",
+    "retry": "Opnieuw proberen",
+    "done": "Klaar",
+    "chapterRule": "Beantwoord beide vragen goed om dit hoofdstuk af te ronden. Je mag onbeperkt opnieuw proberen.",
+    "labIntro": "Drie verzonnen wedstrijden om te leren wat de cijfers buiten beeld laten.",
+    "fiction": "Fictief leervoorbeeld",
+    "observation": "Wat er gebeurde",
+    "interpret": "Hoe lees je dit?",
+    "caution": "Beperkingen van de analyse",
+    "markRead": "Markeren als bestudeerd",
+    "studied": "Bestudeerd",
+    "search": "Termen zoeken",
+    "noTerms": "Geen overeenkomende termen",
+    "finalIntro": "Breng de ideeën samen",
+    "finalRule": "Minstens 10 van de 12 antwoorden moeten kloppen. Pogingen zijn onbeperkt. Rond ook de zes hoofdstukken en drie analyses af voor je certificaat.",
+    "beginFinal": "Eindtoets beginnen",
+    "best": "Beste resultaat",
+    "attempts": "Pogingen",
+    "certificate": "Certificaat",
+    "certificateRule": "Rond zes hoofdstukken, drie analyses en de eindtoets af om je certificaat te verdienen.",
+    "name": "Naam op certificaat",
+    "export": "PDF-certificaat maken",
+    "share": "PDF delen",
+    "certBody": "heeft de basiscursus van Uni Calbet over voetbalstatistieken voltooid.",
+    "certNote": "Persoonlijk leerbewijs zonder officiële accreditatie",
+    "language": "Taal",
+    "device": "Toesteltaal",
+    "reminders": "Studieherinneringen",
+    "reminderInfo": "Kies het lestijdstip. Je krijgt alleen een avondherinnering als je een reeks hebt en vandaag nog niet geleerd hebt. Je toestel plant de herinneringen.",
+    "enable": "Herinneringen aanzetten",
+    "disable": "Herinneringen uitzetten",
+    "time": "Dagelijks lestijdstip",
+    "denied": "Meldingen staan uit in de systeeminstellingen. Je houdt toegang tot de cursus.",
+    "openSettings": "Systeeminstellingen openen",
+    "lessonNotice": "Je dagelijkse les staat klaar",
+    "streakNotice": "Houd je leerreeks vol",
+    "streakBody": "Een korte toets vandaag houdt je reeks in stand.",
+    "cloud": "iCloud-voortgang",
+    "sync": "Synchroniseren",
+    "syncing": "Bezig met synchroniseren…",
+    "synced": "Voortgang opgeslagen in iCloud",
+    "local": "Op dit toestel opgeslagen",
+    "noCloud": "iCloud is niet beschikbaar. Je voortgang staat op dit toestel. Log in bij iCloud in Instellingen en probeer opnieuw.",
+    "syncError": "Synchronisatie mislukt. Je voortgang staat lokaal. Probeer opnieuw wanneer je online bent.",
+    "privacy": "Privacy en gegevens",
+    "privacyBody": "Geen advertenties of tracking. De cursus werkt offline en je voortgang staat op dit toestel. Herinneringen zijn optioneel. Je naam wordt alleen gebruikt om hier je PDF-certificaat te maken.",
+    "metricDay": "Statistiek van de dag",
+    "widgetTitle": "Leren in één oogopslag",
+    "widgetBody": "Een dagelijkse term, je voortgang en je volgende les.",
+    "ready": "Les klaar",
+    "readChapter": "Hoofdstuk lezen",
+    "backCourse": "Terug naar cursus",
+    "errorPDF": "De PDF kon niet worden gemaakt. Probeer opnieuw.",
+    "offline": "Volledige cursus offline",
+    "review": "Je antwoorden bekijken",
+    "tagLab": "Live schotnotitieboek",
+    "tagGuide": "Kies de uitkomst en tik op de schotzone. Leg een echte spelfase vast en vergelijk de aantallen.",
+    "tagLeft": "Links",
+    "tagCentre": "Midden",
+    "tagRight": "Rechts",
+    "tagGoal": "Doelpunt",
+    "tagMiss": "Geen doelpunt",
+    "tagUndo": "Laatste schot ongedaan maken",
+    "tagLimit": "De laatste 240 schoten blijven op dit toestel. De zonetotalen meten volume, zonder druk of kwaliteit mee te wegen.",
+    "tagCount": "Doelpunten / schoten"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Balbezit is geen controle",
+      "kicker": "Begin bij de bal",
+      "summary": "Begrijp wat het percentage balbezit zegt.",
+      "body": [
+        "Balbezit is de gemeten speeltijd waarin een ploeg de bal heeft. Vergelijk cijfers van dezelfde aanbieder.",
+        "A heeft 65% balbezit en twee balcontacten in de zestien. B heeft met 35% acht contacten. A kan veilig rondspelen terwijl B direct aanvalt.",
+        "Kijk naar het speelgebied, de toegang tot gevaarlijke zones en de stand. Een ploeg op voorsprong kan ongevaarlijk balbezit toelaten."
+      ],
+      "takeaway": "Lees balbezit samen met locatie en wedstrijdcontext."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Kwaliteit van kansen",
+      "kicker": "Kijk voorbij de uitslag",
+      "summary": "Beschrijf schotkwaliteit met verwachte doelpunten.",
+      "body": [
+        "Verwachte doelpunten, of xG, schatten een schot aan de hand van eerdere schoten. Positie, hoek en type voorzet of pass zijn veelgebruikte factoren.",
+        "Vijf schoten van 0,10 leveren 0,50 xG op. Dat vat de kansen samen. De werkelijke uitslag kan sterk afwijken.",
+        "Ga na of het model strafschoppen, rebounds en verdedigende druk meeneemt. Een totaal garandeert geen uitslag."
+      ],
+      "takeaway": "xG beschrijft kansen met een model."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Aantal en precisie",
+      "kicker": "Tel en beoordeel",
+      "summary": "Maak onderscheid tussen aantal, plek en uitvoering.",
+      "body": [
+        "Schotvolume telt pogingen. Schoten op doel omvatten meestal doelpunten en reddingen, afhankelijk van de aanbieder.",
+        "A schiet twaalf keer van afstand en B vier keer van dichtbij. Bekijk plek en kwaliteit samen.",
+        "Een schotkaart laat het verschil zien. Houd geblokkeerde schoten apart als je bron dat ook doet."
+      ],
+      "takeaway": "Tel de pogingen en bekijk hun kwaliteit."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Druk en speelgebied",
+      "kicker": "Vind de context",
+      "summary": "Lees PPDA en veldoverwicht zorgvuldig.",
+      "body": [
+        "PPDA telt passes van de tegenstander per defensieve actie in een bepaald gebied. Een lagere waarde kan wijzen op vaker ingrijpen.",
+        "Veldoverwicht is vaak het aandeel geslaagde passes in het aanvallende derde. 70% wijst op terreinwinst, niet automatisch op betere kansen.",
+        "Een achterstaand team kan later meer druk zetten. Vergelijk dezelfde wedstrijdsituatie en kijk waar de bal wordt heroverd."
+      ],
+      "takeaway": "Cijfers beschrijven patronen. Video laat de uitvoering zien."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Trends vragen tijd",
+      "kicker": "Respecteer de steekproef",
+      "summary": "Trek geen blijvende conclusie uit een korte reeks.",
+      "body": [
+        "Een steekproef bestaat uit waarnemingen. Drie wedstrijden zeggen minder dan dertig vergelijkbare wedstrijden. Tegenstanders, blessures en rode kaarten beïnvloeden het beeld.",
+        "Een voortschrijdend gemiddelde vlakt schommelingen af. Het gemiddelde van 4, 8 en 6 is 6. Laat de afzonderlijke tellingen zien.",
+        "Extra waarnemingen helpen als ze relevant en vergelijkbaar zijn. Een andere trainer of rol kan een oud gemiddelde verouderen."
+      ],
+      "takeaway": "Noem de steekproefgrootte en de omstandigheden."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Eerlijk vergelijken",
+      "kicker": "Bouw een uitleg op",
+      "summary": "Combineer verhoudingen, rollen en onzekerheid.",
+      "body": [
+        "Per 90 minuten deel je het aantal door de speeltijd en vermenigvuldig je met 90. Drie schoten in 180 minuten zijn 1,5 per 90.",
+        "Vergelijk vergelijkbare rollen en genoeg speelminuten. Een invaller tegen een vermoeide verdediging speelt in een andere situatie dan een basisspeler tegen een compact blok.",
+        "Scheid waarneming, interpretatie en beperking. Noem de meting, een verklaring en het bewijs dat nog nodig is."
+      ],
+      "takeaway": "Beschrijf eerst, verklaar zorgvuldig en benoem onzekerheid."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Een ploeg heeft 65% balbezit. Wat weet je?",
+      "choices": [
+        "Ze kreeg de beste kansen",
+        "Ze had volgens de meting langer de bal",
+        "Ze beheerste alle zones"
+      ],
+      "answer": 1,
+      "reason": "Lees balbezit samen met locatie en wedstrijdcontext."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "Wat geeft balbezit het meeste context?",
+      "choices": [
+        "Shirtkleur",
+        "Alleen de naam van het stadion",
+        "Speelgebied, zone-entrees en tussenstand"
+      ],
+      "answer": 2,
+      "reason": "Kijk naar het speelgebied, de toegang tot gevaarlijke zones en de stand. Een ploeg op voorsprong kan ongevaarlijk balbezit toelaten."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Vijf schoten van 0,10 xG leveren…",
+      "choices": [
+        "0,50 xG",
+        "5 doelpunten",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Vijf schoten van 0,10 leveren 0,50 xG op. Dat vat de kansen samen. De werkelijke uitslag kan sterk afwijken."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Waarom kunnen xG-bronnen verschillen?",
+      "choices": [
+        "Elk schot heeft één universele waarde",
+        "Modelvariabelen kunnen verschillen",
+        "xG is altijd de eindstand"
+      ],
+      "answer": 1,
+      "reason": "Verwachte doelpunten, of xG, schatten een schot aan de hand van eerdere schoten. Positie, hoek en type voorzet of pass zijn veelgebruikte factoren."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 afstandsschoten tegenover 4 van dichtbij. Wat nu?",
+      "choices": [
+        "Noem het hoogste aantal beter",
+        "Negeer de locatie",
+        "Vergelijk locatie en kwaliteit"
+      ],
+      "answer": 2,
+      "reason": "A schiet twaalf keer van afstand en B vier keer van dichtbij. Bekijk plek en kwaliteit samen."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Wat maakt de schotvergelijking betrouwbaar?",
+      "choices": [
+        "Gebruik consistente definities",
+        "Tel blokkades als reddingen",
+        "Ga ervan uit dat alle schoten even gevaarlijk zijn"
+      ],
+      "answer": 0,
+      "reason": "Schotvolume telt pogingen. Schoten op doel omvatten meestal doelpunten en reddingen, afhankelijk van de aanbieder."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Een lagere PPDA kan wijzen op…",
+      "choices": [
+        "Zeker meer doelpunten",
+        "Vaker defensief ingrijpen",
+        "Minder balbezit in elke wedstrijd"
+      ],
+      "answer": 1,
+      "reason": "PPDA telt passes van de tegenstander per defensieve actie in een bepaald gebied. Een lagere waarde kan wijzen op vaker ingrijpen."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "Wat beschrijft 70% veldoverwicht vooral?",
+      "choices": [
+        "Een zekere uitslag",
+        "De conditie van elke speler",
+        "Het aandeel activiteit in de aanvallende zone"
+      ],
+      "answer": 2,
+      "reason": "Veldoverwicht is vaak het aandeel geslaagde passes in het aanvallende derde. 70% wijst op terreinwinst, niet automatisch op betere kansen."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Wat is het gemiddelde van 4, 8 en 6 schoten?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Een voortschrijdend gemiddelde vlakt schommelingen af. Het gemiddelde van 4, 8 en 6 is 6. Laat de afzonderlijke tellingen zien."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Welke verandering kan een oude trend minder relevant maken?",
+      "choices": [
+        "Dezelfde definitie hanteren",
+        "Een andere trainer en nieuwe rollen",
+        "De steekproefgrootte tonen"
+      ],
+      "answer": 1,
+      "reason": "Extra waarnemingen helpen als ze relevant en vergelijkbaar zijn. Een andere trainer of rol kan een oud gemiddelde verouderen."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "Hoeveel schoten per 90 zijn 3 schoten in 180 minuten?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Per 90 minuten deel je het aantal door de speeltijd en vermenigvuldig je met 90. Drie schoten in 180 minuten zijn 1,5 per 90."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "Wat hoort in een zorgvuldig verslag?",
+      "choices": [
+        "Waarneming, interpretatie en beperkingen",
+        "Slechts één totaal",
+        "Een stellige bewering"
+      ],
+      "answer": 0,
+      "reason": "Scheid waarneming, interpretatie en beperking. Noem de meting, een verklaring en het bewijs dat nog nodig is."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Geduldig rondspelen",
+      "numbers": "65 % / 35 %",
+      "observation": "Na 60 minuten staat A 0–1 achter. A heeft 65% balbezit en twee balcontacten in de zestien. B heeft er acht.",
+      "interpretation": "A heeft 65% balbezit en twee balcontacten in de zestien. B heeft met 35% acht contacten. A kan veilig rondspelen terwijl B direct aanvalt.",
+      "limitation": "Kijk naar het speelgebied, de toegang tot gevaarlijke zones en de stand. Een ploeg op voorsprong kan ongevaarlijk balbezit toelaten.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Veel schoten, weinig ruimte",
+      "numbers": "12 / 4",
+      "observation": "A schiet 12 keer van buiten de zestien voor 0,60 xG. B schiet vier keer dichtbij voor 1,20 xG. De fictieve uitslag is 1–1.",
+      "interpretation": "A schiet twaalf keer van afstand en B vier keer van dichtbij. Bekijk plek en kwaliteit samen.",
+      "limitation": "Een schotkaart laat het verschil zien. Houd geblokkeerde schoten apart als je bron dat ook doet.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "Een trend in drie wedstrijden",
+      "numbers": "4 → 8 → 6",
+      "observation": "Een ploeg noteert 4, 8 en 6 schoten. Bij twee tegenstanders wordt iemand weggestuurd. Een nieuwe trainer past de formatie aan voor de eerste wedstrijd.",
+      "interpretation": "Een voortschrijdend gemiddelde vlakt schommelingen af. Het gemiddelde van 4, 8 en 6 is 6. Laat de afzonderlijke tellingen zien.",
+      "limitation": "Extra waarnemingen helpen als ze relevant en vergelijkbaar zijn. Een andere trainer of rol kan een oud gemiddelde verouderen.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Balbezit",
+      "definition": "Balbezit is de gemeten speeltijd waarin een ploeg de bal heeft. Vergelijk cijfers van dezelfde aanbieder."
+    },
+    {
+      "id": "xg",
+      "term": "Verwachte doelpunten (xG)",
+      "definition": "Verwachte doelpunten, of xG, schatten een schot aan de hand van eerdere schoten. Positie, hoek en type voorzet of pass zijn veelgebruikte factoren."
+    },
+    {
+      "id": "volume",
+      "term": "Schotvolume",
+      "definition": "Schotvolume telt pogingen. Schoten op doel omvatten meestal doelpunten en reddingen, afhankelijk van de aanbieder."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA telt passes van de tegenstander per defensieve actie in een bepaald gebied. Een lagere waarde kan wijzen op vaker ingrijpen."
+    },
+    {
+      "id": "tilt",
+      "term": "Veldoverwicht",
+      "definition": "Veldoverwicht is vaak het aandeel geslaagde passes in het aanvallende derde. 70% wijst op terreinwinst, niet automatisch op betere kansen."
+    },
+    {
+      "id": "sample",
+      "term": "Steekproefgrootte",
+      "definition": "Een steekproef bestaat uit waarnemingen. Drie wedstrijden zeggen minder dan dertig vergelijkbare wedstrijden. Tegenstanders, blessures en rode kaarten beïnvloeden het beeld."
+    },
+    {
+      "id": "rolling",
+      "term": "Voortschrijdend gemiddelde",
+      "definition": "Een voortschrijdend gemiddelde vlakt schommelingen af. Het gemiddelde van 4, 8 en 6 is 6. Laat de afzonderlijke tellingen zien."
+    },
+    {
+      "id": "per90",
+      "term": "Per 90 minuten",
+      "definition": "Per 90 minuten deel je het aantal door de speeltijd en vermenigvuldig je met 90. Drie schoten in 180 minuten zijn 1,5 per 90."
+    },
+    {
+      "id": "context",
+      "term": "Wedstrijdsituatie",
+      "definition": "Kijk naar het speelgebied, de toegang tot gevaarlijke zones en de stand. Een ploeg op voorsprong kan ongevaarlijk balbezit toelaten."
+    },
+    {
+      "id": "comparability",
+      "term": "Vergelijkbaarheid",
+      "definition": "Vergelijk vergelijkbare rollen en genoeg speelminuten. Een invaller tegen een vermoeide verdediging speelt in een andere situatie dan een basisspeler tegen een compact blok."
+    },
+    {
+      "id": "model",
+      "term": "Modelvariabelen",
+      "definition": "Ga na of het model strafschoppen, rebounds en verdedigende druk meeneemt. Een totaal garandeert geen uitslag."
+    },
+    {
+      "id": "interpretation",
+      "term": "Interpretatie",
+      "definition": "Scheid waarneming, interpretatie en beperking. Noem de meting, een verklaring en het bewijs dat nog nodig is."
+    }
+  ]
+}

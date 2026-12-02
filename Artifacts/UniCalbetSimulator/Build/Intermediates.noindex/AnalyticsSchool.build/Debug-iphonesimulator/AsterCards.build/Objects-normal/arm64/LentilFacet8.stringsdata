@@ -1,0 +1,64 @@
+{
+  "source": "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Cards/LentilFacet8.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%lld/6",
+        "location": {
+          "startingColumn": 82,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 6",
+        "location": {
+          "startingColumn": 161,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 447,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld/6",
+        "location": {
+          "startingColumn": 165,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld/3",
+        "location": {
+          "startingColumn": 653,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld/12",
+        "location": {
+          "startingColumn": 816,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "learningDescription",
+        "location": {
+          "startingColumn": 206,
+          "startingLine": 29
+        }
+      }
+    ]
+  },
+  "version": 1
+}

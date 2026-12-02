@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FormatVersion</key>
+	<integer>1</integer>
+	<key>Store</key>
+	<dict>
+		<key>AsterChecks</key>
+		<dict>
+			<key>UniCalbetLabChecks</key>
+			<dict>
+				<key>test00FreshProfileWithLargeText</key>
+				<dict>
+					<key>mrnet</key>
+					<real>39.57846999168396</real>
+				</dict>
+				<key>test01EqualShotCountsAndHistory</key>
+				<dict>
+					<key>mrnet</key>
+					<real>39.625685930252075</real>
+				</dict>
+				<key>test02WeeklyBlindAndMastery</key>
+				<dict>
+					<key>mrnet</key>
+					<real>12.61260998249054</real>
+				</dict>
+				<key>test03RequestedLocales</key>
+				<dict>
+					<key>mrnet</key>
+					<real>58.875474095344543</real>
+				</dict>
+				<key>test04OnboardingSkipAndRepeat</key>
+				<dict>
+					<key>mrnet</key>
+					<real>17.28781795501709</real>
+				</dict>
+				<key>test05OnboardingMorphAndEpisode</key>
+				<dict>
+					<key>mrnet</key>
+					<real>21.020467042922974</real>
+				</dict>
+				<key>test06OnboardingButtonsWithReducedMotion</key>
+				<dict>
+					<key>mrnet</key>
+					<real>15.76798403263092</real>
+				</dict>
+				<key>test07BrandInSettingsAndWidgets</key>
+				<dict>
+					<key>mrnet</key>
+					<real>10.968060970306396</real>
+				</dict>
+			</dict>
+			<key>qH8z1_26</key>
+			<dict>
+				<key>test01FullCourseCertificateAndPersistence</key>
+				<dict>
+					<key>mrnet</key>
+					<real>140.08060097694397</real>
+				</dict>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

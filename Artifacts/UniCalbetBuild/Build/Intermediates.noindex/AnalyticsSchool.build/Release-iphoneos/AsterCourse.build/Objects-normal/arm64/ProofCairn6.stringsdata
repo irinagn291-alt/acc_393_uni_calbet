@@ -1,0 +1,64 @@
+{
+  "source": "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Aster/ProofCairn6.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%lld / %lld",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / %lld",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 12",
+        "location": {
+          "startingColumn": 118,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 281,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 6 · %@",
+        "location": {
+          "startingColumn": 10,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 3 · %@",
+        "location": {
+          "startingColumn": 10,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / 12 · %@",
+        "location": {
+          "startingColumn": 10,
+          "startingLine": 50
+        }
+      }
+    ]
+  },
+  "version": 1
+}

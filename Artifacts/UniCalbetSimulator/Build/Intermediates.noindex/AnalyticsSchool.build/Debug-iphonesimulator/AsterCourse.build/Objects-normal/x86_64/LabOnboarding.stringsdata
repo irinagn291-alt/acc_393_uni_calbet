@@ -1,0 +1,24 @@
+{
+  "source": "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Aster/LabOnboarding.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "UNI CALBET",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "B3",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 36
+        }
+      }
+    ]
+  },
+  "version": 1
+}

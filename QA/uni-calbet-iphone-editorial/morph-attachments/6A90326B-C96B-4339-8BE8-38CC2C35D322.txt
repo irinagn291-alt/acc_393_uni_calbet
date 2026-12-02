@@ -1,0 +1,28 @@
+Application, 0x10a8992c0, pid: 90584, label: 'Uni Calbet' <App element pid: 90584>
+  Window (Main), 0x10a899400, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4402364416.4>
+    Other, 0x10a899a40, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4403954944.5>
+      Other, 0x10a899900, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4403957504.6>
+        Other, 0x10a899cc0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4402432512.7>
+          Other, 0x10a899e00, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4449710112.8>
+            ScrollView, 0x10a89a080, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4402400256.9>
+              Other, 0x10a89ad00, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4403021120.10>
+                Other, 0x10a89af80, {{0.0, 0.0}, {402.0, 102.0}} <AX element pid: 90584, elementOrHash.elementID: 4403022912.14>
+              Other, 0x10a89a940, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 90584, elementOrHash.elementID: 4403021568.11>
+              Other, 0x10a89a1c0, {{0.0, 62.0}, {402.0, 743.3}} <AX element pid: 90584, elementOrHash.elementID: 4446861696.12>
+                StaticText, 0x10a899f40, {{22.0, 76.8}, {104.3, 14.3}}, label: 'Uni Calbet' <AX element pid: 90584, elementOrHash.elementID: 4449706912.15>
+                Button, 0x10a89a300, {{347.0, 73.7}, {33.0, 20.3}}, identifier: 'onboard-skip', label: 'Skip' <AX element pid: 90584, elementOrHash.elementID: 4449707712.16>
+                Other, 0x10a89a580, {{22.0, 122.0}, {358.0, 435.7}}, identifier: 'onboard-art' <AX element pid: 90584, elementOrHash.elementID: 4449708512.17>
+                  Other, 0x10a89a6c0, {{22.0, 122.0}, {358.0, 435.7}} <AX element pid: 90584, elementOrHash.elementID: 4449708352.25>
+                  Button, 0x10a89a440, {{22.0, 122.0}, {358.0, 435.7}}, identifier: 'onboard-open-marker', label: 'Open shot B3' <AX element pid: 90584, elementOrHash.elementID: 4449708192.28>
+                StaticText, 0x10a89a800, {{22.0, 573.7}, {220.3, 81.7}}, identifier: 'onboard-title-2', label: 'Read the whole pitch.' <AX element pid: 90584, elementOrHash.elementID: 4449708672.18>
+                StaticText, 0x10a89aa80, {{22.0, 662.3}, {326.0, 58.0}}, label: 'The shots now form a map. Open B3 to see the minute, location and xG of a chance worth revisiting.' <AX element pid: 90584, elementOrHash.elementID: 4449708832.19>
+                Button, 0x10a89abc0, {{22.0, 736.3}, {39.0, 44.0}}, identifier: 'onboard-page-0', label: 'Scene 1' <AX element pid: 90584, elementOrHash.elementID: 4449708992.20>
+                Button, 0x10a89b0c0, {{61.0, 736.3}, {39.0, 44.0}}, identifier: 'onboard-page-1', label: 'Scene 2' <AX element pid: 90584, elementOrHash.elementID: 4449709152.21>
+                Button, 0x10a89ae40, {{100.0, 736.3}, {39.0, 44.0}}, identifier: 'onboard-page-2', label: 'Scene 3', Selected <AX element pid: 90584, elementOrHash.elementID: 4449709312.22>
+                Button, 0x10a89b200, {{224.7, 736.3}, {155.3, 44.0}}, identifier: 'onboard-next', label: 'Open shot B3' <AX element pid: 90584, elementOrHash.elementID: 4449709792.23>
+                  Image, 0x10a89b480, {{241.7, 752.3}, {14.3, 12.0}}, identifier: 'arrow.forward', label: 'Forward-Pointing Arrow' <AX element pid: 90584, elementOrHash.elementID: 4449709472.26>
+                  StaticText, 0x10a89b5c0, {{241.7, 749.3}, {123.3, 18.0}}, label: 'Open shot B3' <AX element pid: 90584, elementOrHash.elementID: 4449709632.27>
+              Other, 0x10a89b340, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 90584, elementOrHash.elementID: 4403914240.13>
+                Other, 0x10a89b700, {{396.0, 99.7}, {3.0, 709.3}} <AX element pid: 90584, elementOrHash.elementID: 4403022016.24>
+              Other, 0x10a89b980, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 90584, elementOrHash.elementID: 4403914240.13>
+                Other, 0x10a89bac0, {{396.0, 99.7}, {3.0, 709.3}} <AX element pid: 90584, elementOrHash.elementID: 4403022016.24>

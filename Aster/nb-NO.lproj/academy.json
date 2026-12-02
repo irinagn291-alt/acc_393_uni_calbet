@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Kurs",
+    "cases": "Kamplab",
+    "glossary": "Ordliste",
+    "final": "Sluttprøve",
+    "settings": "Din læring",
+    "headline": "Les spillet.",
+    "intro": "Korte leksjoner gjør spillet lettere å lese.",
+    "today": "Dagens leksjon",
+    "continue": "Åpne leksjonen",
+    "progress": "Kursfremdrift",
+    "chapters": "Kapitler",
+    "completed": "Fullført",
+    "streak": "Dager på rad",
+    "minutes": "min lesetid",
+    "key": "Husk",
+    "quiz": "Kapittelprøve",
+    "startQuiz": "Test forståelsen din",
+    "answer": "Sjekk svaret",
+    "next": "Neste spørsmål",
+    "finish": "Se resultatet",
+    "correct": "Riktig svar",
+    "incorrect": "Se en gang til",
+    "pass": "Godt forstått",
+    "retryTitle": "Litt mer øving",
+    "retry": "Prøv på nytt",
+    "done": "Ferdig",
+    "chapterRule": "Svar riktig på begge spørsmål for å fullføre kapitlet. Du kan prøve på nytt.",
+    "labIntro": "Tre fiktive kamper der du øver på å forklare det tallene ikke viser.",
+    "fiction": "Fiktivt øvingseksempel",
+    "observation": "Hva skjedde?",
+    "interpret": "Slik tolker du det",
+    "caution": "Analysens begrensninger",
+    "markRead": "Merk som gjennomgått",
+    "studied": "Gjennomgått",
+    "search": "Søk etter begreper",
+    "noTerms": "Ingen treff",
+    "finalIntro": "Samle det du har lært",
+    "finalRule": "Du består med minst 10 av 12 riktige, med ubegrensede forsøk. Fullfør også seks kapitler og tre kampanalyser for å få beviset.",
+    "beginFinal": "Start sluttprøven",
+    "best": "Beste resultat",
+    "attempts": "Forsøk",
+    "certificate": "Kursbevis",
+    "certificateRule": "Fullfør seks kapitler, tre kampanalyser og sluttprøven for å få kursbeviset.",
+    "name": "Navn på kursbeviset",
+    "export": "Lag PDF-kursbevis",
+    "share": "Del PDF",
+    "certBody": "har fullført grunnkurset i fotballstatistikk hos Uni Calbet.",
+    "certNote": "Personlig kursbevis uten offentlig godkjenning",
+    "language": "Språk",
+    "device": "Enhetsspråk",
+    "reminders": "Studiepåminnelser",
+    "reminderInfo": "Velg tid for dagens leksjon. Du får bare kveldspåminnelse hvis du har en aktiv rekke og ikke har studert i dag. Enheten planlegger påminnelsene.",
+    "enable": "Slå på påminnelser",
+    "disable": "Slå av påminnelser",
+    "time": "Tid for dagens leksjon",
+    "denied": "Varsler er slått av i systeminnstillingene. Hele kurset er fortsatt tilgjengelig.",
+    "openSettings": "Åpne systeminnstillingene",
+    "lessonNotice": "Dagens leksjon er klar",
+    "streakNotice": "Fortsett læringsrekken",
+    "streakBody": "En kort kapittelprøve i dag holder rekken i gang.",
+    "cloud": "iCloud-fremdrift",
+    "sync": "Synkroniser nå",
+    "syncing": "Synkroniserer…",
+    "synced": "Fremdrift lagret i iCloud",
+    "local": "Lagret på denne enheten",
+    "noCloud": "iCloud er utilgjengelig. Fremdriften er lagret på enheten. Logg på iCloud i innstillingene og prøv igjen.",
+    "syncError": "Synkroniseringen mislyktes. Fremdriften er lagret lokalt. Prøv igjen når du er på nett.",
+    "privacy": "Personvern og data",
+    "privacyBody": "Ingen reklame eller sporing. Kurset virker uten nett, og fremdriften lagres på enheten. Påminnelser er valgfrie. Navnet ditt brukes bare til å lage PDF-kursbeviset her.",
+    "metricDay": "Dagens måltall",
+    "widgetTitle": "Læringen på et øyeblikk",
+    "widgetBody": "Dagens begrep, fremdriften din og neste leksjon.",
+    "ready": "Leksjonen er klar",
+    "readChapter": "Les kapitlet",
+    "backCourse": "Tilbake til kurset",
+    "errorPDF": "Kunne ikke opprette PDF-filen. Prøv på nytt.",
+    "offline": "Hele kurset uten nett",
+    "review": "Se gjennom svarene dine",
+    "tagLab": "Skuddlogg under kamp",
+    "tagGuide": "Velg utfall og trykk i skuddsonen. Registrer en spillperiode og sammenlign antallene.",
+    "tagLeft": "Venstre",
+    "tagCentre": "Midten",
+    "tagRight": "Høyre",
+    "tagGoal": "Mål",
+    "tagMiss": "Ikke mål",
+    "tagUndo": "Angre siste skudd",
+    "tagLimit": "De siste 240 skuddene lagres på enheten. Sonetallene måler antall uten å ta hensyn til press eller kvalitet.",
+    "tagCount": "Mål / skudd"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Ballbesittelse er ikke kontroll",
+      "kicker": "Start med ballen",
+      "summary": "Forstå hva ballbesittelse måler.",
+      "body": [
+        "Ballbesittelse er andelen av den målte spilletiden der laget har ballen. Bruk samme datakilde.",
+        "A har 65 % og to berøringer i feltet. B har 35 % og åtte. A kan spille trygt rundt mens B angriper direkte.",
+        "Se på områder, innganger i farlige soner og stillingen. Et lag i ledelsen kan tillate ufarlig ballbesittelse."
+      ],
+      "takeaway": "Les ballbesittelse i lys av område og kampbilde."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Sjansekvalitet",
+      "kicker": "Se forbi resultatet",
+      "summary": "Beskriv sjansekvalitet med forventede mål.",
+      "body": [
+        "Forventede mål, xG, anslår hvert skudd med historiske data. Plassering, vinkel og pasningstype er vanlige variabler.",
+        "Fem skudd på 0,10 gir 0,50 xG. Det oppsummerer sjansene. Kampen kan få et helt annet resultat.",
+        "Sjekk om modellen tar med straffer, returer og forsvarspress. Summen garanterer ikke en sluttstilling."
+      ],
+      "takeaway": "xG beskriver sjansene med en modell."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Mengde og presisjon",
+      "kicker": "Tell og vurder",
+      "summary": "Skill antall fra plassering og utførelse.",
+      "body": [
+        "Skuddmengde teller forsøk. Skudd på mål omfatter vanligvis mål og redninger, avhengig av kilden.",
+        "A skyter tolv ganger fra distanse, B fire ganger fra nært hold. Se på sted og kvalitet sammen.",
+        "Skuddkartet viser forskjellen. Skill blokkerte skudd fra skudd på mål hvis kilden gjør det."
+      ],
+      "takeaway": "Tell forsøkene og undersøk kvaliteten."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Press og territorium",
+      "kicker": "Finn sammenhengen",
+      "summary": "Tolk PPDA og baneovertak med varsomhet.",
+      "body": [
+        "PPDA teller motstanderens pasninger per forsvarshandling i et avgrenset område. Et lavere tall kan bety hyppigere inngripen.",
+        "Baneovertak måles ofte som andelen vellykkede pasninger på siste tredel. 70 % sier noe om territorium.",
+        "Et lag som ligger under kan presse mer mot slutten. Sammenlign lignende stillinger og se hvor ballen vinnes."
+      ],
+      "takeaway": "Målene beskriver mønstre. Video viser utførelsen."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Trender tar tid",
+      "kicker": "Respekter utvalget",
+      "summary": "Unngå varige konklusjoner fra en kort serie.",
+      "body": [
+        "Et utvalg er hendelsene du har observert. Tre kamper gir mindre informasjon enn tretti sammenlignbare kamper. Motstandere, skader og utvisninger påvirker bildet.",
+        "Et glidende gjennomsnitt jevner ut svingninger. Gjennomsnittet av 4, 8 og 6 er 6. Ta vare på råtallene.",
+        "Flere observasjoner hjelper når de er relevante og sammenlignbare. En ny trener eller rolle kan gjøre gamle gjennomsnitt mindre nyttige."
+      ],
+      "takeaway": "Oppgi størrelsen på utvalget og vilkårene."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Sammenlign rettferdig",
+      "kicker": "Bygg en forklaring",
+      "summary": "Kombiner rater, roller og usikkerhet.",
+      "body": [
+        "Per 90 minutter er antall delt på minutter ganger 90. Tre skudd på 180 minutter gir 1,5 per 90.",
+        "Sammenlign lignende roller med nok spilletid. En innbytter mot slitne forsvarere har andre vilkår enn en startspiller mot et kompakt forsvar.",
+        "Skill observasjon, tolkning og begrensning. Beskriv målingen, en plausibel forklaring og videre bevis du trenger."
+      ],
+      "takeaway": "Beskriv først, forklar grundig og oppgi usikkerhet."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Et lag har 65 % ballbesittelse. Hva vet vi?",
+      "choices": [
+        "Det skapte de beste sjansene",
+        "Det hadde mer målt tid med ballen",
+        "Det kontrollerte alle soner"
+      ],
+      "answer": 1,
+      "reason": "Les ballbesittelse i lys av område og kampbilde."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "Hva gir ballbesittelse mest sammenheng?",
+      "choices": [
+        "Draktfarge",
+        "Bare stadionnavnet",
+        "Territorium, innganger og kampstillingen"
+      ],
+      "answer": 2,
+      "reason": "Se på områder, innganger i farlige soner og stillingen. Et lag i ledelsen kan tillate ufarlig ballbesittelse."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Fem skudd på 0,10 xG gir…",
+      "choices": [
+        "0,50 xG",
+        "5 mål",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Fem skudd på 0,10 gir 0,50 xG. Det oppsummerer sjansene. Kampen kan få et helt annet resultat."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Hvorfor kan xG-kilder være uenige?",
+      "choices": [
+        "Hvert skudd har én universell verdi",
+        "Modellenes variabler kan variere",
+        "xG er alltid sluttstillingen"
+      ],
+      "answer": 1,
+      "reason": "Forventede mål, xG, anslår hvert skudd med historiske data. Plassering, vinkel og pasningstype er vanlige variabler."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 langskudd mot 4 nærskudd. Hva nå?",
+      "choices": [
+        "Velg den høyeste summen",
+        "Ignorer stedet",
+        "Vurder sted og kvalitet sammen"
+      ],
+      "answer": 2,
+      "reason": "A skyter tolv ganger fra distanse, B fire ganger fra nært hold. Se på sted og kvalitet sammen."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Hva gjør skuddsammenligningen tryggere?",
+      "choices": [
+        "Bruk like definisjoner",
+        "Regn blokkeringer som keeperredninger",
+        "Anta at alle skudd er like farlige"
+      ],
+      "answer": 0,
+      "reason": "Skuddmengde teller forsøk. Skudd på mål omfatter vanligvis mål og redninger, avhengig av kilden."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Lavere PPDA kan tyde på…",
+      "choices": [
+        "Sikkert flere mål",
+        "Hyppigere forsvarsinngrep",
+        "Lavere ballbesittelse i hver kamp"
+      ],
+      "answer": 1,
+      "reason": "PPDA teller motstanderens pasninger per forsvarshandling i et avgrenset område. Et lavere tall kan bety hyppigere inngripen."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "Hva beskriver 70 % baneovertak mest?",
+      "choices": [
+        "Et garantert resultat",
+        "Formen til alle spillere",
+        "Andelen aktivitet i siste tredel"
+      ],
+      "answer": 2,
+      "reason": "Baneovertak måles ofte som andelen vellykkede pasninger på siste tredel. 70 % sier noe om territorium."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Hva er gjennomsnittet av 4, 8 og 6 skudd?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Et glidende gjennomsnitt jevner ut svingninger. Gjennomsnittet av 4, 8 og 6 er 6. Ta vare på råtallene."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Hva kan gjøre en gammel trend mindre relevant?",
+      "choices": [
+        "Samme definisjon",
+        "Ny trener og nye roller",
+        "Å vise utvalgets størrelse"
+      ],
+      "answer": 1,
+      "reason": "Flere observasjoner hjelper når de er relevante og sammenlignbare. En ny trener eller rolle kan gjøre gamle gjennomsnitt mindre nyttige."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "Hvor mange per 90 er 3 skudd på 180 minutter?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Per 90 minutter er antall delt på minutter ganger 90. Tre skudd på 180 minutter gir 1,5 per 90."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "Hva hører hjemme i en grundig kamprapport?",
+      "choices": [
+        "Observasjon, tolkning og begrensninger",
+        "Bare én sum",
+        "En påstand om sikkerhet"
+      ],
+      "answer": 0,
+      "reason": "Skill observasjon, tolkning og begrensning. Beskriv målingen, en plausibel forklaring og videre bevis du trenger."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Tålmodig pasningsspill",
+      "numbers": "65 % / 35 %",
+      "observation": "A ligger under 0–1 etter 60 minutter. A har 65 % ballbesittelse og to berøringer i feltet. B har åtte.",
+      "interpretation": "A har 65 % og to berøringer i feltet. B har 35 % og åtte. A kan spille trygt rundt mens B angriper direkte.",
+      "limitation": "Se på områder, innganger i farlige soner og stillingen. Et lag i ledelsen kan tillate ufarlig ballbesittelse.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Mange skudd, liten plass",
+      "numbers": "12 / 4",
+      "observation": "A avfyrer 12 skudd utenfor feltet for 0,60 xG. B skyter fire fra nært hold for 1,20 xG. Den fiktive kampen ender 1–1.",
+      "interpretation": "A skyter tolv ganger fra distanse, B fire ganger fra nært hold. Se på sted og kvalitet sammen.",
+      "limitation": "Skuddkartet viser forskjellen. Skill blokkerte skudd fra skudd på mål hvis kilden gjør det.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "En trend på tre kamper",
+      "numbers": "4 → 8 → 6",
+      "observation": "Laget har 4, 8 og 6 skudd. To motstandere får en spiller utvist. En ny trener endret formasjonen før første kamp.",
+      "interpretation": "Et glidende gjennomsnitt jevner ut svingninger. Gjennomsnittet av 4, 8 og 6 er 6. Ta vare på råtallene.",
+      "limitation": "Flere observasjoner hjelper når de er relevante og sammenlignbare. En ny trener eller rolle kan gjøre gamle gjennomsnitt mindre nyttige.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Ballbesittelse",
+      "definition": "Ballbesittelse er andelen av den målte spilletiden der laget har ballen. Bruk samme datakilde."
+    },
+    {
+      "id": "xg",
+      "term": "Forventede mål (xG)",
+      "definition": "Forventede mål, xG, anslår hvert skudd med historiske data. Plassering, vinkel og pasningstype er vanlige variabler."
+    },
+    {
+      "id": "volume",
+      "term": "Skuddmengde",
+      "definition": "Skuddmengde teller forsøk. Skudd på mål omfatter vanligvis mål og redninger, avhengig av kilden."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA teller motstanderens pasninger per forsvarshandling i et avgrenset område. Et lavere tall kan bety hyppigere inngripen."
+    },
+    {
+      "id": "tilt",
+      "term": "Baneovertak",
+      "definition": "Baneovertak måles ofte som andelen vellykkede pasninger på siste tredel. 70 % sier noe om territorium."
+    },
+    {
+      "id": "sample",
+      "term": "Utvalgsstørrelse",
+      "definition": "Et utvalg er hendelsene du har observert. Tre kamper gir mindre informasjon enn tretti sammenlignbare kamper. Motstandere, skader og utvisninger påvirker bildet."
+    },
+    {
+      "id": "rolling",
+      "term": "Glidende gjennomsnitt",
+      "definition": "Et glidende gjennomsnitt jevner ut svingninger. Gjennomsnittet av 4, 8 og 6 er 6. Ta vare på råtallene."
+    },
+    {
+      "id": "per90",
+      "term": "Per 90 minutter",
+      "definition": "Per 90 minutter er antall delt på minutter ganger 90. Tre skudd på 180 minutter gir 1,5 per 90."
+    },
+    {
+      "id": "context",
+      "term": "Kampbilde",
+      "definition": "Se på områder, innganger i farlige soner og stillingen. Et lag i ledelsen kan tillate ufarlig ballbesittelse."
+    },
+    {
+      "id": "comparability",
+      "term": "Sammenlignbarhet",
+      "definition": "Sammenlign lignende roller med nok spilletid. En innbytter mot slitne forsvarere har andre vilkår enn en startspiller mot et kompakt forsvar."
+    },
+    {
+      "id": "model",
+      "term": "Modellvariabler",
+      "definition": "Sjekk om modellen tar med straffer, returer og forsvarspress. Summen garanterer ikke en sluttstilling."
+    },
+    {
+      "id": "interpretation",
+      "term": "Tolkning",
+      "definition": "Skill observasjon, tolkning og begrensning. Beskriv målingen, en plausibel forklaring og videre bevis du trenger."
+    }
+  ]
+}

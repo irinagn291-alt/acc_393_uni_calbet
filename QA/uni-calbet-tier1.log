@@ -1,0 +1,5 @@
+PASS Swift language negotiation for all Tier-1 tags, generic languages, legacy choices, ordering, and en-US fallback
+PASS representative decimal and percentage formats
+PASS AsterCourse.app: localized course, widget strings, stable IDs and exact brand in 23 locales
+PASS AsterCards.appex: localized course, widget strings, stable IDs and exact brand in 23 locales
+PASS 100 stable exercise IDs; 116 lab, onboarding and export strings in all 23 locales

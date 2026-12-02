@@ -1,0 +1,24 @@
+{
+  "source": "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Aster/AtriumVellum3.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Uni Calbet",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "UNI CALBET",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 92
+        }
+      }
+    ]
+  },
+  "version": 1
+}

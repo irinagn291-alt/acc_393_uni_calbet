@@ -1,0 +1,149 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project AnalyticsSchool.xcodeproj -scheme AsterCourse -configuration Debug -destination id=0F196D6C-759F-46D0-A29E-5A7ECC35612C -parallel-testing-enabled NO -derivedDataPath Artifacts/UniCalbetSimulator -jobs 2 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO -resultBundlePath QA/uni-calbet-iphone-editorial/Morph.xcresult "-only-testing:AsterChecks/UniCalbetLabChecks/test05OnboardingMorphAndEpisode" test-without-building
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    COMPILER_INDEX_STORE_ENABLE = NO
+    ONLY_ACTIVE_ARCH = YES
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/QA/uni-calbet-iphone-editorial/Morph.xcresult
+
+2026-12-02 04:08:08.056777+0300 AsterChecks-Runner[90573:49759327] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-02 04:08:10.124.
+Test Suite 'AsterChecks.xctest' started at 2026-12-02 04:08:10.124.
+Test Suite 'UniCalbetLabChecks' started at 2026-12-02 04:08:10.124.
+Test Case '-[AsterChecks.UniCalbetLabChecks test05OnboardingMorphAndEpisode]' started.
+    t =     0.00s Start Test at 2026-12-02 04:08:10.127
+    t =     0.02s Set Up
+    t =     0.02s     Open com.analyticsschool.app
+    t =     0.02s         Launch com.analyticsschool.app
+2026-12-02 04:08:10.190 xcodebuild[90541:49758907] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:08:10.190 xcodebuild[90541:49758907] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[90573]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106944310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106978398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.68s             Setting up automation session
+    t =     2.46s             Wait for com.analyticsschool.app to idle
+    t =     4.02s Terminate com.analyticsschool.app:90581
+    t =     5.07s Open com.analyticsschool.app
+    t =     5.07s     Launch com.analyticsschool.app
+2026-12-02 04:08:15.197 xcodebuild[90541:49758907] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:08:15.197 xcodebuild[90541:49758907] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     5.28s         Setting up automation session
+    t =     6.97s         Wait for com.analyticsschool.app to idle
+    t =     8.29s Waiting 5.0s for "onboard-title-0" StaticText to exist
+    t =     9.32s     Checking `Expect predicate `existsNoRetry == 1` for object "onboard-title-0" StaticText`
+    t =     9.33s         Checking existence of `"onboard-title-0" StaticText`
+    t =     9.36s Checking existence of `"Uni Calbet" StaticText`
+    t =     9.37s Find the Target Application 'com.analyticsschool.app'
+    t =     9.44s Added attachment named 'onboarding-point'
+UNI_CALBET_MORPH_START 1796173699.568821
+    t =     9.45s Press Target Application 'com.analyticsschool.app'[0.79, 0.40] for 0.1 seconds, then drag to Target Application 'com.analyticsschool.app'[0.21, 0.40] with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =     9.45s     Wait for com.analyticsschool.app to idle
+    t =     9.45s     Find the Target Application 'com.analyticsschool.app'
+    t =     9.46s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =     9.47s     Synthesize event
+    t =     9.47s         Find the Target Application 'com.analyticsschool.app'
+    t =     9.48s         Find the Target Application 'com.analyticsschool.app'
+    t =     9.49s         Find the Target Application 'com.analyticsschool.app'
+    t =     9.50s         Find the Target Application 'com.analyticsschool.app'
+    t =     9.51s         Find the Target Application 'com.analyticsschool.app'
+    t =    11.09s     Wait for com.analyticsschool.app to idle
+    t =    11.09s Waiting 5.0s for "onboard-title-1" StaticText to exist
+    t =    12.13s     Checking `Expect predicate `existsNoRetry == 1` for object "onboard-title-1" StaticText`
+    t =    12.13s         Checking existence of `"onboard-title-1" StaticText`
+    t =    12.15s Find the Target Application 'com.analyticsschool.app'
+    t =    12.22s Added attachment named 'onboarding-xg'
+    t =    12.22s Press Target Application 'com.analyticsschool.app'[0.21, 0.40] for 0.1 seconds, then drag to Target Application 'com.analyticsschool.app'[0.79, 0.40] with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =    12.22s     Wait for com.analyticsschool.app to idle
+    t =    12.22s     Find the Target Application 'com.analyticsschool.app'
+    t =    12.23s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    12.24s     Synthesize event
+    t =    12.25s         Find the Target Application 'com.analyticsschool.app'
+    t =    12.26s         Find the Target Application 'com.analyticsschool.app'
+    t =    12.27s         Find the Target Application 'com.analyticsschool.app'
+    t =    12.27s         Find the Target Application 'com.analyticsschool.app'
+    t =    12.29s         Find the Target Application 'com.analyticsschool.app'
+    t =    13.87s     Wait for com.analyticsschool.app to idle
+    t =    13.87s Waiting 5.0s for "onboard-title-0" StaticText to exist
+    t =    14.91s     Checking `Expect predicate `existsNoRetry == 1` for object "onboard-title-0" StaticText`
+    t =    14.91s         Checking existence of `"onboard-title-0" StaticText`
+    t =    14.93s Press Target Application 'com.analyticsschool.app'[0.79, 0.40] for 0.1 seconds, then drag to Target Application 'com.analyticsschool.app'[0.21, 0.40] with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =    14.93s     Wait for com.analyticsschool.app to idle
+    t =    14.93s     Find the Target Application 'com.analyticsschool.app'
+    t =    14.94s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    14.95s     Synthesize event
+    t =    14.96s         Find the Target Application 'com.analyticsschool.app'
+    t =    14.97s         Find the Target Application 'com.analyticsschool.app'
+    t =    14.98s         Find the Target Application 'com.analyticsschool.app'
+    t =    14.99s         Find the Target Application 'com.analyticsschool.app'
+    t =    15.00s         Find the Target Application 'com.analyticsschool.app'
+    t =    16.58s     Wait for com.analyticsschool.app to idle
+    t =    16.59s Press Target Application 'com.analyticsschool.app'[0.79, 0.40] for 0.1 seconds, then drag to Target Application 'com.analyticsschool.app'[0.21, 0.40] with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =    16.59s     Wait for com.analyticsschool.app to idle
+    t =    16.59s     Find the Target Application 'com.analyticsschool.app'
+    t =    16.60s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    16.62s     Synthesize event
+    t =    16.62s         Find the Target Application 'com.analyticsschool.app'
+    t =    16.63s         Find the Target Application 'com.analyticsschool.app'
+    t =    16.64s         Find the Target Application 'com.analyticsschool.app'
+    t =    16.65s         Find the Target Application 'com.analyticsschool.app'
+    t =    16.66s         Find the Target Application 'com.analyticsschool.app'
+    t =    18.24s     Wait for com.analyticsschool.app to idle
+    t =    18.25s Waiting 5.0s for "onboard-title-2" StaticText to exist
+    t =    19.28s     Checking `Expect predicate `existsNoRetry == 1` for object "onboard-title-2" StaticText`
+    t =    19.28s         Checking existence of `"onboard-title-2" StaticText`
+    t =    19.30s Find the Target Application 'com.analyticsschool.app'
+    t =    19.38s Added attachment named 'onboarding-map'
+    t =    19.38s Checking existence of `"onboard-open-marker" Any`
+    t =    19.40s Find the "onboard-open-marker" Any
+    t =    19.45s Tap "onboard-open-marker" Button
+    t =    19.45s     Wait for com.analyticsschool.app to idle
+    t =    19.45s     Find the "onboard-open-marker" Button
+    t =    19.47s     Check for interrupting elements affecting "onboard-open-marker" Button
+    t =    19.49s     Synthesize event
+    t =    19.78s     Wait for com.analyticsschool.app to idle
+    t =    19.79s Waiting 5.0s for "lab-selected-shot" StaticText to exist
+    t =    20.82s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    20.82s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    20.84s         Capturing element debug description
+    t =    21.88s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    21.88s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    21.90s         Capturing element debug description
+    t =    22.83s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    22.83s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    22.84s         Capturing element debug description
+    t =    23.88s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    23.88s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    23.90s         Capturing element debug description
+    t =    24.79s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    24.79s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    24.81s         Capturing element debug description
+    t =    24.81s     Checking existence of `"lab-selected-shot" StaticText`
+    t =    24.82s Collecting debug information to assist test failure triage
+    t =    24.82s     Requesting snapshot of accessibility hierarchy for app with pid 90584
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Checks/TraverseQuill4.swift:222: error: -[AsterChecks.UniCalbetLabChecks test05OnboardingMorphAndEpisode] : XCTAssertTrue failed
+    t =    25.01s Tear Down
+Test Case '-[AsterChecks.UniCalbetLabChecks test05OnboardingMorphAndEpisode]' failed (25.247 seconds).
+Test Suite 'UniCalbetLabChecks' failed at 2026-12-02 04:08:35.374.
+	 Executed 1 test, with 1 failure (0 unexpected) in 25.247 (25.250) seconds
+Test Suite 'AsterChecks.xctest' failed at 2026-12-02 04:08:35.375.
+	 Executed 1 test, with 1 failure (0 unexpected) in 25.247 (25.251) seconds
+Test Suite 'Selected tests' failed at 2026-12-02 04:08:35.376.
+	 Executed 1 test, with 1 failure (0 unexpected) in 25.247 (25.252) seconds
+2026-12-02 04:08:35.668 xcodebuild[90541:49759024]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-02 04:08:35.672 xcodebuild[90541:49758907] [MT] IDETestOperationsObserverDebug: 28.512 elapsed -- Testing started completed.
+2026-12-02 04:08:35.672 xcodebuild[90541:49758907] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 04:08:35.672 xcodebuild[90541:49758907] [MT] IDETestOperationsObserverDebug: 28.512 sec, +28.512 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/QA/uni-calbet-iphone-editorial/Morph.xcresult
+
+Failing tests:
+	UniCalbetLabChecks.test05OnboardingMorphAndEpisode()
+
+** TEST EXECUTE FAILED **
+
+Testing started

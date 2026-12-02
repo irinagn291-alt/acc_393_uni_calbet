@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Kurssi",
+    "cases": "Ottelulaboratorio",
+    "glossary": "Sanasto",
+    "final": "Loppukoe",
+    "settings": "Oppimisasetukset",
+    "headline": "Opi lukemaan peliä.",
+    "intro": "Lyhyet oppitunnit auttavat lukemaan peliä.",
+    "today": "Päivän oppitunti",
+    "continue": "Avaa oppitunti",
+    "progress": "Kurssin edistyminen",
+    "chapters": "Luvut",
+    "completed": "Valmis",
+    "streak": "Päiviä peräkkäin",
+    "minutes": "min lukemista",
+    "key": "Muista",
+    "quiz": "Luvun testi",
+    "startQuiz": "Testaa ymmärryksesi",
+    "answer": "Tarkista vastaus",
+    "next": "Seuraava kysymys",
+    "finish": "Katso tulos",
+    "correct": "Oikein",
+    "incorrect": "Katso uudelleen",
+    "pass": "Hyvin ymmärretty",
+    "retryTitle": "Harjoittele vielä",
+    "retry": "Yritä uudelleen",
+    "done": "Valmis",
+    "chapterRule": "Vastaa molempiin kysymyksiin oikein suorittaaksesi luvun. Voit yrittää uudelleen.",
+    "labIntro": "Kolme kuvitteellista ottelua, joissa harjoittelet selittämään, mitä luvut eivät kerro.",
+    "fiction": "Kuvitteellinen opetusesimerkki",
+    "observation": "Mitä tapahtui",
+    "interpret": "Miten tulkita",
+    "caution": "Analyysin rajat",
+    "markRead": "Merkitse opiskelluksi",
+    "studied": "Opiskeltu",
+    "search": "Hae termejä",
+    "noTerms": "Ei vastaavia termejä",
+    "finalIntro": "Yhdistä oppimasi",
+    "finalRule": "Hyväksyttyyn tulokseen tarvitaan 10 oikeaa vastausta 12:sta. Voit yrittää rajatta. Todistus edellyttää myös kuutta lukua ja kolmea otteluanalyysiä.",
+    "beginFinal": "Aloita loppukoe",
+    "best": "Paras tulos",
+    "attempts": "Yritykset",
+    "certificate": "Todistus",
+    "certificateRule": "Suorita kuusi lukua, kolme otteluanalyysiä ja loppukoe saadaksesi todistuksen.",
+    "name": "Todistuksen nimi",
+    "export": "Luo PDF-todistus",
+    "share": "Jaa PDF",
+    "certBody": "on suorittanut Uni Calbet -peruskurssin jalkapallotilastojen tulkinnasta.",
+    "certNote": "Henkilökohtainen oppimistodistus, ei virallinen pätevyys",
+    "language": "Kieli",
+    "device": "Laitteen kieli",
+    "reminders": "Opiskelumuistutukset",
+    "reminderInfo": "Valitse päivittäinen oppituntiaika. Iltamuistutus ajoitetaan, jos opiskelujakso on käynnissä etkä ole opiskellut tänään. Muistutukset ajoitetaan tässä laitteessa.",
+    "enable": "Ota muistutukset käyttöön",
+    "disable": "Poista muistutukset käytöstä",
+    "time": "Päivittäinen oppituntiaika",
+    "denied": "Ilmoitukset on poistettu käytöstä järjestelmäasetuksissa. Voit edelleen käyttää koko kurssia.",
+    "openSettings": "Avaa järjestelmäasetukset",
+    "lessonNotice": "Päivän oppitunti on valmis",
+    "streakNotice": "Jatka opiskelusarjaasi",
+    "streakBody": "Lyhyen luvun testin suorittaminen tänään jatkaa sarjaa.",
+    "cloud": "iCloud-edistyminen",
+    "sync": "Synkronoi nyt",
+    "syncing": "Synkronoidaan…",
+    "synced": "Edistyminen tallennettu iCloudiin",
+    "local": "Tallennettu tälle laitteelle",
+    "noCloud": "iCloud ei ole käytettävissä. Edistyminen on tallennettu laitteelle. Kirjaudu iCloudiin asetuksissa ja yritä uudelleen.",
+    "syncError": "Synkronointi epäonnistui. Edistyminen on tallennettu paikallisesti. Yritä uudelleen, kun olet verkossa.",
+    "privacy": "Tietosuoja ja tiedot",
+    "privacyBody": "Ei mainoksia tai seurantaa. Kurssi toimii offline-tilassa. Edistyminen tallennetaan laitteelle. Muistutukset ovat valinnaisia. Nimeä käytetään vain PDF-todistuksen luontiin tällä laitteella.",
+    "metricDay": "Päivän mittari",
+    "widgetTitle": "Oppiminen yhdellä silmäyksellä",
+    "widgetBody": "Päivän termi, edistyminen ja seuraava oppitunti.",
+    "ready": "Oppitunti valmiina",
+    "readChapter": "Lue luku",
+    "backCourse": "Takaisin kurssiin",
+    "errorPDF": "PDF:n luominen epäonnistui. Yritä uudelleen.",
+    "offline": "Koko kurssi ilman verkkoyhteyttä",
+    "review": "Käy vastauksesi läpi",
+    "tagLab": "Peliaikainen laukausmuistio",
+    "tagGuide": "Valitse tulos ja napauta laukausaluetta. Kirjaa yksi pelijakso ja vertaa määriä.",
+    "tagLeft": "Vasen",
+    "tagCentre": "Keskellä",
+    "tagRight": "Oikea",
+    "tagGoal": "Maali",
+    "tagMiss": "Ei maalia",
+    "tagUndo": "Kumoa viimeisin laukaus",
+    "tagLimit": "Viimeiset 240 laukausta säilytetään laitteella. Alueiden summat mittaavat määrää, eivät painetta tai laatua.",
+    "tagCount": "Maalit / laukaukset"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Pallonhallinta ja pelin hallinta",
+      "kicker": "Aloita pallosta",
+      "summary": "Ymmärrä, mitä pallonhallinta mittaa.",
+      "body": [
+        "Pallonhallinta on osuus mitatusta peliajasta, jolloin joukkueella on pallo. Vertaa saman lähteen lukuja.",
+        "A:lla on 65 % ja kaksi kosketusta rangaistusalueella. B:llä on 35 % ja kahdeksan kosketusta. A saattaa kierrättää palloa turvallisesti B:n hyökätessä suoraan.",
+        "Katso pelialuetta, etenemistä vaarallisille alueille ja senhetkistä tulosta. Johdossa oleva joukkue voi sallia vaarattoman pallonhallinnan."
+      ],
+      "takeaway": "Tulkinnassa tarvitaan sijainti ja ottelutilanne."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Maalipaikkojen laatu",
+      "kicker": "Katso tuloksen taakse",
+      "summary": "Kuvaa laukauksen laatua maaliodottamalla.",
+      "body": [
+        "Maaliodottama eli xG arvioi laukauksen aiemman datan pohjalta. Tyypillisiä muuttujia ovat sijainti, kulma ja syötön tyyppi.",
+        "Viisi 0,10 xG:n laukausta tekee yhteensä 0,50 xG. Se kuvaa maalipaikkoja. Ottelun tulos voi olla aivan toinen.",
+        "Tarkista, laskeeko malli rangaistuspotkut, irtopallot ja puolustajan paineen. Summa ei takaa tulosta."
+      ],
+      "takeaway": "xG kuvaa maalipaikkoja mallin avulla."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Määrä ja tarkkuus",
+      "kicker": "Laske ja arvioi",
+      "summary": "Erota laukausten määrä niiden sijainnista ja tavasta.",
+      "body": [
+        "Laukausmäärä laskee yritykset. Kohti maalia suuntautuneet laukaukset sisältävät yleensä maalit ja torjunnat, lähteen mukaan.",
+        "A laukoo kaukaa 12 kertaa ja B läheltä neljästi. Katso sijaintia ja laatua yhdessä.",
+        "Laukaisukartta paljastaa eron. Pidä blokatut laukaukset erillään kohti maalia menneistä, jos lähdekin erottelee ne."
+      ],
+      "takeaway": "Laske yritykset ja tutki niiden laatu."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Prässi ja alueen hallinta",
+      "kicker": "Tunnista asiayhteys",
+      "summary": "Tulkitse PPDA:ta ja kenttäetua varovasti.",
+      "body": [
+        "PPDA laskee vastustajan syötöt puolustustoimea kohti määrätyllä alueella. Pienempi luku voi merkitä useampia puolustustoimia.",
+        "Kenttäetu mittaa usein onnistuneiden syöttöjen osuutta hyökkäyskolmanneksella. 70 % kertoo alueesta, ei suoraan paikkojen laadusta.",
+        "Tappiolla oleva joukkue voi prässätä lopussa enemmän. Vertaa samoja pelitilanteita ja katso, missä pallo voitetaan."
+      ],
+      "takeaway": "Mittarit kuvaavat toistuvia tapoja. Video näyttää toteutuksen."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Trendi tarvitsee aikaa",
+      "kicker": "Huomioi otos",
+      "summary": "Vältä pysyviä päätelmiä lyhyestä sarjasta.",
+      "body": [
+        "Otos koostuu havaituista tapahtumista. Kolme ottelua kertoo vähemmän kuin kolmekymmentä vertailukelpoista ottelua. Vastustajat, poissaolot ja ulosajot vaikuttavat.",
+        "Liukuva keskiarvo tasoittaa vaihtelun. Lukujen 4, 8 ja 6 keskiarvo on 6. Näytä myös lähtöluvut.",
+        "Lisähavainnot auttavat, kun ne ovat olennaisia ja vertailukelpoisia. Valmentajan tai roolin muutos voi vanhentaa keskiarvon."
+      ],
+      "takeaway": "Kerro otoskoko ja olosuhteet."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Vertaa reilusti",
+      "kicker": "Rakenna selitys",
+      "summary": "Yhdistä suhteutetut luvut, roolit ja epävarmuus.",
+      "body": [
+        "Luku 90 minuuttia kohti saadaan jakamalla määrä minuuteilla ja kertomalla 90:llä. Kolme laukausta 180 minuutissa on 1,5 per 90.",
+        "Vertaa samankaltaisia rooleja ja riittäviä peliminuutteja. Väsyneitä puolustajia vastaan tulevan vaihtopelaajan tilanne eroaa tiiviin puolustuksen kohtaavasta avaajasta.",
+        "Erota havainto, tulkinta ja rajoitus. Kerro, mitä mittasit, mikä voisi selittää sen ja mitä lisänäyttöä tarvitaan."
+      ],
+      "takeaway": "Kuvaa ensin, perustele huolellisesti ja kerro epävarmuus."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Joukkue hallitsi palloa 65 %. Mitä tiedetään?",
+      "choices": [
+        "Se loi parhaat paikat",
+        "Sillä oli mitatusti pallo pidempään",
+        "Se hallitsi kaikkia alueita"
+      ],
+      "answer": 1,
+      "reason": "Tulkinnassa tarvitaan sijainti ja ottelutilanne."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "Mikä auttaa eniten pallonhallinnan tulkinnassa?",
+      "choices": [
+        "Paitojen väri",
+        "Pelkän stadionin nimi",
+        "Alueet, eteneminen ja ottelutilanne"
+      ],
+      "answer": 2,
+      "reason": "Katso pelialuetta, etenemistä vaarallisille alueille ja senhetkistä tulosta. Johdossa oleva joukkue voi sallia vaarattoman pallonhallinnan."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Paljonko viisi 0,10 xG:n laukausta tekee yhteensä?",
+      "choices": [
+        "0,50 xG",
+        "5 maalia",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Viisi 0,10 xG:n laukausta tekee yhteensä 0,50 xG. Se kuvaa maalipaikkoja. Ottelun tulos voi olla aivan toinen."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Miksi xG voi vaihdella lähteiden välillä?",
+      "choices": [
+        "Jokaisella laukauksella on yleispätevä arvo",
+        "Mallin muuttujat voivat erota",
+        "xG on aina loppulukema"
+      ],
+      "answer": 1,
+      "reason": "Maaliodottama eli xG arvioi laukauksen aiemman datan pohjalta. Tyypillisiä muuttujia ovat sijainti, kulma ja syötön tyyppi."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 kaukolaukausta ja 4 lähilaukausta. Mitä seuraavaksi?",
+      "choices": [
+        "Pidä suurempaa määrää parempana",
+        "Sivuuta sijainti",
+        "Tutki sijaintia ja laatua yhdessä"
+      ],
+      "answer": 2,
+      "reason": "A laukoo kaukaa 12 kertaa ja B läheltä neljästi. Katso sijaintia ja laatua yhdessä."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Mikä tekee laukausvertailusta luotettavan?",
+      "choices": [
+        "Käytä yhdenmukaisia määritelmiä",
+        "Laske blokit maalivahdin torjunnoiksi",
+        "Oleta kaikki laukaukset yhtä vaarallisiksi"
+      ],
+      "answer": 0,
+      "reason": "Laukausmäärä laskee yritykset. Kohti maalia suuntautuneet laukaukset sisältävät yleensä maalit ja torjunnat, lähteen mukaan."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Mitä matalampi PPDA voi osoittaa?",
+      "choices": [
+        "Varmasti enemmän maaleja",
+        "Tiheämpiä puolustustoimia",
+        "Vähemmän pallonhallintaa joka ottelussa"
+      ],
+      "answer": 1,
+      "reason": "PPDA laskee vastustajan syötöt puolustustoimea kohti määrätyllä alueella. Pienempi luku voi merkitä useampia puolustustoimia."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "Mitä 70 %:n kenttäetu yleensä kuvaa?",
+      "choices": [
+        "Varmaa tulosta",
+        "Jokaisen pelaajan kuntoa",
+        "Osuutta hyökkäysalueen toiminnasta"
+      ],
+      "answer": 2,
+      "reason": "Kenttäetu mittaa usein onnistuneiden syöttöjen osuutta hyökkäyskolmanneksella. 70 % kertoo alueesta, ei suoraan paikkojen laadusta."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Mikä on laukausten 4, 8 ja 6 keskiarvo?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Liukuva keskiarvo tasoittaa vaihtelun. Lukujen 4, 8 ja 6 keskiarvo on 6. Näytä myös lähtöluvut."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Mikä voi heikentää vanhan trendin merkitystä?",
+      "choices": [
+        "Saman määritelmän käyttö",
+        "Valmentajan ja roolien vaihtuminen",
+        "Otoskoon näyttäminen"
+      ],
+      "answer": 1,
+      "reason": "Lisähavainnot auttavat, kun ne ovat olennaisia ja vertailukelpoisia. Valmentajan tai roolin muutos voi vanhentaa keskiarvon."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "Paljonko 3 laukausta 180 minuutissa on 90 minuuttia kohti?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Luku 90 minuuttia kohti saadaan jakamalla määrä minuuteilla ja kertomalla 90:llä. Kolme laukausta 180 minuutissa on 1,5 per 90."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "Mitä huolellinen otteluraportti sisältää?",
+      "choices": [
+        "Havainnon, tulkinnan ja rajoitukset",
+        "Vain yhden summan",
+        "Väittämän varmuudesta"
+      ],
+      "answer": 0,
+      "reason": "Erota havainto, tulkinta ja rajoitus. Kerro, mitä mittasit, mikä voisi selittää sen ja mitä lisänäyttöä tarvitaan."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Kärsivällistä kierrätystä",
+      "numbers": "65 % / 35 %",
+      "observation": "A on 60 minuutin jälkeen tappiolla 0–1. Pallonhallinta on 65 % ja kosketuksia rangaistusalueella kaksi. B:llä niitä on kahdeksan.",
+      "interpretation": "A:lla on 65 % ja kaksi kosketusta rangaistusalueella. B:llä on 35 % ja kahdeksan kosketusta. A saattaa kierrättää palloa turvallisesti B:n hyökätessä suoraan.",
+      "limitation": "Katso pelialuetta, etenemistä vaarallisille alueille ja senhetkistä tulosta. Johdossa oleva joukkue voi sallia vaarattoman pallonhallinnan.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Paljon laukauksia, vähän tilaa",
+      "numbers": "12 / 4",
+      "observation": "A laukoo alueen ulkopuolelta 12 kertaa, yhteensä 0,60 xG. B laukoo lähellä neljästi, yhteensä 1,20 xG. Kuvitteellinen ottelu päättyy 1–1.",
+      "interpretation": "A laukoo kaukaa 12 kertaa ja B läheltä neljästi. Katso sijaintia ja laatua yhdessä.",
+      "limitation": "Laukaisukartta paljastaa eron. Pidä blokatut laukaukset erillään kohti maalia menneistä, jos lähdekin erottelee ne.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "Kolmen ottelun trendi",
+      "numbers": "4 → 8 → 6",
+      "observation": "Joukkue laukoo 4, 8 ja 6 kertaa. Kahdelta vastustajalta ajetaan pelaaja ulos. Uusi valmentaja muuttaa ryhmitystä ennen ensimmäistä ottelua.",
+      "interpretation": "Liukuva keskiarvo tasoittaa vaihtelun. Lukujen 4, 8 ja 6 keskiarvo on 6. Näytä myös lähtöluvut.",
+      "limitation": "Lisähavainnot auttavat, kun ne ovat olennaisia ja vertailukelpoisia. Valmentajan tai roolin muutos voi vanhentaa keskiarvon.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Pallonhallinta",
+      "definition": "Pallonhallinta on osuus mitatusta peliajasta, jolloin joukkueella on pallo. Vertaa saman lähteen lukuja."
+    },
+    {
+      "id": "xg",
+      "term": "Maaliodottama (xG)",
+      "definition": "Maaliodottama eli xG arvioi laukauksen aiemman datan pohjalta. Tyypillisiä muuttujia ovat sijainti, kulma ja syötön tyyppi."
+    },
+    {
+      "id": "volume",
+      "term": "Laukausmäärä",
+      "definition": "Laukausmäärä laskee yritykset. Kohti maalia suuntautuneet laukaukset sisältävät yleensä maalit ja torjunnat, lähteen mukaan."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA laskee vastustajan syötöt puolustustoimea kohti määrätyllä alueella. Pienempi luku voi merkitä useampia puolustustoimia."
+    },
+    {
+      "id": "tilt",
+      "term": "Kenttäetu",
+      "definition": "Kenttäetu mittaa usein onnistuneiden syöttöjen osuutta hyökkäyskolmanneksella. 70 % kertoo alueesta, ei suoraan paikkojen laadusta."
+    },
+    {
+      "id": "sample",
+      "term": "Otoskoko",
+      "definition": "Otos koostuu havaituista tapahtumista. Kolme ottelua kertoo vähemmän kuin kolmekymmentä vertailukelpoista ottelua. Vastustajat, poissaolot ja ulosajot vaikuttavat."
+    },
+    {
+      "id": "rolling",
+      "term": "Liukuva keskiarvo",
+      "definition": "Liukuva keskiarvo tasoittaa vaihtelun. Lukujen 4, 8 ja 6 keskiarvo on 6. Näytä myös lähtöluvut."
+    },
+    {
+      "id": "per90",
+      "term": "90 minuuttia kohti",
+      "definition": "Luku 90 minuuttia kohti saadaan jakamalla määrä minuuteilla ja kertomalla 90:llä. Kolme laukausta 180 minuutissa on 1,5 per 90."
+    },
+    {
+      "id": "context",
+      "term": "Ottelutilanne",
+      "definition": "Katso pelialuetta, etenemistä vaarallisille alueille ja senhetkistä tulosta. Johdossa oleva joukkue voi sallia vaarattoman pallonhallinnan."
+    },
+    {
+      "id": "comparability",
+      "term": "Vertailukelpoisuus",
+      "definition": "Vertaa samankaltaisia rooleja ja riittäviä peliminuutteja. Väsyneitä puolustajia vastaan tulevan vaihtopelaajan tilanne eroaa tiiviin puolustuksen kohtaavasta avaajasta."
+    },
+    {
+      "id": "model",
+      "term": "Mallin muuttujat",
+      "definition": "Tarkista, laskeeko malli rangaistuspotkut, irtopallot ja puolustajan paineen. Summa ei takaa tulosta."
+    },
+    {
+      "id": "interpretation",
+      "term": "Tulkinta",
+      "definition": "Erota havainto, tulkinta ja rajoitus. Kerro, mitä mittasit, mikä voisi selittää sen ja mitä lisänäyttöä tarvitaan."
+    }
+  ]
+}

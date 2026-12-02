@@ -1,0 +1,12 @@
+possession	Possession	Balbezit	ボール保持	점유율	Bollinnehav	Boldbesiddelse	Ballbesittelse	Pallonhallinta
+xg	Buts attendus (xG)	Verwachte doelpunten (xG)	ゴール期待値（xG）	기대 득점(xG)	Förväntade mål (xG)	Forventede mål (xG)	Forventede mål (xG)	Maaliodottama (xG)
+volume	Volume de tirs	Schotvolume	シュート数	슈팅 수	Skottvolym	Skudvolumen	Skuddmengde	Laukausmäärä
+ppda	PPDA	PPDA	PPDA	PPDA	PPDA	PPDA	PPDA	PPDA
+tilt	Part territoriale	Veldoverwicht	敵陣での優位	공격 지역 비중	Fältövertag	Feltfordel	Baneovertak	Kenttäetu
+sample	Taille de l’échantillon	Steekproefgrootte	標本サイズ	표본 크기	Urvalsstorlek	Stikprøvestørrelse	Utvalgsstørrelse	Otoskoko
+rolling	Moyenne mobile	Voortschrijdend gemiddelde	移動平均	이동 평균	Glidande medelvärde	Glidende gennemsnit	Glidende gjennomsnitt	Liukuva keskiarvo
+per90	Par 90 minutes	Per 90 minuten	90分当たり	90분당	Per 90 minuter	Pr. 90 minutter	Per 90 minutter	90 minuuttia kohti
+context	Situation de match	Wedstrijdsituatie	試合状況	경기 상황	Matchläge	Kampstilling	Kampbilde	Ottelutilanne
+comparability	Comparabilité	Vergelijkbaarheid	比較可能性	비교 가능성	Jämförbarhet	Sammenlignelighed	Sammenlignbarhet	Vertailukelpoisuus
+model	Variables du modèle	Modelvariabelen	モデルの入力	모델 입력	Modellvariabler	Modellens input	Modellvariabler	Mallin muuttujat
+interpretation	Interprétation	Interpretatie	解釈	해석	Tolkning	Fortolkning	Tolkning	Tulkinta

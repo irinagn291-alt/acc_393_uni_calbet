@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Kursus",
+    "cases": "Kamplaboratorium",
+    "glossary": "Ordliste",
+    "final": "Afsluttende prøve",
+    "settings": "Din læring",
+    "headline": "Læs spillet.",
+    "intro": "Korte lektioner gør spillet lettere at læse.",
+    "today": "Dagens lektion",
+    "continue": "Åbn lektionen",
+    "progress": "Kursusfremskridt",
+    "chapters": "Kapitler",
+    "completed": "Gennemført",
+    "streak": "Dage i træk",
+    "minutes": "min læsetid",
+    "key": "Husk",
+    "quiz": "Kapiteltest",
+    "startQuiz": "Test din forståelse",
+    "answer": "Kontrollér svaret",
+    "next": "Næste spørgsmål",
+    "finish": "Se resultatet",
+    "correct": "Korrekt svar",
+    "incorrect": "Se igen",
+    "pass": "Godt forstået",
+    "retryTitle": "Lidt mere øvelse",
+    "retry": "Prøv igen",
+    "done": "Færdig",
+    "chapterRule": "Svar rigtigt på begge spørgsmål for at gennemføre kapitlet. Du kan prøve igen.",
+    "labIntro": "Tre fiktive kampe, hvor du øver dig i at forklare det, tallene ikke viser.",
+    "fiction": "Fiktivt undervisningseksempel",
+    "observation": "Hvad skete der?",
+    "interpret": "Sådan læses det",
+    "caution": "Analysens begrænsninger",
+    "markRead": "Markér som gennemgået",
+    "studied": "Gennemgået",
+    "search": "Søg efter termer",
+    "noTerms": "Ingen matchende termer",
+    "finalIntro": "Saml det, du har lært",
+    "finalRule": "Du består med mindst 10 af 12 rigtige, og må prøve igen. Gennemfør også de seks kapitler og tre kampanalyser for at få beviset.",
+    "beginFinal": "Start den afsluttende prøve",
+    "best": "Bedste resultat",
+    "attempts": "Forsøg",
+    "certificate": "Kursusbevis",
+    "certificateRule": "Gennemfør seks kapitler, tre kampanalyser og den afsluttende prøve for at få kursusbeviset.",
+    "name": "Navn på kursusbeviset",
+    "export": "Opret kursusbevis som PDF",
+    "share": "Del PDF",
+    "certBody": "har gennemført Uni Calbet-grundkurset i læsning af fodboldstatistik.",
+    "certNote": "Personligt kursusbevis uden officiel akkreditering",
+    "language": "Sprog",
+    "device": "Enhedens sprog",
+    "reminders": "Studiepåmindelser",
+    "reminderInfo": "Vælg tiden for dagens lektion. En aftenpåmindelse planlægges kun, hvis du har en aktiv serie og ikke har studeret i dag. Enheden planlægger påmindelserne.",
+    "enable": "Slå påmindelser til",
+    "disable": "Slå påmindelser fra",
+    "time": "Tid for dagens lektion",
+    "denied": "Notifikationer er slået fra i systemindstillingerne. Hele kurset er stadig tilgængeligt.",
+    "openSettings": "Åbn systemindstillingerne",
+    "lessonNotice": "Din daglige lektion er klar",
+    "streakNotice": "Fortsæt din studieserie",
+    "streakBody": "En kort kapiteltest i dag holder serien i gang.",
+    "cloud": "iCloud-fremskridt",
+    "sync": "Synkronisér nu",
+    "syncing": "Synkroniserer…",
+    "synced": "Fremskridt gemt i iCloud",
+    "local": "Gemt på denne enhed",
+    "noCloud": "iCloud er ikke tilgængelig. Fremskridt gemmes på enheden. Log på iCloud i indstillingerne, og prøv igen.",
+    "syncError": "Synkroniseringen mislykkedes. Fremskridt er gemt lokalt. Prøv igen, når du er online.",
+    "privacy": "Privatliv og data",
+    "privacyBody": "Ingen reklamer eller sporing. Kurset virker offline, og fremskridt gemmes på enheden. Påmindelser er valgfrie. Dit navn bruges kun til at oprette PDF-kursusbeviset her.",
+    "metricDay": "Dagens nøgletal",
+    "widgetTitle": "Læringen på et øjeblik",
+    "widgetBody": "Dagens begreb, dine fremskridt og din næste lektion.",
+    "ready": "Lektionen er klar",
+    "readChapter": "Læs kapitlet",
+    "backCourse": "Tilbage til kurset",
+    "errorPDF": "PDF-filen kunne ikke oprettes. Prøv igen.",
+    "offline": "Hele kurset offline",
+    "review": "Gennemgå dine svar",
+    "tagLab": "Skudnoter under kamp",
+    "tagGuide": "Vælg udfaldet, og tryk på skudzonen. Registrér en rigtig spilsituation og sammenlign antallene.",
+    "tagLeft": "Venstre",
+    "tagCentre": "Midten",
+    "tagRight": "Højre",
+    "tagGoal": "Mål",
+    "tagMiss": "Intet mål",
+    "tagUndo": "Fortryd det sidste skud",
+    "tagLimit": "De seneste 240 skud gemmes på enheden. Zonernes summer måler antal uden at medregne pres og kvalitet.",
+    "tagCount": "Mål / skud"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Boldbesiddelse er ikke kontrol",
+      "kicker": "Begynd med bolden",
+      "summary": "Forstå, hvad boldbesiddelsen måler.",
+      "body": [
+        "Boldbesiddelse er den andel af den målte spilletid, hvor holdet har bolden. Sammenlign samme datakilde.",
+        "A har 65 % og to berøringer i feltet. B har 35 % og otte. A kan holde bolden sikkert, mens B angriber direkte.",
+        "Se på territorium, indtræden i farlige områder og stillingen. Et hold i føring kan tillade ufarlig boldbesiddelse."
+      ],
+      "takeaway": "Læs boldbesiddelse sammen med placering og kampens stilling."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Chancernes kvalitet",
+      "kicker": "Se ud over resultatet",
+      "summary": "Brug forventede mål til at beskrive skudkvalitet.",
+      "body": [
+        "Forventede mål, xG, vurderer skud ud fra historiske data. Placering, vinkel og afleveringstype er typiske input.",
+        "Fem skud på 0,10 giver 0,50 xG. Det sammenfatter chancerne. Det faktiske resultat kan være anderledes.",
+        "Undersøg, om modellen medregner straffespark, returer og forsvarspres. Summen giver ingen sikker forudsigelse."
+      ],
+      "takeaway": "xG beskriver chancer gennem en model."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Antal og præcision",
+      "kicker": "Tæl og vurder",
+      "summary": "Skeln mellem antal, placering og udførelse.",
+      "body": [
+        "Skudvolumen tæller forsøg. Skud på mål omfatter typisk mål og redninger, afhængigt af kilden.",
+        "A skyder tolv gange udefra og B fire gange tæt på. Undersøg sted og kvalitet sammen.",
+        "Kortet viser forskellen. Adskil blokerede skud og skud på mål, hvis kilden gør det."
+      ],
+      "takeaway": "Tæl forsøgene og se derefter på kvaliteten."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Pres og territorium",
+      "kicker": "Find sammenhængen",
+      "summary": "Læs PPDA og feltfordel med omtanke.",
+      "body": [
+        "PPDA tæller modstanderens afleveringer pr. forsvarshandling i en bestemt zone. En lav værdi kan pege på hyppigere indgreb.",
+        "Feltfordel måles ofte som andelen af gennemførte afleveringer i den offensive tredjedel. 70 % siger noget om territoriet.",
+        "Et hold bagud kan presse mere til sidst. Sammenlign samme kampstilling og se, hvor bolden erobres."
+      ],
+      "takeaway": "Tallene beskriver mønstre. Video viser udførelsen."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Tendenser tager tid",
+      "kicker": "Respektér stikprøven",
+      "summary": "Undgå varige konklusioner ud fra en kort serie.",
+      "body": [
+        "En stikprøve består af observerede hændelser. Tre kampe giver mindre information end tredive sammenlignelige kampe. Modstandere, skader og udvisninger kan påvirke billedet.",
+        "Et glidende gennemsnit udjævner udsving. Gennemsnittet af 4, 8 og 6 er 6. Bevar de oprindelige tal.",
+        "Flere observationer hjælper, når de er relevante og sammenlignelige. En ny træner eller rolle kan ændre betydningen af det gamle gennemsnit."
+      ],
+      "takeaway": "Angiv stikprøvens størrelse og vilkår."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Sammenlign retfærdigt",
+      "kicker": "Byg en forklaring",
+      "summary": "Kombinér rater, roller og usikkerhed.",
+      "body": [
+        "Pr. 90 minutter er antal delt med minutter gange 90. Tre skud på 180 minutter giver 1,5 pr. 90.",
+        "Sammenlign ens roller og tilstrækkelig spilletid. En indskifter mod trætte forsvarere møder andre vilkår end en starter mod en kompakt blok.",
+        "Adskil observation, fortolkning og begrænsning. Nævn målingen, en sandsynlig forklaring og det manglende belæg."
+      ],
+      "takeaway": "Beskriv først, forklar nøje, og angiv usikkerheden."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Et hold har 65 % boldbesiddelse. Hvad ved vi?",
+      "choices": [
+        "Det skabte de bedste chancer",
+        "Det havde bolden længst i målingen",
+        "Det kontrollerede alle områder"
+      ],
+      "answer": 1,
+      "reason": "Læs boldbesiddelse sammen med placering og kampens stilling."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "Hvad giver boldbesiddelsen bedst sammenhæng?",
+      "choices": [
+        "Trøjefarve",
+        "Kun stadionnavnet",
+        "Territorium, indtræden og stillingen"
+      ],
+      "answer": 2,
+      "reason": "Se på territorium, indtræden i farlige områder og stillingen. Et hold i føring kan tillade ufarlig boldbesiddelse."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Fem skud på 0,10 xG giver…",
+      "choices": [
+        "0,50 xG",
+        "5 mål",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Fem skud på 0,10 giver 0,50 xG. Det sammenfatter chancerne. Det faktiske resultat kan være anderledes."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Hvorfor kan xG-kilder afvige?",
+      "choices": [
+        "Hvert skud har én universel værdi",
+        "Modellerne kan bruge forskellige input",
+        "xG er altid slutresultatet"
+      ],
+      "answer": 1,
+      "reason": "Forventede mål, xG, vurderer skud ud fra historiske data. Placering, vinkel og afleveringstype er typiske input."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 langskud mod 4 nære skud. Hvad nu?",
+      "choices": [
+        "Kald det højeste antal bedst",
+        "Se bort fra placeringen",
+        "Undersøg sted og kvalitet sammen"
+      ],
+      "answer": 2,
+      "reason": "A skyder tolv gange udefra og B fire gange tæt på. Undersøg sted og kvalitet sammen."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Hvad gør skudsammenligningen mere pålidelig?",
+      "choices": [
+        "Brug ens definitioner",
+        "Regn blokeringer som målmandsredninger",
+        "Antag, at alle skud er lige farlige"
+      ],
+      "answer": 0,
+      "reason": "Skudvolumen tæller forsøg. Skud på mål omfatter typisk mål og redninger, afhængigt af kilden."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "En lavere PPDA kan tyde på…",
+      "choices": [
+        "Med sikkerhed flere mål",
+        "Hyppigere forsvarsindgreb",
+        "Mindre boldbesiddelse i hver kamp"
+      ],
+      "answer": 1,
+      "reason": "PPDA tæller modstanderens afleveringer pr. forsvarshandling i en bestemt zone. En lav værdi kan pege på hyppigere indgreb."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "Hvad beskriver 70 % feltfordel især?",
+      "choices": [
+        "Et garanteret resultat",
+        "Alle spilleres form",
+        "Andelen af aktivitet på offensiv tredjedel"
+      ],
+      "answer": 2,
+      "reason": "Feltfordel måles ofte som andelen af gennemførte afleveringer i den offensive tredjedel. 70 % siger noget om territoriet."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Hvad er gennemsnittet af 4, 8 og 6 skud?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Et glidende gennemsnit udjævner udsving. Gennemsnittet af 4, 8 og 6 er 6. Bevar de oprindelige tal."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Hvilken ændring kan gøre en gammel tendens mindre relevant?",
+      "choices": [
+        "Samme definition",
+        "Skift af træner og roller",
+        "Visning af stikprøvens størrelse"
+      ],
+      "answer": 1,
+      "reason": "Flere observationer hjælper, når de er relevante og sammenlignelige. En ny træner eller rolle kan ændre betydningen af det gamle gennemsnit."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "Hvor mange pr. 90 er 3 skud på 180 minutter?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Pr. 90 minutter er antal delt med minutter gange 90. Tre skud på 180 minutter giver 1,5 pr. 90."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "Hvad hører til i en omhyggelig kamprapport?",
+      "choices": [
+        "Observation, fortolkning og begrænsninger",
+        "Kun én sum",
+        "En påstand om sikkerhed"
+      ],
+      "answer": 0,
+      "reason": "Adskil observation, fortolkning og begrænsning. Nævn målingen, en sandsynlig forklaring og det manglende belæg."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Tålmodig boldomgang",
+      "numbers": "65 % / 35 %",
+      "observation": "Efter 60 minutter er A bagud 0–1. A har 65 % boldbesiddelse og to berøringer i feltet. B har otte.",
+      "interpretation": "A har 65 % og to berøringer i feltet. B har 35 % og otte. A kan holde bolden sikkert, mens B angriber direkte.",
+      "limitation": "Se på territorium, indtræden i farlige områder og stillingen. Et hold i føring kan tillade ufarlig boldbesiddelse.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Mange skud, lidt plads",
+      "numbers": "12 / 4",
+      "observation": "A skyder 12 gange uden for feltet og får 0,60 xG. B har fire nære skud til 1,20 xG. Den fiktive kamp slutter 1–1.",
+      "interpretation": "A skyder tolv gange udefra og B fire gange tæt på. Undersøg sted og kvalitet sammen.",
+      "limitation": "Kortet viser forskellen. Adskil blokerede skud og skud på mål, hvis kilden gør det.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "En tendens over tre kampe",
+      "numbers": "4 → 8 → 6",
+      "observation": "Holdet skyder 4, 8 og 6 gange. To modstandere får en spiller udvist. En ny træner skifter formation inden første kamp.",
+      "interpretation": "Et glidende gennemsnit udjævner udsving. Gennemsnittet af 4, 8 og 6 er 6. Bevar de oprindelige tal.",
+      "limitation": "Flere observationer hjælper, når de er relevante og sammenlignelige. En ny træner eller rolle kan ændre betydningen af det gamle gennemsnit.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Boldbesiddelse",
+      "definition": "Boldbesiddelse er den andel af den målte spilletid, hvor holdet har bolden. Sammenlign samme datakilde."
+    },
+    {
+      "id": "xg",
+      "term": "Forventede mål (xG)",
+      "definition": "Forventede mål, xG, vurderer skud ud fra historiske data. Placering, vinkel og afleveringstype er typiske input."
+    },
+    {
+      "id": "volume",
+      "term": "Skudvolumen",
+      "definition": "Skudvolumen tæller forsøg. Skud på mål omfatter typisk mål og redninger, afhængigt af kilden."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA tæller modstanderens afleveringer pr. forsvarshandling i en bestemt zone. En lav værdi kan pege på hyppigere indgreb."
+    },
+    {
+      "id": "tilt",
+      "term": "Feltfordel",
+      "definition": "Feltfordel måles ofte som andelen af gennemførte afleveringer i den offensive tredjedel. 70 % siger noget om territoriet."
+    },
+    {
+      "id": "sample",
+      "term": "Stikprøvestørrelse",
+      "definition": "En stikprøve består af observerede hændelser. Tre kampe giver mindre information end tredive sammenlignelige kampe. Modstandere, skader og udvisninger kan påvirke billedet."
+    },
+    {
+      "id": "rolling",
+      "term": "Glidende gennemsnit",
+      "definition": "Et glidende gennemsnit udjævner udsving. Gennemsnittet af 4, 8 og 6 er 6. Bevar de oprindelige tal."
+    },
+    {
+      "id": "per90",
+      "term": "Pr. 90 minutter",
+      "definition": "Pr. 90 minutter er antal delt med minutter gange 90. Tre skud på 180 minutter giver 1,5 pr. 90."
+    },
+    {
+      "id": "context",
+      "term": "Kampstilling",
+      "definition": "Se på territorium, indtræden i farlige områder og stillingen. Et hold i føring kan tillade ufarlig boldbesiddelse."
+    },
+    {
+      "id": "comparability",
+      "term": "Sammenlignelighed",
+      "definition": "Sammenlign ens roller og tilstrækkelig spilletid. En indskifter mod trætte forsvarere møder andre vilkår end en starter mod en kompakt blok."
+    },
+    {
+      "id": "model",
+      "term": "Modellens input",
+      "definition": "Undersøg, om modellen medregner straffespark, returer og forsvarspres. Summen giver ingen sikker forudsigelse."
+    },
+    {
+      "id": "interpretation",
+      "term": "Fortolkning",
+      "definition": "Adskil observation, fortolkning og begrænsning. Nævn målingen, en sandsynlig forklaring og det manglende belæg."
+    }
+  ]
+}

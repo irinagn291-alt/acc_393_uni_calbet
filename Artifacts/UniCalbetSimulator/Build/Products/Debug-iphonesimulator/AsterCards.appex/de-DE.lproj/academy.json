@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Kurs",
+    "cases": "Spielanalyse",
+    "glossary": "Glossar",
+    "final": "Abschlusstest",
+    "settings": "Dein Lernen",
+    "headline": "Lies das Spiel.",
+    "intro": "Kurze Lektionen. Klarer denken.",
+    "today": "LEKTION DES TAGES",
+    "continue": "Lektion öffnen",
+    "progress": "Kursfortschritt",
+    "chapters": "Kapitel",
+    "completed": "Abgeschlossen",
+    "streak": "Tage in Folge",
+    "minutes": "Min. Lesezeit",
+    "key": "Merke dir",
+    "quiz": "Kapiteltest",
+    "startQuiz": "Wissen prüfen",
+    "answer": "Antwort prüfen",
+    "next": "Nächste Frage",
+    "finish": "Ergebnis ansehen",
+    "correct": "Richtig",
+    "incorrect": "Noch einmal nachdenken",
+    "pass": "Gut verstanden",
+    "retryTitle": "Noch etwas üben",
+    "retry": "Erneut versuchen",
+    "done": "Fertig",
+    "chapterRule": "Beantworte beide Fragen richtig, um das Kapitel abzuschließen. Du kannst beliebig oft üben.",
+    "labIntro": "Drei fiktive Spiele. Erkläre, was die Zahlen nicht zeigen.",
+    "fiction": "FIKTIVES LERNBEISPIEL",
+    "observation": "Was passiert ist",
+    "interpret": "So liest du es",
+    "caution": "Was offenbleibt",
+    "markRead": "Als bearbeitet speichern",
+    "studied": "Bearbeitet",
+    "search": "Begriffe suchen",
+    "noTerms": "Keine passenden Begriffe",
+    "finalIntro": "Alles zusammenführen",
+    "finalRule": "12 Fragen · 80 % zum Bestehen · beliebig viele Versuche. Schließe alle sechs Kapitel und die Spielanalysen für dein Zertifikat ab.",
+    "beginFinal": "Abschlusstest starten",
+    "best": "Bestes Ergebnis",
+    "attempts": "Versuche",
+    "certificate": "Zertifikat",
+    "certificateRule": "Verdiene dein Zertifikat mit sechs Kapiteln, drei Spielanalysen und dem Abschlusstest.",
+    "name": "Name auf dem Zertifikat",
+    "export": "PDF-Zertifikat erstellen",
+    "share": "PDF teilen",
+    "certBody": "hat den Grundlagenkurs von Uni Calbet zum Lesen von Fußballstatistiken abgeschlossen.",
+    "certNote": "Persönlicher Lernnachweis · kein anerkannter Abschluss",
+    "language": "Sprache",
+    "device": "Gerätesprache",
+    "reminders": "Lernerinnerungen",
+    "reminderInfo": "Wähle eine tägliche Lernzeit. Eine Abenderinnerung gibt es nur, wenn deine aktuelle Serie heute noch Lernen braucht. Alles wird auf diesem Gerät geplant.",
+    "enable": "Erinnerungen aktivieren",
+    "disable": "Erinnerungen ausschalten",
+    "time": "Tägliche Lernzeit",
+    "denied": "Mitteilungen sind in den Systemeinstellungen aus. Der gesamte Kurs bleibt hier verfügbar.",
+    "openSettings": "Systemeinstellungen öffnen",
+    "lessonNotice": "Deine tägliche Lektion ist bereit",
+    "streakNotice": "Lerne heute für deine Serie",
+    "streakBody": "Ein kurzer Kapiteltest heute erhält deine Serie.",
+    "cloud": "iCloud-Fortschritt",
+    "sync": "Jetzt synchronisieren",
+    "syncing": "Synchronisierung…",
+    "synced": "Fortschritt in iCloud gespeichert",
+    "local": "Auf diesem Gerät gespeichert",
+    "noCloud": "iCloud ist nicht verfügbar. Dein Fortschritt ist auf diesem Gerät gespeichert. Melde dich in den Systemeinstellungen bei iCloud an und versuche es erneut.",
+    "syncError": "Die Synchronisierung wurde nicht beendet. Dein Fortschritt ist lokal gespeichert. Versuche es mit Verbindung erneut.",
+    "privacy": "Datenschutz und Daten",
+    "privacyBody": "Keine Werbung, kein Tracking, keine Analyse-SDKs. Der Kurs funktioniert offline. Fortschritt bleibt auf deinem Gerät und, falls verfügbar, in deiner privaten iCloud-Datenbank. Erinnerungen sind freiwillig. Dein Zertifikatsname wird nur zum Erstellen der PDF auf diesem Gerät genutzt.",
+    "metricDay": "Kennzahl des Tages",
+    "widgetTitle": "Lernen im Überblick",
+    "widgetBody": "Ein Begriff pro Tag, dein Fortschritt und deine nächste Lektion.",
+    "ready": "Lektion bereit",
+    "readChapter": "Kapitel lesen",
+    "backCourse": "Zurück zum Kurs",
+    "errorPDF": "PDF konnte nicht erstellt werden. Bitte erneut versuchen.",
+    "offline": "Vollständiger Offlinekurs",
+    "review": "Antworten durchsehen",
+    "tagLab": "Live-Schussprotokoll",
+    "tagGuide": "Wähle das Ergebnis und tippe auf die Zone des Schusses. Erfasse eine Spielphase und vergleiche die Zahlen.",
+    "tagLeft": "Links",
+    "tagCentre": "Mitte",
+    "tagRight": "Rechts",
+    "tagGoal": "Tor",
+    "tagMiss": "Kein Tor",
+    "tagUndo": "Letzten Schuss entfernen",
+    "tagLimit": "Die letzten 240 Schüsse bleiben auf dem Gerät. Zonensummen messen Häufigkeit ohne Druck oder Schussqualität zu erfassen.",
+    "tagCount": "Tore / Schüsse"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Ballbesitz ≠ Kontrolle",
+      "kicker": "Beginne mit dem Ball",
+      "summary": "Verstehe, was ein Ballbesitzanteil aussagt.",
+      "body": [
+        "Ballbesitz beschreibt, wie viel der gemessenen Spielzeit ein Team den Ball hat. Anbieter messen unterschiedlich. Vergleiche deshalb Werte derselben Quelle.",
+        "In unserem Beispiel hat Team A 65 % Ballbesitz, aber nur zwei Ballkontakte im Strafraum. Team B hat 35 % und acht solche Kontakte. A könnte sicher zirkulieren, B direkt angreifen.",
+        "Betrachte Raumgewinn, Vorstöße in gefährliche Zonen und den Spielstand. Ein führendes Team kann ungefährlichen Ballbesitz bewusst zulassen."
+      ],
+      "takeaway": "Ballbesitz braucht Raum und Spielkontext."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Chancenqualität",
+      "kicker": "Über das Ergebnis hinaus",
+      "summary": "Nutze erwartete Tore zur Beschreibung von Schussqualität.",
+      "body": [
+        "Erwartete Tore, kurz xG, geben einem Schuss anhand historischer Schüsse einen Wert. Position, Winkel und Art der Vorlage sind häufige Merkmale. Modelle nutzen unterschiedliche Merkmale.",
+        "Fünf Schüsse mit je 0,10 ergeben 0,50 xG. Das fasst Chancen zusammen und verleiht dem Team kein halbes Tor. Ein einzelnes Spiel kann ganz anders ausgehen.",
+        "Behandle die Summe nicht als Versprechen für ein künftiges Spiel. Prüfe vor Vergleichen, ob das Modell Strafstöße, Abpraller oder Abwehrdruck berücksichtigt."
+      ],
+      "takeaway": "xG beschreibt Chancen mit einem Modell, keine Gewissheit."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Menge und Präzision",
+      "kicker": "Zählen, dann einordnen",
+      "summary": "Trenne Schussanzahl von Ort und Art der Schüsse.",
+      "body": [
+        "Schussvolumen zählt Versuche. Schüsse aufs Tor umfassen meist Tore und vom Torwart gehaltene Versuche; Definitionen können abweichen. Keine Summe allein misst die Gefahr jeder Chance.",
+        "Team A schießt zwölfmal aus der Distanz, Team B viermal aus kurzer Entfernung. Mehr Versuche bedeuten nicht automatisch gefährlichere Chancen. Prüfe Position und Qualität gemeinsam.",
+        "Eine Schusskarte macht den Unterschied sichtbar. Trenne geblockte Schüsse von Schüssen aufs Tor, wenn die Quelle sie separat ausweist."
+      ],
+      "takeaway": "Zähle Versuche und prüfe dann ihre Qualität."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Druck und Raum",
+      "kicker": "Kontext finden",
+      "summary": "Lies PPDA und Feldanteil ohne Überinterpretation.",
+      "body": [
+        "PPDA bedeutet gegnerische Pässe pro Defensivaktion in einer festgelegten Zone. Ein niedrigerer Wert kann häufigeres Eingreifen zeigen, aber Zonen und Aktionen unterscheiden sich je Anbieter.",
+        "Feldanteil ist häufig der Teamanteil an den angekommenen Pässen beider Teams im Angriffsdrittel. 70 % zeigen Raumvorteile, nicht automatisch gute Chancen oder wirksames Pressing.",
+        "Ein zurückliegendes Team presst vielleicht stärker, weil die Zeit knapp wird. Vergleiche ähnliche Spielstände und prüfe, ob der Druck in nützlichen Zonen Ballgewinne bringt."
+      ],
+      "takeaway": "Pressingwerte zeigen Muster; Video erklärt die Umsetzung."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Trends brauchen Zeit",
+      "kicker": "Stichprobe beachten",
+      "summary": "Mache aus einer kurzen Serie keine dauerhafte Aussage.",
+      "body": [
+        "Eine Stichprobe umfasst die beobachteten Ereignisse. Drei Spiele liefern weniger Informationen als dreißig vergleichbare Spiele. Gegnerstärke, Verletzungen und Platzverweise verändern das Bild.",
+        "Ein gleitender Mittelwert glättet Schwankungen. Bei 4, 8 und 6 Schüssen ist der Dreispielschnitt 6. Er verbirgt Extremwerte; behalte die Einzelbeobachtungen sichtbar.",
+        "Mehr Beobachtungen helfen nur, wenn sie relevant und vergleichbar bleiben. Ein neuer Trainer oder Rollenwechsel kann alte Mittelwerte für das aktuelle Team unpassend machen."
+      ],
+      "takeaway": "Nenne Stichprobengröße und Bedingungen."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Fair vergleichen",
+      "kicker": "Eine Erklärung aufbauen",
+      "summary": "Verbinde Raten, Rollen und Unsicherheit zu einer klaren Deutung.",
+      "body": [
+        "Pro-90-Werte passen Zählungen an Minuten an: Anzahl ÷ Minuten × 90. Drei Schüsse in 180 Minuten ergeben 1,5 pro 90. Das ist eine Rate, keine garantierte Spielleistung.",
+        "Vergleiche ähnliche Rollen mit genug Spielminuten. Ein Einwechselspieler gegen müde Verteidiger und ein Starter gegen einen kompakten Block haben auch pro 90 verschiedene Kontexte.",
+        "Ein nützlicher Bericht trennt Beobachtung, Deutung und Grenze. Nenne die Messung, biete eine plausible Erklärung und sage, welche weiteren Belege fehlen."
+      ],
+      "takeaway": "Erst beschreiben. Vorsichtig erklären. Unsicherheit nennen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Ein Team hat 65 % Ballbesitz. Was folgt daraus?",
+      "choices": [
+        "Es hatte die besten Chancen",
+        "Es hatte mehr gemessene Zeit am Ball",
+        "Es kontrollierte jede Zone"
+      ],
+      "answer": 1,
+      "reason": "Ballbesitz braucht Raum und Spielkontext."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "Was ergänzt Ballbesitz am besten?",
+      "choices": [
+        "Trikotfarbe",
+        "Nur der Stadionname",
+        "Raum, Vorstöße und Spielstand"
+      ],
+      "answer": 2,
+      "reason": "Betrachte Raumgewinn, Vorstöße in gefährliche Zonen und den Spielstand. Ein führendes Team kann ungefährlichen Ballbesitz bewusst zulassen."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Fünf Schüsse mit je 0,10 xG ergeben …",
+      "choices": [
+        "0,50 xG",
+        "5 Tore",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Fünf Schüsse mit je 0,10 ergeben 0,50 xG. Das fasst Chancen zusammen und verleiht dem Team kein halbes Tor. Ein einzelnes Spiel kann ganz anders ausgehen."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Warum können zwei xG-Quellen abweichen?",
+      "choices": [
+        "Jeder Schuss hat einen universellen Wert",
+        "Ihre Modellmerkmale können abweichen",
+        "xG ist immer das Endergebnis"
+      ],
+      "answer": 1,
+      "reason": "Erwartete Tore, kurz xG, geben einem Schuss anhand historischer Schüsse einen Wert. Position, Winkel und Art der Vorlage sind häufige Merkmale. Modelle nutzen unterschiedliche Merkmale."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 Distanzschüsse gegen 4 nahe Schüsse: Was nun?",
+      "choices": [
+        "Die größere Summe für überlegen erklären",
+        "Die Position ignorieren",
+        "Position und Qualität zusammen prüfen"
+      ],
+      "answer": 2,
+      "reason": "Team A schießt zwölfmal aus der Distanz, Team B viermal aus kurzer Entfernung. Mehr Versuche bedeuten nicht automatisch gefährlichere Chancen. Prüfe Position und Qualität gemeinsam."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Was ist beim Schussvergleich am sichersten?",
+      "choices": [
+        "Einheitliche Quelldefinitionen nutzen",
+        "Blocks als Torwartparaden zählen",
+        "Alle Schüsse für gleich gefährlich halten"
+      ],
+      "answer": 0,
+      "reason": "Schussvolumen zählt Versuche. Schüsse aufs Tor umfassen meist Tore und vom Torwart gehaltene Versuche; Definitionen können abweichen. Keine Summe allein misst die Gefahr jeder Chance."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Niedrigere PPDA können zeigen …",
+      "choices": [
+        "Garantiert mehr Tore",
+        "Häufigeres defensives Eingreifen",
+        "Weniger Ballbesitz in jedem Spiel"
+      ],
+      "answer": 1,
+      "reason": "PPDA bedeutet gegnerische Pässe pro Defensivaktion in einer festgelegten Zone. Ein niedrigerer Wert kann häufigeres Eingreifen zeigen, aber Zonen und Aktionen unterscheiden sich je Anbieter."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "70 % Feldanteil beschreibt vor allem …",
+      "choices": [
+        "Ein sicheres Ergebnis",
+        "Die Fitness jedes Spielers",
+        "Einen Anteil der Aktivität im Angriffsdrittel"
+      ],
+      "answer": 2,
+      "reason": "Feldanteil ist häufig der Teamanteil an den angekommenen Pässen beider Teams im Angriffsdrittel. 70 % zeigen Raumvorteile, nicht automatisch gute Chancen oder wirksames Pressing."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Wie lautet der Mittelwert aus 4, 8 und 6 Schüssen?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Ein gleitender Mittelwert glättet Schwankungen. Bei 4, 8 und 6 Schüssen ist der Dreispielschnitt 6. Er verbirgt Extremwerte; behalte die Einzelbeobachtungen sichtbar."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Was kann einen alten Trend weniger relevant machen?",
+      "choices": [
+        "Dieselbe Definition nutzen",
+        "Trainer- und Rollenwechsel",
+        "Die Stichprobengröße angeben"
+      ],
+      "answer": 1,
+      "reason": "Mehr Beobachtungen helfen nur, wenn sie relevant und vergleichbar bleiben. Ein neuer Trainer oder Rollenwechsel kann alte Mittelwerte für das aktuelle Team unpassend machen."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "3 Schüsse in 180 Minuten sind wie viele pro 90?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Pro-90-Werte passen Zählungen an Minuten an: Anzahl ÷ Minuten × 90. Drei Schüsse in 180 Minuten ergeben 1,5 pro 90. Das ist eine Rate, keine garantierte Spielleistung."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "Was gehört in eine sorgfältige Spielanalyse?",
+      "choices": [
+        "Beobachtung, Deutung und Grenzen",
+        "Nur eine einzige Summe",
+        "Eine Behauptung von Gewissheit"
+      ],
+      "answer": 0,
+      "reason": "Ein nützlicher Bericht trennt Beobachtung, Deutung und Grenze. Nenne die Messung, biete eine plausible Erklärung und sage, welche weiteren Belege fehlen."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Die geduldige Zirkulation",
+      "numbers": "65% / 35%",
+      "observation": "Team A liegt nach 60 Minuten 0:1 zurück. Es hat 65 % Ballbesitz, aber nur zwei Strafraumkontakte; Team B hat acht.",
+      "interpretation": "In unserem Beispiel hat Team A 65 % Ballbesitz, aber nur zwei Ballkontakte im Strafraum. Team B hat 35 % und acht solche Kontakte. A könnte sicher zirkulieren, B direkt angreifen.",
+      "limitation": "Betrachte Raumgewinn, Vorstöße in gefährliche Zonen und den Spielstand. Ein führendes Team kann ungefährlichen Ballbesitz bewusst zulassen.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Viele Schüsse, wenig Raum",
+      "numbers": "12 / 4",
+      "observation": "Team A hat zwölf Distanzschüsse mit insgesamt 0,60 xG. Team B hat vier nahe Schüsse mit 1,20 xG. Das fiktive Endergebnis lautet 1:1.",
+      "interpretation": "Team A schießt zwölfmal aus der Distanz, Team B viermal aus kurzer Entfernung. Mehr Versuche bedeuten nicht automatisch gefährlichere Chancen. Prüfe Position und Qualität gemeinsam.",
+      "limitation": "Eine Schusskarte macht den Unterschied sichtbar. Trenne geblockte Schüsse von Schüssen aufs Tor, wenn die Quelle sie separat ausweist.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "Ein Trend in drei Spielen",
+      "numbers": "4 → 8 → 6",
+      "observation": "Ein Team hat in drei Spielen 4, 8 und 6 Schüsse. Zwei Gegner hatten einen Platzverweis. Vor dem ersten Spiel änderte ein neuer Trainer die Formation.",
+      "interpretation": "Ein gleitender Mittelwert glättet Schwankungen. Bei 4, 8 und 6 Schüssen ist der Dreispielschnitt 6. Er verbirgt Extremwerte; behalte die Einzelbeobachtungen sichtbar.",
+      "limitation": "Mehr Beobachtungen helfen nur, wenn sie relevant und vergleichbar bleiben. Ein neuer Trainer oder Rollenwechsel kann alte Mittelwerte für das aktuelle Team unpassend machen.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Ballbesitz",
+      "definition": "Ballbesitz beschreibt, wie viel der gemessenen Spielzeit ein Team den Ball hat. Anbieter messen unterschiedlich. Vergleiche deshalb Werte derselben Quelle."
+    },
+    {
+      "id": "xg",
+      "term": "Erwartete Tore (xG)",
+      "definition": "Erwartete Tore, kurz xG, geben einem Schuss anhand historischer Schüsse einen Wert. Position, Winkel und Art der Vorlage sind häufige Merkmale. Modelle nutzen unterschiedliche Merkmale."
+    },
+    {
+      "id": "volume",
+      "term": "Schussvolumen",
+      "definition": "Schussvolumen zählt Versuche. Schüsse aufs Tor umfassen meist Tore und vom Torwart gehaltene Versuche; Definitionen können abweichen. Keine Summe allein misst die Gefahr jeder Chance."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA bedeutet gegnerische Pässe pro Defensivaktion in einer festgelegten Zone. Ein niedrigerer Wert kann häufigeres Eingreifen zeigen, aber Zonen und Aktionen unterscheiden sich je Anbieter."
+    },
+    {
+      "id": "tilt",
+      "term": "Feldanteil",
+      "definition": "Feldanteil ist häufig der Teamanteil an den angekommenen Pässen beider Teams im Angriffsdrittel. 70 % zeigen Raumvorteile, nicht automatisch gute Chancen oder wirksames Pressing."
+    },
+    {
+      "id": "sample",
+      "term": "Stichprobengröße",
+      "definition": "Eine Stichprobe umfasst die beobachteten Ereignisse. Drei Spiele liefern weniger Informationen als dreißig vergleichbare Spiele. Gegnerstärke, Verletzungen und Platzverweise verändern das Bild."
+    },
+    {
+      "id": "rolling",
+      "term": "Gleitender Mittelwert",
+      "definition": "Ein gleitender Mittelwert glättet Schwankungen. Bei 4, 8 und 6 Schüssen ist der Dreispielschnitt 6. Er verbirgt Extremwerte; behalte die Einzelbeobachtungen sichtbar."
+    },
+    {
+      "id": "per90",
+      "term": "Pro 90 Minuten",
+      "definition": "Pro-90-Werte passen Zählungen an Minuten an: Anzahl ÷ Minuten × 90. Drei Schüsse in 180 Minuten ergeben 1,5 pro 90. Das ist eine Rate, keine garantierte Spielleistung."
+    },
+    {
+      "id": "context",
+      "term": "Spielstandkontext",
+      "definition": "Betrachte Raumgewinn, Vorstöße in gefährliche Zonen und den Spielstand. Ein führendes Team kann ungefährlichen Ballbesitz bewusst zulassen."
+    },
+    {
+      "id": "comparability",
+      "term": "Vergleichbarkeit",
+      "definition": "Vergleiche ähnliche Rollen mit genug Spielminuten. Ein Einwechselspieler gegen müde Verteidiger und ein Starter gegen einen kompakten Block haben auch pro 90 verschiedene Kontexte."
+    },
+    {
+      "id": "model",
+      "term": "Modellmerkmale",
+      "definition": "Behandle die Summe nicht als Versprechen für ein künftiges Spiel. Prüfe vor Vergleichen, ob das Modell Strafstöße, Abpraller oder Abwehrdruck berücksichtigt."
+    },
+    {
+      "id": "interpretation",
+      "term": "Deutung",
+      "definition": "Ein nützlicher Bericht trennt Beobachtung, Deutung und Grenze. Nenne die Messung, biete eine plausible Erklärung und sage, welche weiteren Belege fehlen."
+    }
+  ]
+}

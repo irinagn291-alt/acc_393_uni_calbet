@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Kurs",
+    "cases": "Matchlabb",
+    "glossary": "Ordlista",
+    "final": "Slutprov",
+    "settings": "Ditt lärande",
+    "headline": "Läs spelet.",
+    "intro": "Korta lektioner som gör spelet lättare att läsa.",
+    "today": "Dagens lektion",
+    "continue": "Öppna lektionen",
+    "progress": "Kursframsteg",
+    "chapters": "Kapitel",
+    "completed": "Klar",
+    "streak": "Dagar i följd",
+    "minutes": "min läsning",
+    "key": "Kom ihåg",
+    "quiz": "Kapiteltest",
+    "startQuiz": "Testa din förståelse",
+    "answer": "Kontrollera svaret",
+    "next": "Nästa fråga",
+    "finish": "Visa resultat",
+    "correct": "Rätt svar",
+    "incorrect": "Titta igen",
+    "pass": "Bra förstått",
+    "retryTitle": "Lite mer övning",
+    "retry": "Försök igen",
+    "done": "Klar",
+    "chapterRule": "Svara rätt på båda frågorna för att slutföra kapitlet. Du får försöka igen.",
+    "labIntro": "Tre fiktiva matcher där du övar på att förklara vad siffrorna inte visar.",
+    "fiction": "Fiktivt övningsexempel",
+    "observation": "Vad hände?",
+    "interpret": "Så tolkar du det",
+    "caution": "Analysens gränser",
+    "markRead": "Markera som studerad",
+    "studied": "Studerad",
+    "search": "Sök bland termer",
+    "noTerms": "Inga matchande termer",
+    "finalIntro": "Samla det du lärt dig",
+    "finalRule": "Minst 10 av 12 rätt krävs. Du får försöka igen så ofta du vill. Slutför även sex kapitel och tre matchanalyser för att få intyget.",
+    "beginFinal": "Starta slutprovet",
+    "best": "Bästa resultat",
+    "attempts": "Försök",
+    "certificate": "Intyg",
+    "certificateRule": "Slutför sex kapitel, tre matchanalyser och slutprovet för att få intyget.",
+    "name": "Namn på intyget",
+    "export": "Skapa PDF-intyg",
+    "share": "Dela PDF",
+    "certBody": "har slutfört grundkursen i tolkning av fotbollsstatistik hos Uni Calbet.",
+    "certNote": "Personligt studieintyg utan formell ackreditering",
+    "language": "Språk",
+    "device": "Enhetens språk",
+    "reminders": "Studiepåminnelser",
+    "reminderInfo": "Välj tiden för dagens lektion. En kvällspåminnelse planeras bara om du har en pågående svit och inte studerat i dag. Påminnelserna planeras på enheten.",
+    "enable": "Aktivera påminnelser",
+    "disable": "Stäng av påminnelser",
+    "time": "Tid för dagens lektion",
+    "denied": "Notiser är avstängda i systeminställningarna. Kursen är fortfarande tillgänglig.",
+    "openSettings": "Öppna systeminställningarna",
+    "lessonNotice": "Din dagliga lektion är klar",
+    "streakNotice": "Fortsätt din studiesvit",
+    "streakBody": "Ett kort kapiteltest i dag förlänger sviten.",
+    "cloud": "iCloud-framsteg",
+    "sync": "Synka nu",
+    "syncing": "Synkar…",
+    "synced": "Framstegen sparades i iCloud",
+    "local": "Sparat på den här enheten",
+    "noCloud": "iCloud är inte tillgängligt. Framstegen sparas på enheten. Logga in på iCloud i inställningarna och försök igen.",
+    "syncError": "Synkningen misslyckades. Framstegen sparas lokalt. Försök på nytt när du är online.",
+    "privacy": "Integritet och data",
+    "privacyBody": "Inga annonser eller spårning. Kursen fungerar offline och framstegen sparas på enheten. Påminnelser är valfria. Ditt namn används bara för att skapa PDF-intyget här.",
+    "metricDay": "Dagens mått",
+    "widgetTitle": "Lärandet i korthet",
+    "widgetBody": "Dagens term, dina framsteg och din nästa lektion.",
+    "ready": "Lektionen är klar",
+    "readChapter": "Läs kapitlet",
+    "backCourse": "Tillbaka till kursen",
+    "errorPDF": "Det gick inte att skapa PDF-filen. Försök igen.",
+    "offline": "Hela kursen offline",
+    "review": "Gå igenom dina svar",
+    "tagLab": "Skottjournal under match",
+    "tagGuide": "Välj utfall och tryck på skottzonen. Logga ett spelavsnitt och jämför antalen.",
+    "tagLeft": "Vänster",
+    "tagCentre": "Mitten",
+    "tagRight": "Höger",
+    "tagGoal": "Mål",
+    "tagMiss": "Inget mål",
+    "tagUndo": "Ångra senaste skottet",
+    "tagLimit": "De senaste 240 skotten sparas på enheten. Zonsummorna mäter antalet och tar inte hänsyn till press eller chansens kvalitet.",
+    "tagCount": "Mål / skott"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Bollinnehav är inte kontroll",
+      "kicker": "Börja med bollen",
+      "summary": "Förstå vad bollinnehavet mäter.",
+      "body": [
+        "Bollinnehav är andelen av den uppmätta tiden som laget har bollen. Jämför samma datakälla.",
+        "A har 65 % och två bollberöringar i straffområdet. B har 35 % och åtta beröringar. A kan spela runt säkert medan B anfaller direkt.",
+        "Titta på spelområde, inträden i farliga zoner och ställningen. Det ledande laget kan tillåta ofarligt bollinnehav."
+      ],
+      "takeaway": "Läs bollinnehav ihop med yta och matchläge."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Chanskvalitet",
+      "kicker": "Se bortom resultatet",
+      "summary": "Beskriv skottkvalitet med förväntade mål.",
+      "body": [
+        "Förväntade mål, xG, uppskattar varje skott med historiska data. Plats, vinkel och typ av passning är vanliga variabler.",
+        "Fem skott på 0,10 ger 0,50 xG. Det sammanfattar chanserna. Verkligt resultat kan skilja sig mycket.",
+        "Kontrollera om modellen räknar straffar, returer och försvarspress. Summan garanterar inget resultat."
+      ],
+      "takeaway": "xG beskriver chanser med en modell."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Volym och precision",
+      "kicker": "Räkna och bedöm",
+      "summary": "Skilj antalet skott från läge och utförande.",
+      "body": [
+        "Skottvolym är antal försök. Skott på mål omfattar oftast mål och räddningar, beroende på källan.",
+        "A skjuter tolv gånger långt ifrån och B fyra nära. Studera plats och kvalitet tillsammans.",
+        "Kartan visar skillnaden. Håll blockade skott åtskilda från skott på mål om källan gör det."
+      ],
+      "takeaway": "Räkna försöken och undersök sedan kvaliteten."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Press och territorium",
+      "kicker": "Hitta sammanhanget",
+      "summary": "Tolka PPDA och fältövertag varsamt.",
+      "body": [
+        "PPDA räknar motståndarnas passningar per försvarsaktion i en definierad zon. Ett lägre värde kan tyda på fler ingripanden.",
+        "Fältövertag mäts ofta med andelen lyckade passningar på offensiv tredjedel. 70 % beskriver territoriet, inte automatiskt bättre chanser.",
+        "Ett lag i underläge kan pressa mer mot slutet. Jämför liknande ställningar och var bollen vinns."
+      ],
+      "takeaway": "Måtten visar mönster. Videon visar genomförandet."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Trender tar tid",
+      "kicker": "Respektera urvalet",
+      "summary": "Dra inga långsiktiga slutsatser av en kort följd.",
+      "body": [
+        "Ett urval består av de händelser du observerat. Tre matcher ger mindre information än trettio jämförbara matcher. Motstånd, skador och utvisningar spelar roll.",
+        "Ett glidande medelvärde jämnar ut variationen. Medelvärdet för 4, 8 och 6 är 6. Behåll även grundobservationerna.",
+        "Fler observationer hjälper när de är relevanta och jämförbara. Ett tränar- eller rollbyte kan göra gamla medelvärden mindre användbara."
+      ],
+      "takeaway": "Ange urvalets storlek och villkor."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Jämför rättvist",
+      "kicker": "Bygg en förklaring",
+      "summary": "Kombinera frekvenser, roller och osäkerhet.",
+      "body": [
+        "Per 90 minuter är antal delat med minuter gånger 90. Tre skott på 180 minuter ger 1,5 per 90.",
+        "Jämför liknande roller med tillräcklig speltid. En inhoppare mot trötta försvarare spelar i ett annat sammanhang än en startspelare mot ett kompakt försvar.",
+        "Skilj observation, tolkning och begränsning. Säg vad du mätte, föreslå en förklaring och ange vad som behöver undersökas."
+      ],
+      "takeaway": "Beskriv, förklara varsamt och ange osäkerhet."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Ett lag har 65 % bollinnehav. Vad vet du?",
+      "choices": [
+        "Det skapade bäst chanser",
+        "Det hade mer uppmätt tid med bollen",
+        "Det kontrollerade alla ytor"
+      ],
+      "answer": 1,
+      "reason": "Läs bollinnehav ihop med yta och matchläge."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "Vad ger bollinnehavet mest sammanhang?",
+      "choices": [
+        "Tröjfärg",
+        "Endast arenans namn",
+        "Yta, inträden och matchläge"
+      ],
+      "answer": 2,
+      "reason": "Titta på spelområde, inträden i farliga zoner och ställningen. Det ledande laget kan tillåta ofarligt bollinnehav."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Fem skott på 0,10 xG ger…",
+      "choices": [
+        "0,50 xG",
+        "5 mål",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Fem skott på 0,10 ger 0,50 xG. Det sammanfattar chanserna. Verkligt resultat kan skilja sig mycket."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Varför kan xG-källor skilja sig?",
+      "choices": [
+        "Varje skott har ett universellt värde",
+        "Modellernas variabler kan skilja sig",
+        "xG är alltid slutresultatet"
+      ],
+      "answer": 1,
+      "reason": "Förväntade mål, xG, uppskattar varje skott med historiska data. Plats, vinkel och typ av passning är vanliga variabler."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 distansskott mot 4 närskott. Nästa steg?",
+      "choices": [
+        "Utgå från störst antal",
+        "Ignorera platsen",
+        "Studera plats och kvalitet ihop"
+      ],
+      "answer": 2,
+      "reason": "A skjuter tolv gånger långt ifrån och B fyra nära. Studera plats och kvalitet tillsammans."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Vilket gör skottjämförelsen säkrare?",
+      "choices": [
+        "Använd konsekventa definitioner",
+        "Räkna blockar som målvaktsräddningar",
+        "Anta att alla skott är lika farliga"
+      ],
+      "answer": 0,
+      "reason": "Skottvolym är antal försök. Skott på mål omfattar oftast mål och räddningar, beroende på källan."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Lägre PPDA kan tyda på…",
+      "choices": [
+        "Säkert fler mål",
+        "Tätare defensiva ingripanden",
+        "Mindre bollinnehav varje match"
+      ],
+      "answer": 1,
+      "reason": "PPDA räknar motståndarnas passningar per försvarsaktion i en definierad zon. Ett lägre värde kan tyda på fler ingripanden."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "Vad beskriver främst 70 % fältövertag?",
+      "choices": [
+        "Ett givet resultat",
+        "Varje spelares kondition",
+        "Andelen aktivitet i offensiv tredjedel"
+      ],
+      "answer": 2,
+      "reason": "Fältövertag mäts ofta med andelen lyckade passningar på offensiv tredjedel. 70 % beskriver territoriet, inte automatiskt bättre chanser."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Vad är medelvärdet av 4, 8 och 6 skott?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Ett glidande medelvärde jämnar ut variationen. Medelvärdet för 4, 8 och 6 är 6. Behåll även grundobservationerna."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Vilket kan göra en tidigare trend mindre relevant?",
+      "choices": [
+        "Samma definition",
+        "Byte av tränare och roller",
+        "Att ange urvalets storlek"
+      ],
+      "answer": 1,
+      "reason": "Fler observationer hjälper när de är relevanta och jämförbara. Ett tränar- eller rollbyte kan göra gamla medelvärden mindre användbara."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "Hur många per 90 är 3 skott på 180 minuter?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Per 90 minuter är antal delat med minuter gånger 90. Tre skott på 180 minuter ger 1,5 per 90."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "Vad ingår i en noggrann matchrapport?",
+      "choices": [
+        "Observation, tolkning och begränsningar",
+        "Bara ett tal",
+        "Ett säkert påstående"
+      ],
+      "answer": 0,
+      "reason": "Skilj observation, tolkning och begränsning. Säg vad du mätte, föreslå en förklaring och ange vad som behöver undersökas."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Tålmodigt passningsspel",
+      "numbers": "65 % / 35 %",
+      "observation": "A ligger under med 0–1 efter 60 minuter. A har 65 % innehav och två beröringar i straffområdet. B har åtta.",
+      "interpretation": "A har 65 % och två bollberöringar i straffområdet. B har 35 % och åtta beröringar. A kan spela runt säkert medan B anfaller direkt.",
+      "limitation": "Titta på spelområde, inträden i farliga zoner och ställningen. Det ledande laget kan tillåta ofarligt bollinnehav.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Många skott, liten yta",
+      "numbers": "12 / 4",
+      "observation": "A skjuter 12 skott utanför straffområdet med 0,60 xG totalt. B skjuter fyra på nära håll med 1,20 xG. Fiktiv slutställning 1–1.",
+      "interpretation": "A skjuter tolv gånger långt ifrån och B fyra nära. Studera plats och kvalitet tillsammans.",
+      "limitation": "Kartan visar skillnaden. Håll blockade skott åtskilda från skott på mål om källan gör det.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "En trend på tre matcher",
+      "numbers": "4 → 8 → 6",
+      "observation": "Laget skjuter 4, 8 och 6 skott. Två motståndarlag får en spelare utvisad. En ny tränare byter formation före första matchen.",
+      "interpretation": "Ett glidande medelvärde jämnar ut variationen. Medelvärdet för 4, 8 och 6 är 6. Behåll även grundobservationerna.",
+      "limitation": "Fler observationer hjälper när de är relevanta och jämförbara. Ett tränar- eller rollbyte kan göra gamla medelvärden mindre användbara.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Bollinnehav",
+      "definition": "Bollinnehav är andelen av den uppmätta tiden som laget har bollen. Jämför samma datakälla."
+    },
+    {
+      "id": "xg",
+      "term": "Förväntade mål (xG)",
+      "definition": "Förväntade mål, xG, uppskattar varje skott med historiska data. Plats, vinkel och typ av passning är vanliga variabler."
+    },
+    {
+      "id": "volume",
+      "term": "Skottvolym",
+      "definition": "Skottvolym är antal försök. Skott på mål omfattar oftast mål och räddningar, beroende på källan."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA räknar motståndarnas passningar per försvarsaktion i en definierad zon. Ett lägre värde kan tyda på fler ingripanden."
+    },
+    {
+      "id": "tilt",
+      "term": "Fältövertag",
+      "definition": "Fältövertag mäts ofta med andelen lyckade passningar på offensiv tredjedel. 70 % beskriver territoriet, inte automatiskt bättre chanser."
+    },
+    {
+      "id": "sample",
+      "term": "Urvalsstorlek",
+      "definition": "Ett urval består av de händelser du observerat. Tre matcher ger mindre information än trettio jämförbara matcher. Motstånd, skador och utvisningar spelar roll."
+    },
+    {
+      "id": "rolling",
+      "term": "Glidande medelvärde",
+      "definition": "Ett glidande medelvärde jämnar ut variationen. Medelvärdet för 4, 8 och 6 är 6. Behåll även grundobservationerna."
+    },
+    {
+      "id": "per90",
+      "term": "Per 90 minuter",
+      "definition": "Per 90 minuter är antal delat med minuter gånger 90. Tre skott på 180 minuter ger 1,5 per 90."
+    },
+    {
+      "id": "context",
+      "term": "Matchläge",
+      "definition": "Titta på spelområde, inträden i farliga zoner och ställningen. Det ledande laget kan tillåta ofarligt bollinnehav."
+    },
+    {
+      "id": "comparability",
+      "term": "Jämförbarhet",
+      "definition": "Jämför liknande roller med tillräcklig speltid. En inhoppare mot trötta försvarare spelar i ett annat sammanhang än en startspelare mot ett kompakt försvar."
+    },
+    {
+      "id": "model",
+      "term": "Modellvariabler",
+      "definition": "Kontrollera om modellen räknar straffar, returer och försvarspress. Summan garanterar inget resultat."
+    },
+    {
+      "id": "interpretation",
+      "term": "Tolkning",
+      "definition": "Skilj observation, tolkning och begränsning. Säg vad du mätte, föreslå en förklaring och ange vad som behöver undersökas."
+    }
+  ]
+}

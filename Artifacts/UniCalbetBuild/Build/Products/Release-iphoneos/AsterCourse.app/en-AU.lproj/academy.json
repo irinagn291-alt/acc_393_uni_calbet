@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Course",
+    "cases": "Match lab",
+    "glossary": "Glossary",
+    "final": "Final test",
+    "settings": "Your learning",
+    "headline": "Read the game.",
+    "intro": "Small lessons. Clearer thinking.",
+    "today": "LESSON OF THE DAY",
+    "continue": "Open lesson",
+    "progress": "Course progress",
+    "chapters": "Chapters",
+    "completed": "Completed",
+    "streak": "Day streak",
+    "minutes": "min read",
+    "key": "Keep in mind",
+    "quiz": "Chapter check",
+    "startQuiz": "Check your understanding",
+    "answer": "Check answer",
+    "next": "Next question",
+    "finish": "See result",
+    "correct": "That’s right",
+    "incorrect": "Take another look",
+    "pass": "Well understood",
+    "retryTitle": "A little more practice",
+    "retry": "Try again",
+    "done": "Done",
+    "chapterRule": "Answer both questions correctly to complete this chapter. You can retry freely.",
+    "labIntro": "Three fictional matches. Practise explaining what the numbers leave out.",
+    "fiction": "FICTIONAL TEACHING EXAMPLE",
+    "observation": "What happened",
+    "interpret": "How to read it",
+    "caution": "What we cannot conclude",
+    "markRead": "Save as studied",
+    "studied": "Studied",
+    "search": "Search terms",
+    "noTerms": "No matching terms",
+    "finalIntro": "Bring the ideas together",
+    "finalRule": "12 questions · 10 correct answers to pass · unlimited attempts. Complete all six chapters and the three match studies to unlock your certificate.",
+    "beginFinal": "Begin final test",
+    "best": "Best result",
+    "attempts": "Attempts",
+    "certificate": "Certificate",
+    "certificateRule": "Earn your certificate by completing six chapters, three match studies and the final test.",
+    "name": "Name on certificate",
+    "export": "Create PDF certificate",
+    "share": "Share PDF",
+    "certBody": "has completed the Uni Calbet foundations course in reading football statistics.",
+    "certNote": "Personal learning record · not an accredited qualification",
+    "language": "Language",
+    "device": "Device language",
+    "reminders": "Study reminders",
+    "reminderInfo": "Choose a daily lesson time. An evening reminder is scheduled only while an existing streak needs today’s study. Everything is scheduled on this device.",
+    "enable": "Enable reminders",
+    "disable": "Turn off reminders",
+    "time": "Daily lesson time",
+    "denied": "Notifications are off in system settings. The full course remains available here.",
+    "openSettings": "Open system settings",
+    "lessonNotice": "Your daily lesson is ready",
+    "streakNotice": "Keep your learning streak",
+    "streakBody": "A short chapter check today keeps your streak going.",
+    "cloud": "iCloud progress",
+    "sync": "Sync now",
+    "syncing": "Syncing…",
+    "synced": "Progress saved to iCloud",
+    "local": "Saved on this device",
+    "noCloud": "iCloud is unavailable. Your progress is saved on this device. Sign in to iCloud in system settings, then try again.",
+    "syncError": "Sync could not finish. Your progress is saved locally. Try again when connected.",
+    "privacy": "Privacy & data",
+    "privacyBody": "No ads, tracking or analytics SDKs. Course content works offline. Your progress is saved on this device. Reminder permission is optional. Your certificate name is used only to create the PDF on this device.",
+    "metricDay": "Metric of the day",
+    "widgetTitle": "Learning at a glance",
+    "widgetBody": "A daily term, your progress and your next lesson.",
+    "ready": "Lesson ready",
+    "readChapter": "Read chapter",
+    "backCourse": "Back to course",
+    "errorPDF": "Could not create the PDF. Please try again.",
+    "offline": "Complete offline course",
+    "review": "Review your answers",
+    "tagLab": "Live shot notebook",
+    "tagGuide": "Choose the outcome, then tap the zone where the shot was taken. Log one real passage of play and compare the counts.",
+    "tagLeft": "Left",
+    "tagCentre": "Centre",
+    "tagRight": "Right",
+    "tagGoal": "Goal",
+    "tagMiss": "No goal",
+    "tagUndo": "Undo last shot",
+    "tagLimit": "The most recent 240 shots stay on this device. Zone totals measure volume. They do not account for pressure or shot quality.",
+    "tagCount": "Goals / shots"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Possession ≠ control",
+      "kicker": "Start with the ball",
+      "summary": "Understand what a share of possession can tell you.",
+      "body": [
+        "Possession describes how much of the measured playing time a team has the ball. Providers may measure it differently, so compare figures from the same source.",
+        "In our example, Team A has 65% possession but only two touches in the penalty area. Team B has 35% and eight such touches. A may be circulating safely while B attacks directly.",
+        "Look at territory, entries into dangerous areas and the score at that moment. A team protecting a lead may deliberately allow harmless possession."
+      ],
+      "takeaway": "Possession needs location and match context."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Chance quality",
+      "kicker": "Look beyond the score",
+      "summary": "Use expected goals as a description of shot quality.",
+      "body": [
+        "Expected goals, often shortened to xG, assigns a value to a shot using patterns in historical shots. Location, angle and the type of assist are common inputs. Different models use different inputs.",
+        "Five shots worth 0.10 each add to 0.50 xG. This is a summary of those chances, not half a goal awarded to the team. A single match can finish very differently.",
+        "Do not treat a total as a promise about a future match. Check whether the model includes penalties, rebounds or defensive pressure before comparing datasets."
+      ],
+      "takeaway": "xG describes chances through a model, not certainty."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Volume and precision",
+      "kicker": "Count, then qualify",
+      "summary": "Separate shot totals from where and how they happen.",
+      "body": [
+        "Shot volume counts attempts. Shots on target usually include goals and attempts stopped by the goalkeeper; provider definitions can differ. Neither total alone measures the danger of every chance.",
+        "Team A takes 12 long-range shots and Team B takes four close-range shots. More attempts do not automatically mean more dangerous chances. Inspect location and shot quality together.",
+        "A shot map helps reveal this difference. Always keep blocked shots and on-target shots distinct when a source reports them separately."
+      ],
+      "takeaway": "Count attempts, then examine their quality."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Pressure and territory",
+      "kicker": "Find the context",
+      "summary": "Read PPDA and field tilt without overclaiming.",
+      "body": [
+        "PPDA means opponent passes per defensive action in a defined area. A lower value can indicate more frequent defensive intervention, but zones and counted actions vary by provider.",
+        "Field tilt is often a team’s share of both teams’ completed passes in the attacking third. A 70% share indicates territory, not automatically good chances or effective pressing.",
+        "A trailing team may press more because time is running out. Compare the same game state and watch whether the pressure actually wins the ball in useful areas."
+      ],
+      "takeaway": "Pressure metrics describe patterns; video explains execution."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Trends need time",
+      "kicker": "Respect the sample",
+      "summary": "Avoid turning a short run into a lasting conclusion.",
+      "body": [
+        "A sample is the set of events you observed. Three matches contain less information than thirty comparable matches. Opponent strength, injuries and red cards can change the picture.",
+        "A rolling average smooths variation. For shot counts 4, 8 and 6, the three-match mean is 6. It hides individual extremes, so keep the underlying observations visible.",
+        "More observations help only if they remain relevant and comparable. A new coach or a role change can make an old average a poor description of the current team."
+      ],
+      "takeaway": "State the sample size and the conditions."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Compare fairly",
+      "kicker": "Build an explanation",
+      "summary": "Combine rates, roles and uncertainty in one clear reading.",
+      "body": [
+        "Per-90 rates adjust counts for minutes: count ÷ minutes × 90. A player with 3 shots in 180 minutes has 1.5 shots per 90. This is a rate, not a guarantee of a full match performance.",
+        "Compare players with similar roles and enough minutes. A substitute facing tired defenders and a starter facing a compact block have different contexts even after a per-90 adjustment.",
+        "A useful report separates observation, interpretation and limitation. Say what you measured, offer a plausible explanation, then say what further evidence you would need."
+      ],
+      "takeaway": "Describe first. Explain carefully. Acknowledge uncertainty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "A team has 65% possession. What can we conclude?",
+      "choices": [
+        "It created the best chances",
+        "It had more measured time on the ball",
+        "It controlled every area"
+      ],
+      "answer": 1,
+      "reason": "Possession needs location and match context."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "What adds the most context to possession?",
+      "choices": [
+        "Shirt colour",
+        "The stadium name alone",
+        "Territory, entries and the game state"
+      ],
+      "answer": 2,
+      "reason": "Look at territory, entries into dangerous areas and the score at that moment. A team protecting a lead may deliberately allow harmless possession."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Five shots of 0.10 xG each sum to…",
+      "choices": [
+        "0.50 xG",
+        "5 goals",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Five shots worth 0.10 each add to 0.50 xG. This is a summary of those chances, not half a goal awarded to the team. A single match can finish very differently."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Why can two xG sources disagree?",
+      "choices": [
+        "Every shot has one universal value",
+        "Their model inputs can differ",
+        "xG is always the final score"
+      ],
+      "answer": 1,
+      "reason": "Expected goals, often shortened to xG, assigns a value to a shot using patterns in historical shots. Location, angle and the type of assist are common inputs. Different models use different inputs."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 distant shots versus 4 close shots: what is the best next step?",
+      "choices": [
+        "Declare the larger total superior",
+        "Ignore location",
+        "Inspect location and quality together"
+      ],
+      "answer": 2,
+      "reason": "Team A takes 12 long-range shots and Team B takes four close-range shots. More attempts do not automatically mean more dangerous chances. Inspect location and shot quality together."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Which is safest when comparing shot statistics?",
+      "choices": [
+        "Use consistent provider definitions",
+        "Treat blocks as goalkeeper saves",
+        "Assume every shot is equally dangerous"
+      ],
+      "answer": 0,
+      "reason": "Shot volume counts attempts. Shots on target usually include goals and attempts stopped by the goalkeeper; provider definitions can differ. Neither total alone measures the danger of every chance."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "A lower PPDA may indicate…",
+      "choices": [
+        "More goals with certainty",
+        "More frequent defensive intervention",
+        "Less possession in every match"
+      ],
+      "answer": 1,
+      "reason": "PPDA means opponent passes per defensive action in a defined area. A lower value can indicate more frequent defensive intervention, but zones and counted actions vary by provider."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "A 70% field tilt chiefly describes…",
+      "choices": [
+        "A guaranteed result",
+        "Every player’s fitness",
+        "A share of attacking territory activity"
+      ],
+      "answer": 2,
+      "reason": "Field tilt is often a team’s share of both teams’ completed passes in the attacking third. A 70% share indicates territory, not automatically good chances or effective pressing."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "What is the mean of 4, 8 and 6 shots?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "A rolling average smooths variation. For shot counts 4, 8 and 6, the three-match mean is 6. It hides individual extremes, so keep the underlying observations visible."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Which change can make an old trend less relevant?",
+      "choices": [
+        "Using the same definition",
+        "A coach and role change",
+        "Showing the sample size"
+      ],
+      "answer": 1,
+      "reason": "More observations help only if they remain relevant and comparable. A new coach or a role change can make an old average a poor description of the current team."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "3 shots in 180 minutes equals how many per 90?",
+      "choices": [
+        "3",
+        "6",
+        "1.5"
+      ],
+      "answer": 2,
+      "reason": "Per-90 rates adjust counts for minutes: count ÷ minutes × 90. A player with 3 shots in 180 minutes has 1.5 shots per 90. This is a rate, not a guarantee of a full match performance."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "What belongs in a careful match report?",
+      "choices": [
+        "Observation, interpretation and limitations",
+        "Only a single total",
+        "A claim of certainty"
+      ],
+      "answer": 0,
+      "reason": "A useful report separates observation, interpretation and limitation. Say what you measured, offer a plausible explanation, then say what further evidence you would need."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "The patient circulation",
+      "numbers": "65% / 35%",
+      "observation": "Team A trails 0–1 after 60 minutes. It has 65% possession but only two penalty-area touches; Team B has eight.",
+      "interpretation": "In our example, Team A has 65% possession but only two touches in the penalty area. Team B has 35% and eight such touches. A may be circulating safely while B attacks directly.",
+      "limitation": "Look at territory, entries into dangerous areas and the score at that moment. A team protecting a lead may deliberately allow harmless possession.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Many shots, little space",
+      "numbers": "12 / 4",
+      "observation": "Team A takes 12 shots from outside the area worth 0.60 xG in total. Team B takes four close-range shots worth 1.20 xG. The fictional final score is 1–1.",
+      "interpretation": "Team A takes 12 long-range shots and Team B takes four close-range shots. More attempts do not automatically mean more dangerous chances. Inspect location and shot quality together.",
+      "limitation": "A shot map helps reveal this difference. Always keep blocked shots and on-target shots distinct when a source reports them separately.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "A trend in three games",
+      "numbers": "4 → 8 → 6",
+      "observation": "A team records 4, 8 and 6 shots in three games. Two opponents had a player sent off. A new coach changed the formation before the first game.",
+      "interpretation": "A rolling average smooths variation. For shot counts 4, 8 and 6, the three-match mean is 6. It hides individual extremes, so keep the underlying observations visible.",
+      "limitation": "More observations help only if they remain relevant and comparable. A new coach or a role change can make an old average a poor description of the current team.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Possession",
+      "definition": "Possession describes how much of the measured playing time a team has the ball. Providers may measure it differently, so compare figures from the same source."
+    },
+    {
+      "id": "xg",
+      "term": "Expected goals (xG)",
+      "definition": "Expected goals, often shortened to xG, assigns a value to a shot using patterns in historical shots. Location, angle and the type of assist are common inputs. Different models use different inputs."
+    },
+    {
+      "id": "volume",
+      "term": "Shot volume",
+      "definition": "Shot volume counts attempts. Shots on target usually include goals and attempts stopped by the goalkeeper; provider definitions can differ. Neither total alone measures the danger of every chance."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA means opponent passes per defensive action in a defined area. A lower value can indicate more frequent defensive intervention, but zones and counted actions vary by provider."
+    },
+    {
+      "id": "tilt",
+      "term": "Field tilt",
+      "definition": "Field tilt is often a team’s share of both teams’ completed passes in the attacking third. A 70% share indicates territory, not automatically good chances or effective pressing."
+    },
+    {
+      "id": "sample",
+      "term": "Sample size",
+      "definition": "A sample is the set of events you observed. Three matches contain less information than thirty comparable matches. Opponent strength, injuries and red cards can change the picture."
+    },
+    {
+      "id": "rolling",
+      "term": "Rolling average",
+      "definition": "A rolling average smooths variation. For shot counts 4, 8 and 6, the three-match mean is 6. It hides individual extremes, so keep the underlying observations visible."
+    },
+    {
+      "id": "per90",
+      "term": "Per 90 minutes",
+      "definition": "Per-90 rates adjust counts for minutes: count ÷ minutes × 90. A player with 3 shots in 180 minutes has 1.5 shots per 90. This is a rate, not a guarantee of a full match performance."
+    },
+    {
+      "id": "context",
+      "term": "Game state",
+      "definition": "Look at territory, entries into dangerous areas and the score at that moment. A team protecting a lead may deliberately allow harmless possession."
+    },
+    {
+      "id": "comparability",
+      "term": "Comparability",
+      "definition": "Compare players with similar roles and enough minutes. A substitute facing tired defenders and a starter facing a compact block have different contexts even after a per-90 adjustment."
+    },
+    {
+      "id": "model",
+      "term": "Model inputs",
+      "definition": "Do not treat a total as a promise about a future match. Check whether the model includes penalties, rebounds or defensive pressure before comparing datasets."
+    },
+    {
+      "id": "interpretation",
+      "term": "Interpretation",
+      "definition": "A useful report separates observation, interpretation and limitation. Say what you measured, offer a plausible explanation, then say what further evidence you would need."
+    }
+  ]
+}

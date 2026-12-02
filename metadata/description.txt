@@ -1,0 +1,7 @@
+Learn to read football match data with an offline course for iPhone and iPad. Six chapters cover possession and control, expected goals, shot volume and accuracy, pressure and territory, sample size, and fair comparisons. Each chapter pairs a worked example with a two-question check and answer explanations.
+
+Explore three fictional match studies, look up terms in a searchable glossary, and put your knowledge to the test. Complete all six chapters, mark all three studies as studied and score at least 10 out of 12 on the final test to create a PDF certificate as a personal learning record.
+
+Practise in the shot analysis lab with 100 fictional exercises. Compare two teams on an interactive pitch or in a shot table, inspect individual attempts and see how each answer was calculated. Follow your progress by topic and try a fresh weekly challenge with one submission per week.
+
+Use the separate Live shot notebook to record shots and goals manually and see the totals for each of three pitch zones.

@@ -1,0 +1,13 @@
+possession-01 | metric possession | minutes 1...90
+Team A | 3240 possession seconds
+  A1  min 23  x 64 y 39  xG 0.20  miss
+  A2  min 42  x 90 y 24  xG 0.25  saved
+  A3  min 79  x 92 y 27  xG 0.27  miss
+  43200/324000 = 0.13333333333333333
+Team B | 2160 possession seconds
+  B1  min 39  x 68 y 63  xG 0.18  miss
+  B2  min 47  x 76 y 75  xG 0.12  saved
+  B3  min 69  x 60 y 87  xG 0.20  saved
+  30000/216000 = 0.1388888888888889
+Computed answer: b; bundled answer: b
+PASS: en-GB, en-US, zh-Hant and ar-SA strings, placeholders and course answer keys

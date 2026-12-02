@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/AsterCards-primary.dia",
+    "emit-module-dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/AsterCards-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/AsterCards-primary-emit-module.dia",
+    "pch" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/AsterCards-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/AsterCards-primary.swiftdeps"
+  },
+  "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Aster/FolioNacre7.swift" : {
+    "const-values" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7.swiftconstvalues",
+    "dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7.d",
+    "diagnostics" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7.dia",
+    "index-unit-output-path" : "/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7.o",
+    "llvm-bc" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7.bc",
+    "object" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7.o",
+    "swift-dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7.swiftdeps",
+    "swiftmodule" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/FolioNacre7~partial.swiftmodule"
+  },
+  "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Cards/LentilFacet8.swift" : {
+    "const-values" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8.swiftconstvalues",
+    "dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8.d",
+    "diagnostics" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8.dia",
+    "index-unit-output-path" : "/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8.o",
+    "llvm-bc" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8.bc",
+    "object" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8.o",
+    "swift-dependencies" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8.swiftdeps",
+    "swiftmodule" : "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/Artifacts/CompileChecks/Intermediates.noindex/AnalyticsSchool.build/Debug-iphonesimulator/AsterCards.build/Objects-normal/arm64/LentilFacet8~partial.swiftmodule"
+  }
+}

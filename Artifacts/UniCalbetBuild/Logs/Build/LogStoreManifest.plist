@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>13</integer>
+	<key>logs</key>
+	<dict>
+		<key>E7D12D02-6C2F-4F20-B9F9-248C3452FBF1</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>E7D12D02-6C2F-4F20-B9F9-248C3452FBF1.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>1</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>AnalyticsSchool project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>AsterCourse</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project AnalyticsSchool with scheme AsterCourse and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>817863830.98938</real>
+			<key>timeStoppedRecording</key>
+			<real>817863903.20148504</real>
+			<key>title</key>
+			<string>Building project AnalyticsSchool with scheme AsterCourse and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>E7D12D02-6C2F-4F20-B9F9-248C3452FBF1</string>
+		</dict>
+		<key>EC9118EB-20B3-424C-9717-F6DFE994A9F3</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>EC9118EB-20B3-424C-9717-F6DFE994A9F3.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>AnalyticsSchool project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>AsterCourse</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project AnalyticsSchool with scheme AsterCourse and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>817867141.47149801</real>
+			<key>timeStoppedRecording</key>
+			<real>817867146.44758999</real>
+			<key>title</key>
+			<string>Building project AnalyticsSchool with scheme AsterCourse and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>EC9118EB-20B3-424C-9717-F6DFE994A9F3</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

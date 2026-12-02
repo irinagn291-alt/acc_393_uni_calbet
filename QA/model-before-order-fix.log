@@ -1,0 +1,2 @@
+Equal-time merge commutes: false
+PASS: merge commutativity, idempotence, maximum score, attempt deduplication, current/yesterday/expired streak, certificate threshold, persistence round trip

@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Cours",
+    "cases": "Labo des matchs",
+    "glossary": "Glossaire",
+    "final": "Test final",
+    "settings": "Votre apprentissage",
+    "headline": "Lisez le jeu.",
+    "intro": "Des leçons courtes pour apprendre à mieux lire le jeu.",
+    "today": "Leçon du jour",
+    "continue": "Ouvrir la leçon",
+    "progress": "Progression",
+    "chapters": "Chapitres",
+    "completed": "Terminé",
+    "streak": "Jours consécutifs",
+    "minutes": "min de lecture",
+    "key": "À retenir",
+    "quiz": "Test du chapitre",
+    "startQuiz": "Vérifier votre compréhension",
+    "answer": "Vérifier la réponse",
+    "next": "Question suivante",
+    "finish": "Voir le résultat",
+    "correct": "Bonne réponse",
+    "incorrect": "Regardez de plus près",
+    "pass": "Bien compris",
+    "retryTitle": "Encore un peu de pratique",
+    "retry": "Réessayer",
+    "done": "Terminé",
+    "chapterRule": "Répondez correctement aux deux questions pour terminer le chapitre. Vous pouvez réessayer librement.",
+    "labIntro": "Trois matchs fictifs pour apprendre à expliquer ce que les chiffres laissent de côté.",
+    "fiction": "Exemple pédagogique fictif",
+    "observation": "Les faits",
+    "interpret": "Interprétation",
+    "caution": "Limites de l’analyse",
+    "markRead": "Marquer comme étudié",
+    "studied": "Étudié",
+    "search": "Rechercher un terme",
+    "noTerms": "Aucun terme correspondant",
+    "finalIntro": "Mettez les notions en pratique",
+    "finalRule": "Réussite à 10 bonnes réponses sur 12, avec essais illimités. Terminez aussi les six chapitres et les trois analyses pour obtenir le certificat.",
+    "beginFinal": "Commencer le test final",
+    "best": "Meilleur résultat",
+    "attempts": "Tentatives",
+    "certificate": "Certificat",
+    "certificateRule": "Terminez les six chapitres, les trois analyses et le test final pour obtenir votre certificat.",
+    "name": "Nom sur le certificat",
+    "export": "Créer le certificat PDF",
+    "share": "Partager le PDF",
+    "certBody": "a terminé le cours d’initiation de Uni Calbet à la lecture des statistiques du football.",
+    "certNote": "Document personnel de formation sans accréditation",
+    "language": "Langue",
+    "device": "Langue de l’appareil",
+    "reminders": "Rappels d’étude",
+    "reminderInfo": "Choisissez l’heure de la leçon. Un rappel du soir est prévu seulement si la série a déjà commencé et si vous n’avez pas étudié aujourd’hui. Les rappels sont programmés sur cet appareil.",
+    "enable": "Activer les rappels",
+    "disable": "Désactiver les rappels",
+    "time": "Heure de la leçon",
+    "denied": "Les notifications sont désactivées dans les réglages système. Le cours reste accessible.",
+    "openSettings": "Ouvrir les réglages système",
+    "lessonNotice": "Votre leçon du jour est prête",
+    "streakNotice": "Poursuivez votre série",
+    "streakBody": "Un court test aujourd’hui prolonge votre série.",
+    "cloud": "Progression iCloud",
+    "sync": "Synchroniser",
+    "syncing": "Synchronisation…",
+    "synced": "Progression enregistrée sur iCloud",
+    "local": "Enregistré sur cet appareil",
+    "noCloud": "iCloud est indisponible. La progression reste sur cet appareil. Connectez-vous à iCloud dans les réglages, puis réessayez.",
+    "syncError": "La synchronisation a échoué. Votre progression reste sur l’appareil. Réessayez lorsque vous êtes en ligne.",
+    "privacy": "Confidentialité et données",
+    "privacyBody": "Sans publicité ni suivi. Le cours fonctionne hors ligne. La progression est enregistrée sur cet appareil. Les rappels sont facultatifs. Votre nom sert uniquement à créer votre certificat PDF sur cet appareil.",
+    "metricDay": "Indicateur du jour",
+    "widgetTitle": "L’apprentissage en bref",
+    "widgetBody": "Le terme du jour, votre progression et votre prochaine leçon.",
+    "ready": "Leçon prête",
+    "readChapter": "Lire le chapitre",
+    "backCourse": "Retour au cours",
+    "errorPDF": "Impossible de créer le PDF. Réessayez.",
+    "offline": "Cours complet hors ligne",
+    "review": "Revoir vos réponses",
+    "tagLab": "Carnet des tirs en direct",
+    "tagGuide": "Choisissez l’issue, puis touchez la zone du tir. Relevez les tirs pendant une séquence de jeu et comparez les comptes.",
+    "tagLeft": "Gauche",
+    "tagCentre": "Centre",
+    "tagRight": "Droite",
+    "tagGoal": "But",
+    "tagMiss": "Pas de but",
+    "tagUndo": "Annuler le dernier tir",
+    "tagLimit": "Les 240 derniers tirs sont conservés sur cet appareil. Les totaux par zone mesurent le volume, sans tenir compte de la pression ni de la qualité.",
+    "tagCount": "Buts / tirs"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "La possession ne suffit pas",
+      "kicker": "Commencez par le ballon",
+      "summary": "Comprenez ce que mesure la possession.",
+      "body": [
+        "La possession représente le temps mesuré pendant lequel une équipe a le ballon. Comparez les chiffres d’une même source.",
+        "A a 65 % de possession et deux touches dans la surface, contre 35 % et huit touches pour B. A peut faire circuler le ballon et B attaquer directement.",
+        "Tenez compte du territoire, des entrées en zone dangereuse et du score. Une équipe qui mène peut laisser le ballon loin de son but."
+      ],
+      "takeaway": "Reliez la possession aux zones et au contexte du match."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Qualité des occasions",
+      "kicker": "Au-delà du score",
+      "summary": "Décrivez les occasions avec les buts attendus.",
+      "body": [
+        "Les buts attendus, ou xG, estiment chaque tir à partir de données historiques. La position, l’angle et le type de passe sont des variables courantes.",
+        "Cinq tirs à 0,10 totalisent 0,50 xG. Ce total résume les occasions. Le score réel peut être très différent.",
+        "Vérifiez si le modèle inclut les penalties, les reprises et la pression défensive. Le total ne prédit pas un résultat certain."
+      ],
+      "takeaway": "Les xG décrivent les occasions au moyen d’un modèle."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Volume et précision",
+      "kicker": "Compter, puis qualifier",
+      "summary": "Distinguez le nombre de tirs de leur contexte.",
+      "body": [
+        "Le volume compte les tentatives. Les tirs cadrés comprennent généralement les buts et les arrêts, selon la définition du fournisseur.",
+        "A tire douze fois de loin et B quatre fois de près. Comparez la position et la qualité avant de juger les occasions.",
+        "La carte aide à repérer la différence. Distinguez les tirs bloqués des tirs cadrés si votre source les sépare."
+      ],
+      "takeaway": "Comptez les tirs, puis étudiez leur qualité."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Pression et territoire",
+      "kicker": "Chercher le contexte",
+      "summary": "Interprétez le PPDA et la part territoriale avec prudence.",
+      "body": [
+        "Le PPDA compte les passes adverses par action défensive dans une zone définie. Une valeur basse peut signaler des interventions plus fréquentes.",
+        "La part territoriale mesure souvent la part des passes réussies dans le tiers offensif. 70 % renseigne sur le territoire, pas sur la qualité des occasions.",
+        "Une équipe menée peut presser davantage en fin de match. Comparez des scores similaires et regardez où le ballon est récupéré."
+      ],
+      "takeaway": "Les mesures décrivent des tendances. La vidéo explique leur exécution."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Une tendance se confirme avec le temps",
+      "kicker": "Respecter l’échantillon",
+      "summary": "Évitez de généraliser une courte série.",
+      "body": [
+        "Un échantillon regroupe les événements observés. Trois matchs apportent moins que trente matchs comparables. Les adversaires, blessures et expulsions comptent.",
+        "Une moyenne mobile lisse les écarts. La moyenne de 4, 8 et 6 tirs est 6. Gardez aussi les observations brutes.",
+        "Des observations supplémentaires aident si elles restent pertinentes. Un nouvel entraîneur ou un rôle différent peut rendre l’ancienne moyenne moins utile."
+      ],
+      "takeaway": "Précisez la taille et les conditions de l’échantillon."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Comparer équitablement",
+      "kicker": "Construire une explication",
+      "summary": "Combinez taux, rôles et incertitude.",
+      "body": [
+        "Un taux par 90 minutes se calcule en divisant le nombre par les minutes, puis en multipliant par 90. Trois tirs en 180 minutes donnent 1,5 par 90.",
+        "Comparez des rôles et des temps de jeu comparables. Un remplaçant face à une défense fatiguée joue dans un autre contexte qu’un titulaire face à un bloc bas.",
+        "Distinguez observation, interprétation et limites. Décrivez la mesure, proposez une explication et précisez les éléments manquants."
+      ],
+      "takeaway": "Décrivez, expliquez puis indiquez l’incertitude."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Une équipe a 65 % de possession. Que sait-on ?",
+      "choices": [
+        "Elle s’est créé les meilleures occasions",
+        "Son temps mesuré avec le ballon est supérieur",
+        "Elle a contrôlé toutes les zones"
+      ],
+      "answer": 1,
+      "reason": "Reliez la possession aux zones et au contexte du match."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "Qu’est-ce qui aide le plus à interpréter la possession ?",
+      "choices": [
+        "La couleur du maillot",
+        "Le seul nom du stade",
+        "Territoire, entrées en zone et score"
+      ],
+      "answer": 2,
+      "reason": "Tenez compte du territoire, des entrées en zone dangereuse et du score. Une équipe qui mène peut laisser le ballon loin de son but."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Cinq tirs à 0,10 xG donnent…",
+      "choices": [
+        "0,50 xG",
+        "5 buts",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Cinq tirs à 0,10 totalisent 0,50 xG. Ce total résume les occasions. Le score réel peut être très différent."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Pourquoi deux sources xG peuvent-elles diverger ?",
+      "choices": [
+        "Chaque tir a une seule valeur universelle",
+        "Les variables des modèles peuvent différer",
+        "Les xG indiquent toujours le score final"
+      ],
+      "answer": 1,
+      "reason": "Les buts attendus, ou xG, estiment chaque tir à partir de données historiques. La position, l’angle et le type de passe sont des variables courantes."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 tirs de loin contre 4 de près. Que faire ensuite ?",
+      "choices": [
+        "Déclarer le plus grand total supérieur",
+        "Ignorer le lieu",
+        "Comparer le lieu et la qualité"
+      ],
+      "answer": 2,
+      "reason": "A tire douze fois de loin et B quatre fois de près. Comparez la position et la qualité avant de juger les occasions."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "Quelle méthode rend la comparaison des tirs plus fiable ?",
+      "choices": [
+        "Employer des définitions cohérentes",
+        "Compter les tirs bloqués comme arrêts",
+        "Supposer tous les tirs aussi dangereux"
+      ],
+      "answer": 0,
+      "reason": "Le volume compte les tentatives. Les tirs cadrés comprennent généralement les buts et les arrêts, selon la définition du fournisseur."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Un PPDA bas peut indiquer…",
+      "choices": [
+        "Plus de buts avec certitude",
+        "Des interventions défensives plus fréquentes",
+        "Moins de possession à chaque match"
+      ],
+      "answer": 1,
+      "reason": "Le PPDA compte les passes adverses par action défensive dans une zone définie. Une valeur basse peut signaler des interventions plus fréquentes."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "Que décrit surtout une part territoriale de 70 % ?",
+      "choices": [
+        "Un résultat garanti",
+        "La condition physique de chaque joueur",
+        "Une part de l’activité dans le tiers offensif"
+      ],
+      "answer": 2,
+      "reason": "La part territoriale mesure souvent la part des passes réussies dans le tiers offensif. 70 % renseigne sur le territoire, pas sur la qualité des occasions."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Quelle est la moyenne des tirs 4, 8 et 6 ?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Une moyenne mobile lisse les écarts. La moyenne de 4, 8 et 6 tirs est 6. Gardez aussi les observations brutes."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "Quel changement peut rendre une tendance moins pertinente ?",
+      "choices": [
+        "Garder la même définition",
+        "Changer d’entraîneur et de rôles",
+        "Afficher la taille de l’échantillon"
+      ],
+      "answer": 1,
+      "reason": "Des observations supplémentaires aident si elles restent pertinentes. Un nouvel entraîneur ou un rôle différent peut rendre l’ancienne moyenne moins utile."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "3 tirs en 180 minutes donnent combien par 90 ?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Un taux par 90 minutes se calcule en divisant le nombre par les minutes, puis en multipliant par 90. Trois tirs en 180 minutes donnent 1,5 par 90."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "Que contient un rapport rigoureux ?",
+      "choices": [
+        "Observation, interprétation et limites",
+        "Un seul total",
+        "Une affirmation de certitude"
+      ],
+      "answer": 0,
+      "reason": "Distinguez observation, interprétation et limites. Décrivez la mesure, proposez une explication et précisez les éléments manquants."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Une circulation patiente",
+      "numbers": "65 % / 35 %",
+      "observation": "À la 60e minute, A est mené 0–1. A a 65 % de possession et deux touches dans la surface, contre huit pour B.",
+      "interpretation": "A a 65 % de possession et deux touches dans la surface, contre 35 % et huit touches pour B. A peut faire circuler le ballon et B attaquer directement.",
+      "limitation": "Tenez compte du territoire, des entrées en zone dangereuse et du score. Une équipe qui mène peut laisser le ballon loin de son but.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Beaucoup de tirs, peu d’espace",
+      "numbers": "12 / 4",
+      "observation": "A tire 12 fois de l’extérieur pour 0,60 xG. B tire quatre fois de près pour 1,20 xG. Le match fictif se termine à 1–1.",
+      "interpretation": "A tire douze fois de loin et B quatre fois de près. Comparez la position et la qualité avant de juger les occasions.",
+      "limitation": "La carte aide à repérer la différence. Distinguez les tirs bloqués des tirs cadrés si votre source les sépare.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "Une tendance en trois matchs",
+      "numbers": "4 → 8 → 6",
+      "observation": "Une équipe tire 4, 8 et 6 fois en trois matchs. Deux adversaires finissent à dix. Un nouvel entraîneur a changé le dispositif avant le premier match.",
+      "interpretation": "Une moyenne mobile lisse les écarts. La moyenne de 4, 8 et 6 tirs est 6. Gardez aussi les observations brutes.",
+      "limitation": "Des observations supplémentaires aident si elles restent pertinentes. Un nouvel entraîneur ou un rôle différent peut rendre l’ancienne moyenne moins utile.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Possession",
+      "definition": "La possession représente le temps mesuré pendant lequel une équipe a le ballon. Comparez les chiffres d’une même source."
+    },
+    {
+      "id": "xg",
+      "term": "Buts attendus (xG)",
+      "definition": "Les buts attendus, ou xG, estiment chaque tir à partir de données historiques. La position, l’angle et le type de passe sont des variables courantes."
+    },
+    {
+      "id": "volume",
+      "term": "Volume de tirs",
+      "definition": "Le volume compte les tentatives. Les tirs cadrés comprennent généralement les buts et les arrêts, selon la définition du fournisseur."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "Le PPDA compte les passes adverses par action défensive dans une zone définie. Une valeur basse peut signaler des interventions plus fréquentes."
+    },
+    {
+      "id": "tilt",
+      "term": "Part territoriale",
+      "definition": "La part territoriale mesure souvent la part des passes réussies dans le tiers offensif. 70 % renseigne sur le territoire, pas sur la qualité des occasions."
+    },
+    {
+      "id": "sample",
+      "term": "Taille de l’échantillon",
+      "definition": "Un échantillon regroupe les événements observés. Trois matchs apportent moins que trente matchs comparables. Les adversaires, blessures et expulsions comptent."
+    },
+    {
+      "id": "rolling",
+      "term": "Moyenne mobile",
+      "definition": "Une moyenne mobile lisse les écarts. La moyenne de 4, 8 et 6 tirs est 6. Gardez aussi les observations brutes."
+    },
+    {
+      "id": "per90",
+      "term": "Par 90 minutes",
+      "definition": "Un taux par 90 minutes se calcule en divisant le nombre par les minutes, puis en multipliant par 90. Trois tirs en 180 minutes donnent 1,5 par 90."
+    },
+    {
+      "id": "context",
+      "term": "Situation de match",
+      "definition": "Tenez compte du territoire, des entrées en zone dangereuse et du score. Une équipe qui mène peut laisser le ballon loin de son but."
+    },
+    {
+      "id": "comparability",
+      "term": "Comparabilité",
+      "definition": "Comparez des rôles et des temps de jeu comparables. Un remplaçant face à une défense fatiguée joue dans un autre contexte qu’un titulaire face à un bloc bas."
+    },
+    {
+      "id": "model",
+      "term": "Variables du modèle",
+      "definition": "Vérifiez si le modèle inclut les penalties, les reprises et la pression défensive. Le total ne prédit pas un résultat certain."
+    },
+    {
+      "id": "interpretation",
+      "term": "Interprétation",
+      "definition": "Distinguez observation, interprétation et limites. Décrivez la mesure, proposez une explication et précisez les éléments manquants."
+    }
+  ]
+}

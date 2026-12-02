@@ -1,0 +1,665 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project AnalyticsSchool.xcodeproj -scheme AsterCourse -configuration Debug -destination id=B658CE26-B345-4F56-9EE9-9AFF82DDA4FB -parallel-testing-enabled NO -derivedDataPath Artifacts/UniCalbetSimulator -jobs 2 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO -resultBundlePath QA/uni-calbet-ipad-editorial/Run.xcresult "-only-testing:AsterChecks/UniCalbetLabChecks" "-skip-testing:AsterChecks/UniCalbetLabChecks/test05OnboardingMorphAndEpisode" "-skip-testing:AsterChecks/UniCalbetLabChecks/test03RequestedLocales" test-without-building
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    COMPILER_INDEX_STORE_ENABLE = NO
+    ONLY_ACTIVE_ARCH = YES
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/QA/uni-calbet-ipad-editorial/Run.xcresult
+
+2026-12-02 04:08:59.513420+0300 AsterChecks-Runner[90964:49764174] [Default] Running tests...
+2026-12-02 04:08:59.573652+0300 AsterChecks-Runner[90964:49764174] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-02 04:09:03.397.
+Test Suite 'AsterChecks.xctest' started at 2026-12-02 04:09:03.398.
+Test Suite 'UniCalbetLabChecks' started at 2026-12-02 04:09:03.398.
+Test Case '-[AsterChecks.UniCalbetLabChecks test00FreshProfileWithLargeText]' started.
+    t =     0.00s Start Test at 2026-12-02 04:09:03.402
+    t =     0.20s Set Up
+    t =     0.21s     Open com.analyticsschool.app
+    t =     0.21s         Launch com.analyticsschool.app
+2026-12-02 04:09:03.684 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:09:03.684 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[90964]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106028310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x105bc0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     1.21s             Setting up automation session
+    t =     4.13s             Wait for com.analyticsschool.app to idle
+    t =     6.89s Terminate com.analyticsschool.app:91006
+    t =     7.96s Open com.analyticsschool.app
+    t =     7.96s     Launch com.analyticsschool.app
+2026-12-02 04:09:11.363 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:09:11.363 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     8.17s         Setting up automation session
+    t =    10.82s         Wait for com.analyticsschool.app to idle
+    t =    13.10s Checking existence of `"open-match-lab" Any`
+    t =    13.23s Find the "open-match-lab" Any
+    t =    13.35s Tap "open-match-lab" Button
+    t =    13.35s     Wait for com.analyticsschool.app to idle
+    t =    13.35s     Find the "open-match-lab" Button
+    t =    13.43s     Check for interrupting elements affecting "open-match-lab" Button
+    t =    13.52s         Wait for com.apple.springboard to idle
+    t =    13.64s     Synthesize event
+    t =    14.05s     Wait for com.analyticsschool.app to idle
+    t =    14.47s Checking existence of `"lab-mastery" Any`
+    t =    14.55s Find the "lab-mastery" Any
+    t =    14.68s Swipe up Target Application 'com.analyticsschool.app'
+    t =    14.68s     Wait for com.analyticsschool.app to idle
+    t =    14.68s     Find the Target Application 'com.analyticsschool.app'
+    t =    14.71s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    14.75s         Wait for com.apple.springboard to idle
+    t =    14.76s     Synthesize event
+    t =    15.20s     Wait for com.analyticsschool.app to idle
+    t =    17.36s Checking existence of `"lab-mastery" Button`
+    t =    17.43s Find the "lab-mastery" Button
+    t =    17.50s Tap "lab-mastery" Button
+    t =    17.50s     Wait for com.analyticsschool.app to idle
+    t =    17.50s     Find the "lab-mastery" Button
+    t =    17.59s     Check for interrupting elements affecting "lab-mastery" Button
+    t =    17.64s         Wait for com.apple.springboard to idle
+    t =    17.69s     Synthesize event
+    t =    18.00s     Wait for com.analyticsschool.app to idle
+    t =    18.35s Waiting 5.0s for StaticText (First Match) to exist
+    t =    19.38s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    19.38s         Checking existence of `StaticText (First Match)`
+    t =    19.43s Find the Target Application 'com.analyticsschool.app'
+    t =    19.61s Added attachment named 'empty-mastery-accessibility-text'
+    t =    19.61s Tap Button (First Match)
+    t =    19.61s     Wait for com.analyticsschool.app to idle
+    t =    19.61s     Find the Button (First Match)
+    t =    19.65s     Check for interrupting elements affecting "BackButton" Button
+    t =    19.70s         Wait for com.apple.springboard to idle
+    t =    19.72s     Synthesize event
+    t =    20.03s     Wait for com.analyticsschool.app to idle
+    t =    20.36s Checking existence of `"lab-start" Any`
+    t =    20.45s Find the "lab-start" Any
+    t =    20.55s Swipe up Target Application 'com.analyticsschool.app'
+    t =    20.55s     Wait for com.analyticsschool.app to idle
+    t =    20.55s     Find the Target Application 'com.analyticsschool.app'
+    t =    20.59s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    20.63s         Wait for com.apple.springboard to idle
+    t =    20.64s     Synthesize event
+    t =    21.07s     Wait for com.analyticsschool.app to idle
+    t =    22.29s Checking existence of `"lab-start" Button`
+    t =    22.39s Find the "lab-start" Button
+    t =    22.49s Swipe up Target Application 'com.analyticsschool.app'
+    t =    22.49s     Wait for com.analyticsschool.app to idle
+    t =    22.49s     Find the Target Application 'com.analyticsschool.app'
+    t =    22.53s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    22.59s         Wait for com.apple.springboard to idle
+    t =    22.61s     Synthesize event
+    t =    23.04s     Wait for com.analyticsschool.app to idle
+    t =    23.53s Checking existence of `"lab-start" Button`
+    t =    23.61s Find the "lab-start" Button
+    t =    23.69s Swipe up Target Application 'com.analyticsschool.app'
+    t =    23.69s     Wait for com.analyticsschool.app to idle
+    t =    23.69s     Find the Target Application 'com.analyticsschool.app'
+    t =    23.74s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    23.79s         Wait for com.apple.springboard to idle
+    t =    23.81s     Synthesize event
+    t =    24.24s     Wait for com.analyticsschool.app to idle
+    t =    24.73s Checking existence of `"lab-start" Button`
+    t =    24.81s Find the "lab-start" Button
+    t =    24.90s Swipe up Target Application 'com.analyticsschool.app'
+    t =    24.90s     Wait for com.analyticsschool.app to idle
+    t =    24.90s     Find the Target Application 'com.analyticsschool.app'
+    t =    24.94s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    24.99s         Wait for com.apple.springboard to idle
+    t =    25.01s     Synthesize event
+    t =    25.43s     Wait for com.analyticsschool.app to idle
+    t =    25.91s Checking existence of `"lab-start" Button`
+    t =    25.97s Find the "lab-start" Button
+    t =    26.05s Swipe up Target Application 'com.analyticsschool.app'
+    t =    26.05s     Wait for com.analyticsschool.app to idle
+    t =    26.05s     Find the Target Application 'com.analyticsschool.app'
+    t =    26.09s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    26.15s         Wait for com.apple.springboard to idle
+    t =    26.16s     Synthesize event
+    t =    26.60s     Wait for com.analyticsschool.app to idle
+    t =    27.08s Checking existence of `"lab-start" Button`
+    t =    27.15s Find the "lab-start" Button
+    t =    27.25s Swipe up Target Application 'com.analyticsschool.app'
+    t =    27.25s     Wait for com.analyticsschool.app to idle
+    t =    27.25s     Find the Target Application 'com.analyticsschool.app'
+    t =    27.30s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    27.36s         Wait for com.apple.springboard to idle
+    t =    27.38s     Synthesize event
+    t =    27.80s     Wait for com.analyticsschool.app to idle
+    t =    28.29s Checking existence of `"lab-start" Button`
+    t =    28.37s Find the "lab-start" Button
+    t =    28.49s Swipe up Target Application 'com.analyticsschool.app'
+    t =    28.49s     Wait for com.analyticsschool.app to idle
+    t =    28.49s     Find the Target Application 'com.analyticsschool.app'
+    t =    28.54s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    28.59s         Wait for com.apple.springboard to idle
+    t =    28.61s     Synthesize event
+    t =    29.04s     Wait for com.analyticsschool.app to idle
+    t =    29.53s Checking existence of `"lab-start" Button`
+    t =    29.62s Find the "lab-start" Button
+    t =    29.69s Swipe up Target Application 'com.analyticsschool.app'
+    t =    29.69s     Wait for com.analyticsschool.app to idle
+    t =    29.70s     Find the Target Application 'com.analyticsschool.app'
+    t =    29.74s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    29.81s         Wait for com.apple.springboard to idle
+    t =    29.83s     Synthesize event
+    t =    30.25s     Wait for com.analyticsschool.app to idle
+    t =    30.73s Checking existence of `"lab-start" Button`
+    t =    30.80s Find the "lab-start" Button
+    t =    30.92s Swipe down Target Application 'com.analyticsschool.app'
+    t =    30.92s     Wait for com.analyticsschool.app to idle
+    t =    30.92s     Find the Target Application 'com.analyticsschool.app'
+    t =    30.97s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    31.01s         Wait for com.apple.springboard to idle
+    t =    31.03s     Synthesize event
+    t =    31.46s     Wait for com.analyticsschool.app to idle
+    t =    33.56s Checking existence of `"lab-start" Button`
+    t =    33.65s Find the "lab-start" Button
+    t =    33.77s Swipe down Target Application 'com.analyticsschool.app'
+    t =    33.77s     Wait for com.analyticsschool.app to idle
+    t =    33.77s     Find the Target Application 'com.analyticsschool.app'
+    t =    33.81s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =    33.85s         Wait for com.apple.springboard to idle
+    t =    33.86s     Synthesize event
+    t =    34.29s     Wait for com.analyticsschool.app to idle
+    t =    35.81s Checking existence of `"lab-start" Button`
+    t =    35.89s Find the "lab-start" Button
+    t =    36.00s Tap "lab-start" Button
+    t =    36.00s     Wait for com.analyticsschool.app to idle
+    t =    36.00s     Find the "lab-start" Button
+    t =    36.12s     Check for interrupting elements affecting "lab-start" Button
+    t =    36.15s         Wait for com.apple.springboard to idle
+    t =    36.19s     Synthesize event
+    t =    36.49s     Wait for com.analyticsschool.app to idle
+    t =    36.93s Checking existence of `"lab-table" Any`
+    t =    37.03s Find the "lab-table" Any
+    t =    37.15s Tap "lab-table" Switch
+    t =    37.15s     Wait for com.analyticsschool.app to idle
+    t =    37.15s     Find the "lab-table" Switch
+    t =    37.23s     Check for interrupting elements affecting "lab-table" Switch
+    t =    37.27s         Wait for com.apple.springboard to idle
+    t =    37.32s     Synthesize event
+    t =    37.62s     Wait for com.analyticsschool.app to idle
+    t =    38.93s Checking existence of `"lab-row-A1" Any`
+    t =    39.01s Find the Target Application 'com.analyticsschool.app'
+    t =    39.22s Added attachment named 'shot-table-accessibility-text'
+    t =    39.22s Tear Down
+Test Case '-[AsterChecks.UniCalbetLabChecks test00FreshProfileWithLargeText]' passed (39.578 seconds).
+Test Case '-[AsterChecks.UniCalbetLabChecks test01EqualShotCountsAndHistory]' started.
+    t =     0.00s Start Test at 2026-12-02 04:09:42.980
+    t =     0.02s Set Up
+    t =     0.02s     Open com.analyticsschool.app
+    t =     0.02s         Launch com.analyticsschool.app
+    t =     0.02s             Terminate com.analyticsschool.app:91042
+2026-12-02 04:09:44.012 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:09:44.012 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.25s             Setting up automation session
+    t =     3.97s             Wait for com.analyticsschool.app to idle
+    t =     6.35s Waiting 5.0s for "Uni Calbet" NavigationBar to exist
+    t =     7.39s     Checking `Expect predicate `existsNoRetry == 1` for object "Uni Calbet" NavigationBar`
+    t =     7.39s         Checking existence of `"Uni Calbet" NavigationBar`
+    t =     7.63s Find the Target Application 'com.analyticsschool.app'
+    t =     7.78s Added attachment named 'editorial-entry'
+    t =     7.78s Checking existence of `"open-match-lab" Any`
+    t =     7.83s Find the "open-match-lab" Any
+    t =     7.89s Tap "open-match-lab" Button
+    t =     7.89s     Wait for com.analyticsschool.app to idle
+    t =     7.89s     Find the "open-match-lab" Button
+    t =     7.96s     Check for interrupting elements affecting "open-match-lab" Button
+    t =     8.00s         Wait for com.apple.springboard to idle
+    t =     8.04s     Synthesize event
+    t =     8.34s     Wait for com.analyticsschool.app to idle
+    t =     8.75s Checking existence of `"lab-start" Any`
+    t =     8.82s Find the "lab-start" Any
+    t =     8.90s Tap "lab-start" Button
+    t =     8.90s     Wait for com.analyticsschool.app to idle
+    t =     8.90s     Find the "lab-start" Button
+    t =     8.95s     Check for interrupting elements affecting "lab-start" Button
+    t =     8.99s         Wait for com.apple.springboard to idle
+    t =     9.02s     Synthesize event
+    t =     9.31s     Wait for com.analyticsschool.app to idle
+    t =     9.73s Checking existence of `"lab-shot-B3" Any`
+    t =     9.80s Find the "lab-shot-B3" Any
+    t =     9.89s Tap "lab-shot-B3" Button
+    t =     9.89s     Wait for com.analyticsschool.app to idle
+    t =     9.90s     Find the "lab-shot-B3" Button
+    t =     9.96s     Check for interrupting elements affecting "lab-shot-B3" Button
+    t =    10.00s         Wait for com.apple.springboard to idle
+    t =    10.08s     Synthesize event
+    t =    10.39s     Wait for com.analyticsschool.app to idle
+    t =    10.39s Waiting 5.0s for "lab-selected-shot" StaticText to exist
+    t =    11.41s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    11.41s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    11.46s Checking existence of `"lab-shot-note" StaticText`
+    t =    11.51s Find the "lab-selected-shot" StaticText
+    t =    11.57s Find the Target Application 'com.analyticsschool.app'
+    t =    11.73s Added attachment named 'editorial-action'
+    t =    11.74s Checking existence of `"lab-shot-A1" Any`
+    t =    11.82s Find the "lab-shot-A1" Any
+    t =    11.91s Tap "lab-shot-A1" Button
+    t =    11.91s     Wait for com.analyticsschool.app to idle
+    t =    11.91s     Find the "lab-shot-A1" Button
+    t =    12.00s     Check for interrupting elements affecting "lab-shot-A1" Button
+    t =    12.04s         Wait for com.apple.springboard to idle
+    t =    12.08s     Synthesize event
+    t =    12.38s     Wait for com.analyticsschool.app to idle
+    t =    12.38s Waiting 5.0s for "lab-selected-shot" StaticText to exist
+    t =    13.40s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    13.40s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    13.45s Find the Target Application 'com.analyticsschool.app'
+    t =    13.60s Added attachment named 'interactive-shot-map'
+    t =    13.60s Checking existence of `"lab-table" Any`
+    t =    13.69s Find the "lab-table" Any
+    t =    13.81s Tap "lab-table" Switch
+    t =    13.81s     Wait for com.analyticsschool.app to idle
+    t =    13.81s     Find the "lab-table" Switch
+    t =    13.89s     Check for interrupting elements affecting "lab-table" Switch
+    t =    13.93s         Wait for com.apple.springboard to idle
+    t =    13.97s     Synthesize event
+    t =    14.27s     Wait for com.analyticsschool.app to idle
+    t =    15.56s Checking existence of `"lab-row-A1" Any`
+    t =    15.61s Checking existence of `"lab-window" Any`
+    t =    15.67s Find the "lab-window" Any
+    t =    15.74s Tap "lab-window" Button
+    t =    15.74s     Wait for com.analyticsschool.app to idle
+    t =    15.74s     Find the "lab-window" Button
+    t =    15.79s     Check for interrupting elements affecting "lab-window" Button
+    t =    15.83s         Wait for com.apple.springboard to idle
+    t =    15.85s     Synthesize event
+    t =    16.15s     Wait for com.analyticsschool.app to idle
+    t =    17.26s Tap "Minutes 1–30" Button
+    t =    17.26s     Wait for com.analyticsschool.app to idle
+    t =    17.27s     Find the "Minutes 1–30" Button
+    t =    17.29s     Check for interrupting elements affecting "Minutes 1–30" Button
+    t =    17.34s         Wait for com.apple.springboard to idle
+    t =    17.35s     Synthesize event
+    t =    17.64s     Wait for com.analyticsschool.app to idle
+    t =    19.09s Checking existence of `"lab-row-A1" Any`
+    t =    19.13s Checking existence of `"lab-row-A3" Any`
+    t =    19.17s Checking existence of `"lab-normalise" Any`
+    t =    19.22s Find the "lab-normalise" Any
+    t =    19.28s Tap "lab-normalise" Switch
+    t =    19.28s     Wait for com.analyticsschool.app to idle
+    t =    19.28s     Find the "lab-normalise" Switch
+    t =    19.33s     Check for interrupting elements affecting "lab-normalise" Switch
+    t =    19.37s         Wait for com.apple.springboard to idle
+    t =    19.40s     Synthesize event
+    t =    19.69s     Wait for com.analyticsschool.app to idle
+    t =    21.00s Checking existence of `"lab-normalised-a" StaticText`
+    t =    21.08s Find the Target Application 'com.analyticsschool.app'
+    t =    21.21s Added attachment named 'shot-table-equal-possession'
+    t =    21.21s Checking existence of `"lab-choice-a" Any`
+    t =    21.27s Find the "lab-choice-a" Any
+    t =    21.34s Tap "lab-choice-a" Button
+    t =    21.34s     Wait for com.analyticsschool.app to idle
+    t =    21.34s     Find the "lab-choice-a" Button
+    t =    21.41s     Check for interrupting elements affecting "lab-choice-a" Button
+    t =    21.44s         Wait for com.apple.springboard to idle
+    t =    21.47s     Synthesize event
+    t =    21.76s     Wait for com.analyticsschool.app to idle
+    t =    21.78s Checking existence of `"lab-submit" Any`
+    t =    21.86s Find the "lab-submit" Any
+    t =    21.93s Tap "lab-submit" Button
+    t =    21.93s     Wait for com.analyticsschool.app to idle
+    t =    21.93s     Find the "lab-submit" Button
+    t =    21.99s     Check for interrupting elements affecting "lab-submit" Button
+    t =    22.03s         Wait for com.apple.springboard to idle
+    t =    22.06s     Synthesize event
+    t =    22.35s     Wait for com.analyticsschool.app to idle
+    t =    22.35s Waiting 5.0s for "Needs another look" StaticText to exist
+    t =    23.39s     Checking `Expect predicate `existsNoRetry == 1` for object "Needs another look" StaticText`
+    t =    23.39s         Checking existence of `"Needs another look" StaticText`
+    t =    23.46s Checking existence of `"lab-retry" Any`
+    t =    23.54s Find the "lab-retry" Any
+    t =    23.62s Tap "lab-retry" Button
+    t =    23.62s     Wait for com.analyticsschool.app to idle
+    t =    23.62s     Find the "lab-retry" Button
+    t =    23.69s     Check for interrupting elements affecting "lab-retry" Button
+    t =    23.73s         Wait for com.apple.springboard to idle
+    t =    23.76s     Synthesize event
+    t =    24.05s     Wait for com.analyticsschool.app to idle
+    t =    24.05s Checking existence of `"lab-choice-b" Any`
+    t =    24.12s Find the "lab-choice-b" Any
+    t =    24.19s Tap "lab-choice-b" Button
+    t =    24.19s     Wait for com.analyticsschool.app to idle
+    t =    24.19s     Find the "lab-choice-b" Button
+    t =    24.25s     Check for interrupting elements affecting "lab-choice-b" Button
+    t =    24.29s         Wait for com.apple.springboard to idle
+    t =    24.32s     Synthesize event
+    t =    24.61s     Wait for com.analyticsschool.app to idle
+    t =    24.62s Checking existence of `"lab-submit" Any`
+    t =    24.69s Find the "lab-submit" Any
+    t =    24.77s Tap "lab-submit" Button
+    t =    24.77s     Wait for com.analyticsschool.app to idle
+    t =    24.77s     Find the "lab-submit" Button
+    t =    24.83s     Check for interrupting elements affecting "lab-submit" Button
+    t =    24.87s         Wait for com.apple.springboard to idle
+    t =    24.90s     Synthesize event
+    t =    25.19s     Wait for com.analyticsschool.app to idle
+    t =    25.19s Waiting 5.0s for "Correct" StaticText to exist
+    t =    26.22s     Checking `Expect predicate `existsNoRetry == 1` for object "Correct" StaticText`
+    t =    26.22s         Checking existence of `"Correct" StaticText`
+    t =    26.30s Find the Target Application 'com.analyticsschool.app'
+    t =    26.44s Added attachment named 'editorial-result'
+    t =    26.44s Checking existence of `"lab-evidence-B3" Any`
+    t =    26.51s Find the "lab-evidence-B3" Any
+    t =    26.59s Tap "lab-evidence-B3" Button
+    t =    26.59s     Wait for com.analyticsschool.app to idle
+    t =    26.59s     Find the "lab-evidence-B3" Button
+    t =    26.65s     Check for interrupting elements affecting "lab-evidence-B3" Button
+    t =    26.70s         Wait for com.apple.springboard to idle
+    t =    26.73s     Synthesize event
+    t =    27.02s     Wait for com.analyticsschool.app to idle
+    t =    27.17s Find the "lab-selected-shot" StaticText
+    t =    27.22s Checking existence of `"lab-history" Any`
+    t =    27.31s Find the "lab-history" Any
+    t =    27.41s Tap "lab-history" Button
+    t =    27.41s     Wait for com.analyticsschool.app to idle
+    t =    27.41s     Find the "lab-history" Button
+    t =    27.49s     Check for interrupting elements affecting "lab-history" Button
+    t =    27.53s         Wait for com.apple.springboard to idle
+    t =    27.55s     Synthesize event
+    t =    27.85s     Wait for com.analyticsschool.app to idle
+    t =    27.85s Checking existence of `StaticText (First Match)`
+    t =    27.92s Find the Target Application 'com.analyticsschool.app'
+    t =    28.06s Added attachment named 'review-and-first-attempt'
+    t =    28.06s Terminate com.analyticsschool.app:91134
+    t =    29.10s Open com.analyticsschool.app
+    t =    29.10s     Launch com.analyticsschool.app
+2026-12-02 04:10:12.086 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:10:12.086 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    29.32s         Setting up automation session
+    t =    30.96s         Wait for com.analyticsschool.app to idle
+    t =    32.90s Checking existence of `"open-match-lab" Any`
+    t =    32.98s Find the "open-match-lab" Any
+    t =    33.05s Tap "open-match-lab" Button
+    t =    33.05s     Wait for com.analyticsschool.app to idle
+    t =    33.06s     Find the "open-match-lab" Button
+    t =    33.10s     Check for interrupting elements affecting "open-match-lab" Button
+    t =    33.14s         Wait for com.apple.springboard to idle
+    t =    33.16s     Synthesize event
+    t =    33.45s     Wait for com.analyticsschool.app to idle
+    t =    33.83s Checking existence of `"lab-start" Any`
+    t =    33.89s Find the "lab-start" Any
+    t =    33.96s Tap "lab-start" Button
+    t =    33.96s     Wait for com.analyticsschool.app to idle
+    t =    33.96s     Find the "lab-start" Button
+    t =    34.00s     Check for interrupting elements affecting "lab-start" Button
+    t =    34.06s         Wait for com.apple.springboard to idle
+    t =    34.09s     Synthesize event
+    t =    34.38s     Wait for com.analyticsschool.app to idle
+    t =    34.78s Checking existence of `"lab-history" Any`
+    t =    34.87s Find the "lab-history" Any
+    t =    34.98s Tap "lab-history" Button
+    t =    34.98s     Wait for com.analyticsschool.app to idle
+    t =    34.98s     Find the "lab-history" Button
+    t =    35.04s     Check for interrupting elements affecting "lab-history" Button
+    t =    35.08s         Wait for com.apple.springboard to idle
+    t =    35.10s     Synthesize event
+    t =    35.39s     Wait for com.analyticsschool.app to idle
+    t =    35.39s Checking existence of `StaticText (First Match)`
+    t =    35.43s Tear Down
+Test Case '-[AsterChecks.UniCalbetLabChecks test01EqualShotCountsAndHistory]' passed (35.692 seconds).
+Test Case '-[AsterChecks.UniCalbetLabChecks test02WeeklyBlindAndMastery]' started.
+    t =     0.00s Start Test at 2026-12-02 04:10:18.673
+    t =     0.02s Set Up
+    t =     0.02s     Open com.analyticsschool.app
+    t =     0.02s         Launch com.analyticsschool.app
+    t =     0.02s             Terminate com.analyticsschool.app:91177
+2026-12-02 04:10:19.743 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:10:19.743 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s             Setting up automation session
+    t =     2.88s             Wait for com.analyticsschool.app to idle
+    t =     4.86s Checking existence of `"open-match-lab" Any`
+    t =     4.95s Find the "open-match-lab" Any
+    t =     5.02s Tap "open-match-lab" Button
+    t =     5.02s     Wait for com.analyticsschool.app to idle
+    t =     5.02s     Find the "open-match-lab" Button
+    t =     5.06s     Check for interrupting elements affecting "open-match-lab" Button
+    t =     5.10s         Wait for com.apple.springboard to idle
+    t =     5.12s     Synthesize event
+    t =     5.41s     Wait for com.analyticsschool.app to idle
+    t =     5.81s Checking existence of `"lab-mastery" Any`
+    t =     5.86s Find the "lab-mastery" Any
+    t =     5.94s Tap "lab-mastery" Button
+    t =     5.94s     Wait for com.analyticsschool.app to idle
+    t =     5.94s     Find the "lab-mastery" Button
+    t =     5.98s     Check for interrupting elements affecting "lab-mastery" Button
+    t =     6.02s         Wait for com.apple.springboard to idle
+    t =     6.05s     Synthesize event
+    t =     6.34s     Wait for com.analyticsschool.app to idle
+    t =     6.68s Waiting 5.0s for "First attempts by topic" StaticText to exist
+    t =     7.70s     Checking `Expect predicate `existsNoRetry == 1` for object "First attempts by topic" StaticText`
+    t =     7.70s         Checking existence of `"First attempts by topic" StaticText`
+    t =     7.74s Find the Target Application 'com.analyticsschool.app'
+    t =     7.87s Added attachment named 'topic-mastery'
+    t =     7.87s Tap Button (First Match)
+    t =     7.87s     Wait for com.analyticsschool.app to idle
+    t =     7.88s     Find the Button (First Match)
+    t =     7.89s     Check for interrupting elements affecting "BackButton" Button
+    t =     7.93s         Wait for com.apple.springboard to idle
+    t =     7.94s     Synthesize event
+    t =     8.23s     Wait for com.analyticsschool.app to idle
+    t =     8.58s Checking existence of `"lab-weekly" Any`
+    t =     8.63s Find the "lab-weekly" Any
+    t =     8.68s Tap "lab-weekly" Button
+    t =     8.68s     Wait for com.analyticsschool.app to idle
+    t =     8.68s     Find the "lab-weekly" Button
+    t =     8.73s     Check for interrupting elements affecting "lab-weekly" Button
+    t =     8.76s         Wait for com.apple.springboard to idle
+    t =     8.79s     Synthesize event
+    t =     9.08s     Wait for com.analyticsschool.app to idle
+    t =     9.48s Checking existence of `"Correct" StaticText`
+    t =     9.56s Checking existence of `"Needs another look" StaticText`
+    t =     9.59s Checking existence of `"lab-choice-b" Any`
+    t =     9.65s Find the "lab-choice-b" Any
+    t =     9.71s Tap "lab-choice-b" Button
+    t =     9.71s     Wait for com.analyticsschool.app to idle
+    t =     9.72s     Find the "lab-choice-b" Button
+    t =     9.77s     Check for interrupting elements affecting "lab-choice-b" Button
+    t =     9.80s         Wait for com.apple.springboard to idle
+    t =     9.83s     Synthesize event
+    t =    10.12s     Wait for com.analyticsschool.app to idle
+    t =    10.12s Checking existence of `"lab-submit" Any`
+    t =    10.19s Find the "lab-submit" Any
+    t =    10.26s Tap "lab-submit" Button
+    t =    10.26s     Wait for com.analyticsschool.app to idle
+    t =    10.26s     Find the "lab-submit" Button
+    t =    10.32s     Check for interrupting elements affecting "lab-submit" Button
+    t =    10.35s         Wait for com.apple.springboard to idle
+    t =    10.37s     Synthesize event
+    t =    10.66s     Wait for com.analyticsschool.app to idle
+    t =    10.67s Checking existence of `"lab-submit" Button`
+    t =    10.71s Checking existence of `"lab-retry" Button`
+    t =    10.75s Tap Button (First Match)
+    t =    10.75s     Wait for com.analyticsschool.app to idle
+    t =    10.75s     Find the Button (First Match)
+    t =    10.77s     Check for interrupting elements affecting "BackButton" Button
+    t =    10.80s         Wait for com.apple.springboard to idle
+    t =    10.81s     Synthesize event
+    t =    11.11s     Wait for com.analyticsschool.app to idle
+    t =    11.45s Checking existence of `"lab-weekly" Any`
+    t =    11.50s Find the "lab-weekly" Any
+    t =    11.55s Tap "lab-weekly" Button
+    t =    11.55s     Wait for com.analyticsschool.app to idle
+    t =    11.55s     Find the "lab-weekly" Button
+    t =    11.60s     Check for interrupting elements affecting "lab-weekly" Button
+    t =    11.63s         Wait for com.apple.springboard to idle
+    t =    11.66s     Synthesize event
+    t =    11.94s     Wait for com.analyticsschool.app to idle
+    t =    12.31s Checking existence of `"lab-submit" Button`
+    t =    12.36s Tear Down
+Test Case '-[AsterChecks.UniCalbetLabChecks test02WeeklyBlindAndMastery]' passed (12.613 seconds).
+Test Case '-[AsterChecks.UniCalbetLabChecks test04OnboardingSkipAndRepeat]' started.
+    t =     0.00s Start Test at 2026-12-02 04:10:31.286
+    t =     0.02s Set Up
+    t =     0.02s     Open com.analyticsschool.app
+    t =     0.02s         Launch com.analyticsschool.app
+    t =     0.02s             Terminate com.analyticsschool.app:91190
+2026-12-02 04:10:32.343 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:10:32.343 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.26s             Setting up automation session
+    t =     2.87s             Wait for com.analyticsschool.app to idle
+    t =     4.85s Terminate com.analyticsschool.app:91198
+    t =     5.88s Open com.analyticsschool.app
+    t =     5.88s     Launch com.analyticsschool.app
+2026-12-02 04:10:37.165 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:10:37.165 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     6.08s         Setting up automation session
+    t =     7.68s         Wait for com.analyticsschool.app to idle
+    t =     9.35s Checking existence of `"onboard-skip" Any`
+    t =     9.39s Find the "onboard-skip" Any
+    t =     9.42s Tap "onboard-skip" Button
+    t =     9.42s     Wait for com.analyticsschool.app to idle
+    t =     9.42s     Find the "onboard-skip" Button
+    t =     9.44s     Check for interrupting elements affecting "onboard-skip" Button
+    t =     9.46s         Wait for com.apple.springboard to idle
+    t =     9.47s     Synthesize event
+    t =     9.76s     Wait for com.analyticsschool.app to idle
+    t =     9.86s Waiting 5.0s for "open-match-lab" Button to exist
+    t =    10.89s     Checking `Expect predicate `existsNoRetry == 1` for object "open-match-lab" Button`
+    t =    10.89s         Checking existence of `"open-match-lab" Button`
+    t =    10.96s Terminate com.analyticsschool.app:91203
+    t =    12.00s Open com.analyticsschool.app
+    t =    12.00s     Launch com.analyticsschool.app
+2026-12-02 04:10:43.286 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:10:43.286 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    12.21s         Setting up automation session
+    t =    13.84s         Wait for com.analyticsschool.app to idle
+    t =    15.85s Waiting 5.0s for "open-match-lab" Button to exist
+    t =    16.87s     Checking `Expect predicate `existsNoRetry == 1` for object "open-match-lab" Button`
+    t =    16.87s         Checking existence of `"open-match-lab" Button`
+    t =    16.98s Checking existence of `"onboard-skip" Button`
+    t =    17.02s Tear Down
+Test Case '-[AsterChecks.UniCalbetLabChecks test04OnboardingSkipAndRepeat]' passed (17.288 seconds).
+Test Case '-[AsterChecks.UniCalbetLabChecks test06OnboardingButtonsWithReducedMotion]' started.
+    t =     0.00s Start Test at 2026-12-02 04:10:48.574
+    t =     0.02s Set Up
+    t =     0.02s     Open com.analyticsschool.app
+    t =     0.02s         Launch com.analyticsschool.app
+    t =     0.02s             Terminate com.analyticsschool.app:91214
+2026-12-02 04:10:49.639 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:10:49.639 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s             Setting up automation session
+    t =     2.93s             Wait for com.analyticsschool.app to idle
+    t =     4.95s Terminate com.analyticsschool.app:91219
+    t =     5.98s Open com.analyticsschool.app
+    t =     5.98s     Launch com.analyticsschool.app
+2026-12-02 04:10:54.556 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:10:54.556 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     6.19s         Setting up automation session
+    t =     7.88s         Wait for com.analyticsschool.app to idle
+    t =     9.39s Checking existence of `"onboard-next" Any`
+    t =     9.43s Find the "onboard-next" Any
+    t =     9.47s Tap "onboard-next" Button
+    t =     9.47s     Wait for com.analyticsschool.app to idle
+    t =     9.47s     Find the "onboard-next" Button
+    t =     9.49s     Check for interrupting elements affecting "onboard-next" Button
+    t =     9.50s         Wait for com.apple.springboard to idle
+    t =     9.52s     Synthesize event
+    t =     9.81s     Wait for com.analyticsschool.app to idle
+    t =     9.82s Waiting 5.0s for "onboard-title-1" StaticText to exist
+    t =    10.82s     Checking `Expect predicate `existsNoRetry == 1` for object "onboard-title-1" StaticText`
+    t =    10.83s         Checking existence of `"onboard-title-1" StaticText`
+    t =    10.85s Checking existence of `"onboard-page-0" Any`
+    t =    10.87s Find the "onboard-page-0" Any
+    t =    10.90s Tap "onboard-page-0" Button
+    t =    10.90s     Wait for com.analyticsschool.app to idle
+    t =    10.90s     Find the "onboard-page-0" Button
+    t =    10.92s     Check for interrupting elements affecting "onboard-page-0" Button
+    t =    10.94s         Wait for com.apple.springboard to idle
+    t =    10.95s     Synthesize event
+    t =    11.24s     Wait for com.analyticsschool.app to idle
+    t =    11.24s Waiting 5.0s for "onboard-title-0" StaticText to exist
+    t =    12.25s     Checking `Expect predicate `existsNoRetry == 1` for object "onboard-title-0" StaticText`
+    t =    12.25s         Checking existence of `"onboard-title-0" StaticText`
+    t =    12.27s Checking existence of `"onboard-page-2" Any`
+    t =    12.30s Find the "onboard-page-2" Any
+    t =    12.33s Tap "onboard-page-2" Button
+    t =    12.33s     Wait for com.analyticsschool.app to idle
+    t =    12.33s     Find the "onboard-page-2" Button
+    t =    12.35s     Check for interrupting elements affecting "onboard-page-2" Button
+    t =    12.36s         Wait for com.apple.springboard to idle
+    t =    12.38s     Synthesize event
+    t =    12.67s     Wait for com.analyticsschool.app to idle
+    t =    12.67s Waiting 5.0s for "onboard-title-2" StaticText to exist
+    t =    13.69s     Checking `Expect predicate `existsNoRetry == 1` for object "onboard-title-2" StaticText`
+    t =    13.69s         Checking existence of `"onboard-title-2" StaticText`
+    t =    13.71s Checking existence of `"onboard-next" Any`
+    t =    13.73s Find the "onboard-next" Any
+    t =    13.76s Tap "onboard-next" Button
+    t =    13.76s     Wait for com.analyticsschool.app to idle
+    t =    13.76s     Find the "onboard-next" Button
+    t =    13.78s     Check for interrupting elements affecting "onboard-next" Button
+    t =    13.79s         Wait for com.apple.springboard to idle
+    t =    13.81s     Synthesize event
+    t =    14.10s     Wait for com.analyticsschool.app to idle
+    t =    14.38s Waiting 5.0s for "lab-selected-shot" StaticText to exist
+    t =    15.41s     Checking `Expect predicate `existsNoRetry == 1` for object "lab-selected-shot" StaticText`
+    t =    15.41s         Checking existence of `"lab-selected-shot" StaticText`
+    t =    15.53s Tear Down
+Test Case '-[AsterChecks.UniCalbetLabChecks test06OnboardingButtonsWithReducedMotion]' passed (15.768 seconds).
+Test Case '-[AsterChecks.UniCalbetLabChecks test07BrandInSettingsAndWidgets]' started.
+    t =     0.00s Start Test at 2026-12-02 04:11:04.343
+    t =     0.02s Set Up
+    t =     0.02s     Open com.analyticsschool.app
+    t =     0.02s         Launch com.analyticsschool.app
+    t =     0.02s             Terminate com.analyticsschool.app:91222
+2026-12-02 04:11:05.397 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:11:05.397 xcodebuild[90917:49763405] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.26s             Setting up automation session
+    t =     2.92s             Wait for com.analyticsschool.app to idle
+    t =     4.92s Checking existence of `"learning-settings" Any`
+    t =     5.01s Find the "learning-settings" Any
+    t =     5.07s Tap "learning-settings" Button
+    t =     5.07s     Wait for com.analyticsschool.app to idle
+    t =     5.07s     Find the "learning-settings" Button
+    t =     5.10s     Check for interrupting elements affecting "learning-settings" Button
+    t =     5.14s         Wait for com.apple.springboard to idle
+    t =     5.17s     Synthesize event
+    t =     5.46s     Wait for com.analyticsschool.app to idle
+    t =     6.00s Checking existence of `"Uni Calbet · 1.3.0" StaticText`
+    t =     6.13s Swipe up Target Application 'com.analyticsschool.app'
+    t =     6.13s     Wait for com.analyticsschool.app to idle
+    t =     6.13s     Find the Target Application 'com.analyticsschool.app'
+    t =     6.17s     Check for interrupting elements affecting "Uni Calbet" Application
+    t =     6.22s         Wait for com.apple.springboard to idle
+    t =     6.23s     Synthesize event
+    t =     6.65s     Wait for com.analyticsschool.app to idle
+    t =     7.18s Checking existence of `"Uni Calbet · 1.3.0" StaticText`
+    t =     7.25s Checking existence of `"Uni Calbet · 1.3.0" StaticText`
+    t =     7.31s Checking existence of `"Uni Calbet · 1.3.0" StaticText`
+    t =     7.37s Waiting 5.0s for "Uni Calbet · 1.3.0" StaticText to exist
+    t =     8.39s     Checking `Expect predicate `existsNoRetry == 1` for object "Uni Calbet · 1.3.0" StaticText`
+    t =     8.39s         Checking existence of `"Uni Calbet · 1.3.0" StaticText`
+    t =     8.47s Checking existence of `"widget-gallery" Any`
+    t =     8.58s Find the "widget-gallery" Any
+    t =     8.69s Tap "widget-gallery" Button
+    t =     8.69s     Wait for com.analyticsschool.app to idle
+    t =     8.69s     Find the "widget-gallery" Button
+    t =     8.80s     Check for interrupting elements affecting "widget-gallery" Button
+    t =     8.85s         Wait for com.apple.springboard to idle
+    t =     8.88s     Synthesize event
+    t =     9.16s     Wait for com.analyticsschool.app to idle
+    t =     9.52s Waiting 5.0s for "Uni Calbet" StaticText to exist
+    t =    10.56s     Checking `Expect predicate `existsNoRetry == 1` for object "Uni Calbet" StaticText`
+    t =    10.56s         Checking existence of `"Uni Calbet" StaticText`
+    t =    10.60s Find the Target Application 'com.analyticsschool.app'
+    t =    10.75s Added attachment named 'widget-brand'
+    t =    10.75s Tear Down
+Test Case '-[AsterChecks.UniCalbetLabChecks test07BrandInSettingsAndWidgets]' passed (10.968 seconds).
+Test Suite 'UniCalbetLabChecks' passed at 2026-12-02 04:11:15.311.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 131.907 (131.914) seconds
+Test Suite 'AsterChecks.xctest' passed at 2026-12-02 04:11:15.312.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 131.907 (131.915) seconds
+Test Suite 'Selected tests' passed at 2026-12-02 04:11:15.313.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 131.907 (131.916) seconds
+2026-12-02 04:11:15.617 xcodebuild[90917:49763405] [MT] IDETestOperationsObserverDebug: 142.165 elapsed -- Testing started completed.
+2026-12-02 04:11:15.617 xcodebuild[90917:49763405] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 04:11:15.617 xcodebuild[90917:49763405] [MT] IDETestOperationsObserverDebug: 142.165 sec, +142.165 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/16_sportingbet/04_analytics_school/QA/uni-calbet-ipad-editorial/Run.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

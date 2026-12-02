@@ -1,0 +1,197 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "6A90326B-C96B-4339-8BE8-38CC2C35D322.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.analyticsschool_0_B1DC9FF3-42AD-4084-98E6-897AC1059141.app",
+        "timestamp" : 1796173714.957
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "CAD45A7F-8DBD-4B82-937E-C222F776C23D",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 04.08.34 AM",
+        "timestamp" : 1796173714.957
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "FDA3D761-55C5-4FFF-B93F-F544D16E4E60.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"lab-selected-shot\" StaticText`_0_970C604F-EA3B-4134-9688-380C36297729.txt",
+        "timestamp" : 1796173714.931
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "59818B08-4F18-4EFA-BF37-D887FDD444F5.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"lab-selected-shot\" StaticText`_0_366B4389-C5C4-4B40-A68F-8452168951AD.txt",
+        "timestamp" : 1796173714.02
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "9A80E8C7-A132-4D58-A39E-78F82B5DC8E3.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"lab-selected-shot\" StaticText`_0_010A264D-7E8C-4431-9801-D19FB5F94DF7.txt",
+        "timestamp" : 1796173712.969
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "63E68677-7551-4902-9F45-2567F84348B6.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"lab-selected-shot\" StaticText`_0_496B710B-16AA-4902-866B-2BFF7235BC5C.txt",
+        "timestamp" : 1796173712.02
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "9E00F2F9-306A-4BD6-A889-CDBF405CFF32.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"lab-selected-shot\" StaticText`_0_8301A6F0-1941-44D3-BBD1-9BFBA2C183FE.txt",
+        "timestamp" : 1796173710.966
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "BB5EC2EA-5A34-48A8-A15D-DAA62D0C30AD",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 04.08.29 AM",
+        "timestamp" : 1796173709.619
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "B436F8B0-F1F0-43FA-A3D2-36E8883B0B55",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 04.08.29 AM",
+        "timestamp" : 1796173709.907
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "C6A576C0-5028-458F-8945-C10BCCB31895.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "onboarding-map_0_DDFE7496-124E-4309-80E6-0882B9888577.png",
+        "timestamp" : 1796173709.499
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "19656214-0F08-4243-8D23-03E485CB326B",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 04.08.26 AM",
+        "timestamp" : 1796173706.742
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "87BC963F-526F-499A-B806-D4B538A69E25",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 04.08.28 AM",
+        "timestamp" : 1796173708.366
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "049F872B-BF8B-4587-A5D2-A508CDCCA736",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 04.08.25 AM",
+        "timestamp" : 1796173705.08
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "8D26B6BF-9FB3-4821-AC2E-9B2CDF981A67",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 04.08.26 AM",
+        "timestamp" : 1796173706.706
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "804D9E5D-EB06-470C-B5E9-36EC300FDAD3",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 04.08.22 AM",
+        "timestamp" : 1796173702.371
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "1C453A71-FFAE-4A72-9688-6E527E868088",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 04.08.23 AM",
+        "timestamp" : 1796173703.989
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "1D4C35DC-1A63-4E4C-AC0F-6074D9ADD072.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "onboarding-xg_0_718D05BF-D402-4529-A3D8-DC74D4B52316.png",
+        "timestamp" : 1796173702.345
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "1A1E9C82-0E96-467D-B50A-8E74933F6C2E",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 04.08.19 AM",
+        "timestamp" : 1796173699.594
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "5CB3BDB8-09A9-475B-91EF-5604ED9014AC",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 04.08.21 AM",
+        "timestamp" : 1796173701.212
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "82441222-D485-4834-81A6-3527EA181415.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "onboarding-point_0_33C85554-42A5-4694-8B04-3F3495F1DEE5.png",
+        "timestamp" : 1796173699.568
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "0F196D6C-759F-46D0-A29E-5A7ECC35612C",
+        "deviceName" : "GF isolated manual-qa 8b4774d2d60a42d1aa886aa326bf9437 iPhone 18 Pro",
+        "exportedFileName" : "0BCED869-AC00-477F-8760-C7B48C02C76A.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-02 at 04.08.10 AM.mp4",
+        "timestamp" : 1796173690.142
+      }
+    ],
+    "testIdentifier" : "UniCalbetLabChecks/test05OnboardingMorphAndEpisode()",
+    "testIdentifierURL" : "test://com.apple.xcode/AnalyticsSchool/AsterChecks/UniCalbetLabChecks/test05OnboardingMorphAndEpisode"
+  }
+]

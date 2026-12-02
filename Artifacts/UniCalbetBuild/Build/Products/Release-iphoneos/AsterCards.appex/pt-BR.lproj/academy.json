@@ -1,0 +1,409 @@
+{
+  "ui": {
+    "course": "Curso",
+    "cases": "Laboratório",
+    "glossary": "Glossário",
+    "final": "Teste final",
+    "settings": "Seu aprendizado",
+    "headline": "Leia o jogo.",
+    "intro": "Lições curtas. Mais clareza.",
+    "today": "LIÇÃO DO DIA",
+    "continue": "Abrir lição",
+    "progress": "Progresso do curso",
+    "chapters": "Capítulos",
+    "completed": "Concluído",
+    "streak": "Dias seguidos",
+    "minutes": "min de leitura",
+    "key": "Lembre-se",
+    "quiz": "Revisão do capítulo",
+    "startQuiz": "Confira o que aprendeu",
+    "answer": "Conferir resposta",
+    "next": "Próxima pergunta",
+    "finish": "Ver resultado",
+    "correct": "Correto",
+    "incorrect": "Reveja com calma",
+    "pass": "Muito bem compreendido",
+    "retryTitle": "Um pouco mais de prática",
+    "retry": "Tentar novamente",
+    "done": "Concluir",
+    "chapterRule": "Acerte as duas perguntas para concluir o capítulo. Repita quantas vezes quiser.",
+    "labIntro": "Três jogos fictícios. Explique o que os números não mostram.",
+    "fiction": "EXEMPLO DIDÁTICO FICTÍCIO",
+    "observation": "O que aconteceu",
+    "interpret": "Como interpretar",
+    "caution": "O que não podemos concluir",
+    "markRead": "Salvar como estudado",
+    "studied": "Estudado",
+    "search": "Buscar termos",
+    "noTerms": "Nenhum termo encontrado",
+    "finalIntro": "Conecte as ideias",
+    "finalRule": "12 perguntas · 80% para passar · tentativas ilimitadas. Conclua os seis capítulos e o laboratório para liberar seu certificado.",
+    "beginFinal": "Iniciar teste final",
+    "best": "Melhor resultado",
+    "attempts": "Tentativas",
+    "certificate": "Certificado",
+    "certificateRule": "Conquiste seu certificado concluindo seis capítulos, três análises e o teste final.",
+    "name": "Nome no certificado",
+    "export": "Criar certificado PDF",
+    "share": "Compartilhar PDF",
+    "certBody": "concluiu o curso básico da Uni Calbet sobre leitura de estatísticas do futebol.",
+    "certNote": "Registro pessoal de aprendizado · sem certificação oficial",
+    "language": "Idioma",
+    "device": "Idioma do dispositivo",
+    "reminders": "Lembretes de estudo",
+    "reminderInfo": "Escolha um horário diário. Um aviso à noite só é agendado quando você ainda precisa estudar hoje para manter uma sequência. Tudo é agendado neste dispositivo.",
+    "enable": "Ativar lembretes",
+    "disable": "Desativar lembretes",
+    "time": "Horário da lição diária",
+    "denied": "As notificações estão desativadas nos ajustes. O curso completo continua disponível aqui.",
+    "openSettings": "Abrir ajustes do sistema",
+    "lessonNotice": "Sua lição diária está pronta",
+    "streakNotice": "Mantenha sua sequência de estudo",
+    "streakBody": "Uma breve revisão hoje mantém sua sequência.",
+    "cloud": "Progresso no iCloud",
+    "sync": "Sincronizar agora",
+    "syncing": "Sincronizando…",
+    "synced": "Progresso salvo no iCloud",
+    "local": "Salvo neste dispositivo",
+    "noCloud": "O iCloud não está disponível. Seu progresso está salvo neste dispositivo. Entre no iCloud nos ajustes do sistema e tente novamente.",
+    "syncError": "Não foi possível concluir a sincronização. Seu progresso está salvo localmente. Tente com conexão.",
+    "privacy": "Privacidade e dados",
+    "privacyBody": "Sem anúncios, rastreamento ou SDKs de análise. O curso funciona offline. O progresso fica no dispositivo e, quando disponível, no banco privado do iCloud. Lembretes são opcionais. O nome do certificado só é usado para criar o PDF neste dispositivo.",
+    "metricDay": "Métrica do dia",
+    "widgetTitle": "Aprendizado em resumo",
+    "widgetBody": "Um termo diário, seu progresso e sua próxima lição.",
+    "ready": "Lição pronta",
+    "readChapter": "Ler capítulo",
+    "backCourse": "Voltar ao curso",
+    "errorPDF": "Não foi possível criar o PDF. Tente novamente.",
+    "offline": "Curso completo offline",
+    "review": "Revise suas respostas",
+    "tagLab": "Caderno de finalizações",
+    "tagGuide": "Escolha o resultado e toque na zona de onde saiu a finalização. Registre uma sequência real e compare os totais.",
+    "tagLeft": "Esquerda",
+    "tagCentre": "Centro",
+    "tagRight": "Direita",
+    "tagGoal": "Gol",
+    "tagMiss": "Sem gol",
+    "tagUndo": "Desfazer último chute",
+    "tagLimit": "Os últimos 240 chutes ficam no dispositivo. Os totais por zona medem volume, sem considerar pressão ou qualidade.",
+    "tagCount": "Gols / chutes"
+  },
+  "lessons": [
+    {
+      "id": "possession",
+      "icon": "chart.pie.fill",
+      "title": "Posse ≠ controle",
+      "kicker": "Comece pela bola",
+      "summary": "Entenda o que a porcentagem de posse pode mostrar.",
+      "body": [
+        "A posse descreve por quanto tempo medido de jogo um time tem a bola. Fontes podem medir de formas diferentes; compare dados da mesma fonte.",
+        "No exemplo, A tem 65% de posse e apenas dois toques na área. B tem 35% e oito toques. A pode circular com segurança enquanto B ataca de forma direta.",
+        "Observe território, entradas em áreas perigosas e placar. Um time que protege uma vantagem pode permitir posse pouco perigosa de propósito."
+      ],
+      "takeaway": "A posse precisa de localização e contexto."
+    },
+    {
+      "id": "xg",
+      "icon": "scope",
+      "title": "Qualidade das chances",
+      "kicker": "Além do placar",
+      "summary": "Use gols esperados para descrever a qualidade das finalizações.",
+      "body": [
+        "Gols esperados, xG, atribuem um valor a uma finalização com base em dados históricos. Posição, ângulo e tipo de passe são fatores comuns. Modelos usam fatores diferentes.",
+        "Cinco chutes de 0,10 somam 0,50 xG. É um resumo das chances, não meio gol dado ao time. Uma partida pode terminar de forma muito diferente.",
+        "O total não é uma promessa sobre outro jogo. Antes de comparar fontes, verifique se o modelo inclui pênaltis, rebotes ou pressão defensiva."
+      ],
+      "takeaway": "O xG descreve chances por um modelo, sem certeza."
+    },
+    {
+      "id": "shots",
+      "icon": "soccerball",
+      "title": "Volume e precisão",
+      "kicker": "Conte e contextualize",
+      "summary": "Separe o total de chutes de onde e como ocorrem.",
+      "body": [
+        "O volume conta tentativas. Chutes no alvo costumam incluir gols e defesas do goleiro; definições variam. Nenhum total sozinho mede o perigo de cada chance.",
+        "A chuta 12 vezes de longe e B quatro de perto. Mais tentativas não significam chances mais perigosas automaticamente. Analise posição e qualidade juntas.",
+        "Um mapa de finalizações revela a diferença. Separe chutes bloqueados e no alvo quando a fonte os registrar separadamente."
+      ],
+      "takeaway": "Conte tentativas e depois avalie a qualidade."
+    },
+    {
+      "id": "press",
+      "icon": "arrow.up.forward",
+      "title": "Pressão e território",
+      "kicker": "Encontre o contexto",
+      "summary": "Leia PPDA e domínio territorial com cuidado.",
+      "body": [
+        "PPDA significa passes do adversário por ação defensiva em uma área definida. Um valor menor pode indicar intervenções mais frequentes, mas zonas e ações variam por fonte.",
+        "O domínio territorial costuma ser a parcela dos passes certos dos dois times no terço ofensivo. 70% indica território, não necessariamente boas chances ou pressão eficaz.",
+        "Um time perdendo pode pressionar mais porque o tempo está acabando. Compare contextos semelhantes e veja se a pressão recupera a bola em áreas úteis."
+      ],
+      "takeaway": "Métricas de pressão mostram padrões; o vídeo explica a execução."
+    },
+    {
+      "id": "sample",
+      "icon": "chart.xyaxis.line",
+      "title": "Tendências precisam de tempo",
+      "kicker": "Respeite a amostra",
+      "summary": "Não transforme uma sequência curta em conclusão duradoura.",
+      "body": [
+        "Uma amostra é o conjunto de eventos observados. Três jogos trazem menos informação que trinta comparáveis. Adversários, lesões e expulsões podem mudar o cenário.",
+        "Uma média móvel suaviza a variação. Para 4, 8 e 6 chutes, a média de três jogos é 6. Ela esconde extremos, então mantenha as observações originais visíveis.",
+        "Mais observações ajudam se continuarem relevantes e comparáveis. Um novo treinador ou função pode tornar uma média antiga pouco representativa."
+      ],
+      "takeaway": "Informe tamanho e condições da amostra."
+    },
+    {
+      "id": "compare",
+      "icon": "line.3.horizontal.decrease",
+      "title": "Compare com critério",
+      "kicker": "Construa uma explicação",
+      "summary": "Combine taxas, funções e incerteza em uma leitura clara.",
+      "body": [
+        "Taxas por 90 ajustam contagens por minutos: total ÷ minutos × 90. Três chutes em 180 minutos são 1,5 por 90. É uma taxa, não uma garantia de desempenho.",
+        "Compare funções semelhantes com minutos suficientes. Um reserva contra defensores cansados e um titular contra um bloco compacto têm contextos diferentes mesmo por 90.",
+        "Um relatório útil separa observação, interpretação e limitação. Diga o que mediu, ofereça uma explicação plausível e quais evidências ainda precisa."
+      ],
+      "takeaway": "Descreva primeiro. Explique com cuidado. Reconheça a incerteza."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "lesson": "possession",
+      "prompt": "Um time tem 65% de posse. O que podemos concluir?",
+      "choices": [
+        "Criou as melhores chances",
+        "Teve mais tempo medido com a bola",
+        "Controlou todas as áreas"
+      ],
+      "answer": 1,
+      "reason": "A posse precisa de localização e contexto."
+    },
+    {
+      "id": "p2",
+      "lesson": "possession",
+      "prompt": "O que dá mais contexto à posse?",
+      "choices": [
+        "Cor da camisa",
+        "Só o nome do estádio",
+        "Território, entradas e situação do jogo"
+      ],
+      "answer": 2,
+      "reason": "Observe território, entradas em áreas perigosas e placar. Um time que protege uma vantagem pode permitir posse pouco perigosa de propósito."
+    },
+    {
+      "id": "x1",
+      "lesson": "xg",
+      "prompt": "Cinco chutes de 0,10 xG somam…",
+      "choices": [
+        "0,50 xG",
+        "5 gols",
+        "10 xG"
+      ],
+      "answer": 0,
+      "reason": "Cinco chutes de 0,10 somam 0,50 xG. É um resumo das chances, não meio gol dado ao time. Uma partida pode terminar de forma muito diferente."
+    },
+    {
+      "id": "x2",
+      "lesson": "xg",
+      "prompt": "Por que duas fontes de xG podem divergir?",
+      "choices": [
+        "Cada chute tem um valor universal",
+        "Os fatores dos modelos podem variar",
+        "xG é sempre o placar final"
+      ],
+      "answer": 1,
+      "reason": "Gols esperados, xG, atribuem um valor a uma finalização com base em dados históricos. Posição, ângulo e tipo de passe são fatores comuns. Modelos usam fatores diferentes."
+    },
+    {
+      "id": "s1",
+      "lesson": "shots",
+      "prompt": "12 chutes distantes contra 4 de perto: o que fazer?",
+      "choices": [
+        "Declarar o total maior superior",
+        "Ignorar a posição",
+        "Analisar posição e qualidade juntas"
+      ],
+      "answer": 2,
+      "reason": "A chuta 12 vezes de longe e B quatro de perto. Mais tentativas não significam chances mais perigosas automaticamente. Analise posição e qualidade juntas."
+    },
+    {
+      "id": "s2",
+      "lesson": "shots",
+      "prompt": "O que é mais seguro ao comparar chutes?",
+      "choices": [
+        "Usar definições consistentes da fonte",
+        "Contar bloqueios como defesas do goleiro",
+        "Considerar todo chute igualmente perigoso"
+      ],
+      "answer": 0,
+      "reason": "O volume conta tentativas. Chutes no alvo costumam incluir gols e defesas do goleiro; definições variam. Nenhum total sozinho mede o perigo de cada chance."
+    },
+    {
+      "id": "r1",
+      "lesson": "press",
+      "prompt": "Um PPDA menor pode indicar…",
+      "choices": [
+        "Mais gols com certeza",
+        "Intervenção defensiva mais frequente",
+        "Menos posse em todo jogo"
+      ],
+      "answer": 1,
+      "reason": "PPDA significa passes do adversário por ação defensiva em uma área definida. Um valor menor pode indicar intervenções mais frequentes, mas zonas e ações variam por fonte."
+    },
+    {
+      "id": "r2",
+      "lesson": "press",
+      "prompt": "70% de domínio territorial descreve…",
+      "choices": [
+        "Um resultado garantido",
+        "O preparo de cada jogador",
+        "Uma parcela de atividade no território ofensivo"
+      ],
+      "answer": 2,
+      "reason": "O domínio territorial costuma ser a parcela dos passes certos dos dois times no terço ofensivo. 70% indica território, não necessariamente boas chances ou pressão eficaz."
+    },
+    {
+      "id": "t1",
+      "lesson": "sample",
+      "prompt": "Qual é a média de 4, 8 e 6 chutes?",
+      "choices": [
+        "6",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "reason": "Uma média móvel suaviza a variação. Para 4, 8 e 6 chutes, a média de três jogos é 6. Ela esconde extremos, então mantenha as observações originais visíveis."
+    },
+    {
+      "id": "t2",
+      "lesson": "sample",
+      "prompt": "O que pode tornar uma tendência antiga menos relevante?",
+      "choices": [
+        "Usar a mesma definição",
+        "Mudança de treinador e função",
+        "Mostrar o tamanho da amostra"
+      ],
+      "answer": 1,
+      "reason": "Mais observações ajudam se continuarem relevantes e comparáveis. Um novo treinador ou função pode tornar uma média antiga pouco representativa."
+    },
+    {
+      "id": "c1",
+      "lesson": "compare",
+      "prompt": "Quantos chutes por 90 são 3 em 180 minutos?",
+      "choices": [
+        "3",
+        "6",
+        "1,5"
+      ],
+      "answer": 2,
+      "reason": "Taxas por 90 ajustam contagens por minutos: total ÷ minutos × 90. Três chutes em 180 minutos são 1,5 por 90. É uma taxa, não uma garantia de desempenho."
+    },
+    {
+      "id": "c2",
+      "lesson": "compare",
+      "prompt": "O que faz parte de uma análise cuidadosa?",
+      "choices": [
+        "Observação, interpretação e limitações",
+        "Só um total",
+        "Uma afirmação de certeza"
+      ],
+      "answer": 0,
+      "reason": "Um relatório útil separa observação, interpretação e limitação. Diga o que mediu, ofereça uma explicação plausível e quais evidências ainda precisa."
+    }
+  ],
+  "cases": [
+    {
+      "id": "harbour",
+      "title": "Circulação paciente",
+      "numbers": "65% / 35%",
+      "observation": "A perde por 0–1 aos 60 minutos. Tem 65% de posse e dois toques na área; B tem oito.",
+      "interpretation": "No exemplo, A tem 65% de posse e apenas dois toques na área. B tem 35% e oito toques. A pode circular com segurança enquanto B ataca de forma direta.",
+      "limitation": "Observe território, entradas em áreas perigosas e placar. Um time que protege uma vantagem pode permitir posse pouco perigosa de propósito.",
+      "lesson": "possession"
+    },
+    {
+      "id": "meadow",
+      "title": "Muitos chutes, pouco espaço",
+      "numbers": "12 / 4",
+      "observation": "A faz 12 chutes de fora da área com 0,60 xG. B faz quatro de perto com 1,20 xG. O placar fictício é 1–1.",
+      "interpretation": "A chuta 12 vezes de longe e B quatro de perto. Mais tentativas não significam chances mais perigosas automaticamente. Analise posição e qualidade juntas.",
+      "limitation": "Um mapa de finalizações revela a diferença. Separe chutes bloqueados e no alvo quando a fonte os registrar separadamente.",
+      "lesson": "shots"
+    },
+    {
+      "id": "ridge",
+      "title": "Uma tendência em três jogos",
+      "numbers": "4 → 8 → 6",
+      "observation": "Um time registra 4, 8 e 6 chutes em três jogos. Dois adversários tiveram uma expulsão. Um novo treinador mudou o esquema antes do primeiro jogo.",
+      "interpretation": "Uma média móvel suaviza a variação. Para 4, 8 e 6 chutes, a média de três jogos é 6. Ela esconde extremos, então mantenha as observações originais visíveis.",
+      "limitation": "Mais observações ajudam se continuarem relevantes e comparáveis. Um novo treinador ou função pode tornar uma média antiga pouco representativa.",
+      "lesson": "sample"
+    }
+  ],
+  "terms": [
+    {
+      "id": "possession",
+      "term": "Posse",
+      "definition": "A posse descreve por quanto tempo medido de jogo um time tem a bola. Fontes podem medir de formas diferentes; compare dados da mesma fonte."
+    },
+    {
+      "id": "xg",
+      "term": "Gols esperados (xG)",
+      "definition": "Gols esperados, xG, atribuem um valor a uma finalização com base em dados históricos. Posição, ângulo e tipo de passe são fatores comuns. Modelos usam fatores diferentes."
+    },
+    {
+      "id": "volume",
+      "term": "Volume de chutes",
+      "definition": "O volume conta tentativas. Chutes no alvo costumam incluir gols e defesas do goleiro; definições variam. Nenhum total sozinho mede o perigo de cada chance."
+    },
+    {
+      "id": "ppda",
+      "term": "PPDA",
+      "definition": "PPDA significa passes do adversário por ação defensiva em uma área definida. Um valor menor pode indicar intervenções mais frequentes, mas zonas e ações variam por fonte."
+    },
+    {
+      "id": "tilt",
+      "term": "Domínio territorial",
+      "definition": "O domínio territorial costuma ser a parcela dos passes certos dos dois times no terço ofensivo. 70% indica território, não necessariamente boas chances ou pressão eficaz."
+    },
+    {
+      "id": "sample",
+      "term": "Tamanho da amostra",
+      "definition": "Uma amostra é o conjunto de eventos observados. Três jogos trazem menos informação que trinta comparáveis. Adversários, lesões e expulsões podem mudar o cenário."
+    },
+    {
+      "id": "rolling",
+      "term": "Média móvel",
+      "definition": "Uma média móvel suaviza a variação. Para 4, 8 e 6 chutes, a média de três jogos é 6. Ela esconde extremos, então mantenha as observações originais visíveis."
+    },
+    {
+      "id": "per90",
+      "term": "Por 90 minutos",
+      "definition": "Taxas por 90 ajustam contagens por minutos: total ÷ minutos × 90. Três chutes em 180 minutos são 1,5 por 90. É uma taxa, não uma garantia de desempenho."
+    },
+    {
+      "id": "context",
+      "term": "Situação do jogo",
+      "definition": "Observe território, entradas em áreas perigosas e placar. Um time que protege uma vantagem pode permitir posse pouco perigosa de propósito."
+    },
+    {
+      "id": "comparability",
+      "term": "Comparabilidade",
+      "definition": "Compare funções semelhantes com minutos suficientes. Um reserva contra defensores cansados e um titular contra um bloco compacto têm contextos diferentes mesmo por 90."
+    },
+    {
+      "id": "model",
+      "term": "Fatores do modelo",
+      "definition": "O total não é uma promessa sobre outro jogo. Antes de comparar fontes, verifique se o modelo inclui pênaltis, rebotes ou pressão defensiva."
+    },
+    {
+      "id": "interpretation",
+      "term": "Interpretação",
+      "definition": "Um relatório útil separa observação, interpretação e limitação. Diga o que mediu, ofereça uma explicação plausível e quais evidências ainda precisa."
+    }
+  ]
+}
