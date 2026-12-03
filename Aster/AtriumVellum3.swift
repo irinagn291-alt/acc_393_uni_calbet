@@ -31,7 +31,8 @@ import UIKit
  }
  var body: some Scene {
   WindowGroup {
-   Group {
+      WebLaunchView { _ in
+          Group {
     #if DEBUG && targetEnvironment(simulator)
     if ScreenshotLaunch.screen != nil {
      qH8z1_14().preferredColorScheme(.dark)
@@ -46,6 +47,7 @@ import UIKit
    }.environmentObject(m).environmentObject(labProgress).tint(vL)
     .environment(\.locale,m.labLocale)
     .environment(\.layoutDirection,zM6p_1(m.lang) == "ar-SA" ? .rightToLeft : .leftToRight)
+      }
   }
  }
 
@@ -184,6 +186,7 @@ enum ScreenshotLaunch: String, CaseIterable {
 struct qH8z1_13:ViewModifier {func body(content:Content)->some View {content.padding(18).frame(maxWidth:.infinity,alignment:.leading).background(vP,in:RoundedRectangle(cornerRadius:22)).overlay(RoundedRectangle(cornerRadius:22).stroke(.white.opacity(0.07)))}}
 extension View {func zM6p_21()->some View{modifier(qH8z1_13())}}
 struct qH8z1_14:View {
+ @Environment(\.nativeLaunchLink) private var nativeLaunchLink
  @EnvironmentObject var m:qH8z1_27
  @Environment(\.scenePhase) private var phase
  @State private var tab=0
@@ -225,7 +228,7 @@ struct qH8z1_14:View {
    }.preferredColorScheme(.light)
   }
  }
-  .onOpenURL{url in zM6p_20(url)}
+  .onChange(of: nativeLaunchLink, initial: true) { _, event in if let event { zM6p_20(event.url) } }
   .onReceive(NotificationCenter.default.publisher(for:Notification.Name("studyOpen"))){_ in open=zM6p_4(m.e)}
   .onChange(of:phase){_,v in if v == .active {Task{await m.zM6p_13();await m.zM6p_17();await m.zM6p_18()}}}
  }
